@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Jean-Jacques Bonnet, joaillier à Annecy depuis 1986 (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour la Maison Jean-Jacques Bonnet, joaillier artisan place Notre-Dame à Annecy : bijoux sur mesure, créations de mariage et de naissance, atelier sur place.">
+<meta property="og:title" content="Jean-Jacques Bonnet, joaillier à Annecy">
+<meta property="og:description" content="Un atelier de joaillerie complet au-dessus de la boutique, place Notre-Dame.">
+<meta property="og:image" content="https://jeanjacquesbonnet.com/wp-content/uploads/2022/06/2022_04_25_manonguenot_jjbonnet_amg07668.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17474D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317474D'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='15' fill='white' text-anchor='middle'%3EJB%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --lagon:#17474D; --lagon2:#215A61; --abysse:#0C2A2E; --blanc:#fff; --ecume:#EDF3F3; --encre:#111618; --gris:#5A6466; --clair:#A9C3C5;
+  --d:'Italiana', 'Didot', Georgia, serif; --t:'Hanken Grotesk', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.68 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1;letter-spacing:-.005em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--lagon2);outline-offset:3px}
+
+.demo{background:#000;color:#B6C4C6;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .45s,color .45s}
+.hdr.solid{background:#fff;color:var(--encre)}
+.hdr .wrap{display:flex;align-items:center;gap:32px;height:82px}
+.mark{font-family:var(--d);font-size:30px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:28px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:1.5px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--lagon);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:48px;line-height:1.2;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:17px}
+.menu-open .hdr{background:transparent;color:#fff}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1200px;overflow:hidden;background:#000;color:#fff}
+.hero .bg{position:absolute;inset:-4% 0 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:lamp 3.2s cubic-bezier(.25,.6,.2,1) both}
+@keyframes lamp{from{filter:brightness(.1);transform:scale(1.06)}to{filter:brightness(1);transform:scale(1)}}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,0) 70%),linear-gradient(180deg,rgba(0,0,0,.4) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,0) 60%,rgba(0,0,0,.6) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,7vw,96px)}
+.hero h1{font-size:clamp(64px,10vw,170px);line-height:.92;max-width:8em;animation:up 1.6s .6s cubic-bezier(.2,.7,.2,1) both}
+.hero .sub{margin-top:26px;font-size:19px;max-width:30em;animation:up 1.6s .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:#fff;color:var(--lagon);text-decoration:none;font-weight:700;margin-top:34px;transition:background .25s;animation:up 1.6s 1.1s cubic-bezier(.2,.7,.2,1) both}
+.go:hover{background:var(--ecume)}
+.go.dark{background:var(--lagon);color:#fff;animation:none}
+.go.dark:hover{background:var(--lagon2)}
+
+/* Intro */
+.intro{padding:clamp(110px,13vw,190px) 0}
+.intro p{font-family:var(--d);font-size:clamp(34px,4.2vw,64px);line-height:1.12;max-width:19em}
+.i-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,120px);margin-top:clamp(80px,10vw,150px);align-items:end}
+.ph{position:relative;overflow:hidden;background:var(--ecume)}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;will-change:transform}
+.i-grid .ph{aspect-ratio:3/4}
+.intro .i-grid .body{font-family:var(--t);color:var(--gris);font-size:18px;line-height:1.68;max-width:32em}
+.intro .i-grid .body+.body{margin-top:1em}
+
+/* Atelier: sticky photos */
+.atelier{background:var(--abysse);color:#fff;padding:clamp(110px,13vw,190px) 0}
+.h2{font-size:clamp(52px,7.4vw,120px)}
+.atelier .lead{color:var(--clair);font-size:19px;max-width:32em;margin-top:28px}
+.steps{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,120px);margin-top:clamp(70px,9vw,130px)}
+.stack{position:sticky;top:12vh;height:76vh;overflow:hidden;background:#06191B}
+.stack img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.stack img.on{opacity:1;transform:none}
+.st{min-height:62vh;display:flex;flex-direction:column;justify-content:center;opacity:.3;transition:opacity .6s}
+.st.on{opacity:1}
+.st h3{font-size:clamp(40px,4.4vw,70px);margin-bottom:18px}
+.st p{font-size:19px;color:#D3E1E2;max-width:28em}
+.st .mob{display:none}
+.ants{margin-top:clamp(60px,8vw,110px);font-family:var(--d);font-size:clamp(30px,3.4vw,52px);line-height:1.2;max-width:20em}
+.ants span{color:var(--clair)}
+
+/* Equipe */
+.team{padding:clamp(110px,13vw,190px) 0}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,48px);margin-top:clamp(60px,8vw,110px)}
+.t-grid .ph{aspect-ratio:2/3}
+.t-grid article:nth-child(2){margin-top:12%}
+.t-grid article:nth-child(3){margin-top:4%}
+.t-grid h3{font-size:clamp(32px,2.8vw,42px);margin:24px 0 4px}
+.t-grid .role{color:var(--lagon);font-weight:700;margin-bottom:10px}
+.t-grid p{color:var(--gris)}
+
+/* Créations */
+.crea{background:var(--ecume);padding:clamp(110px,13vw,190px) 0}
+.c-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(60px,8vw,110px)}
+.c-head p{color:var(--gris);font-size:18px;max-width:30em}
+.rings{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,20px)}
+.rings .ph{aspect-ratio:3/4;background:#DDE7E7}
+.rings .ph:nth-child(even){margin-top:18%}
+.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,4vw,64px);margin-top:clamp(80px,10vw,140px)}
+.offer h3{font-size:clamp(34px,3vw,46px);margin-bottom:12px}
+.offer p{color:var(--gris)}
+.brands{margin-top:clamp(70px,9vw,120px);font-family:var(--d);font-size:clamp(28px,3vw,46px);line-height:1.25;max-width:24em}
+.brands span{color:#93A3A5}
+
+/* Boutique */
+.shop{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.shop .bg{position:absolute;inset:-8% 0;will-change:transform}
+.shop .bg img{width:100%;height:100%;object-fit:cover}
+.shop::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,25,27,.05) 35%,rgba(6,25,27,.85) 100%)}
+.shop .wrap{position:relative;z-index:2;padding-bottom:clamp(50px,7vw,100px);width:100%}
+.shop h2{max-width:10em}
+.shop p{font-size:20px;max-width:32em;margin-top:24px}
+
+/* Venir */
+.venir{padding:clamp(100px,12vw,170px) 0}
+.v-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.addr{font-family:var(--d);font-size:clamp(40px,4vw,62px);line-height:1;margin:36px 0 26px}
+.venir p{max-width:30em}
+.venir .muted{color:var(--gris);margin-top:12px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;margin-top:38px}
+.acts .go{margin-top:0}
+.acts a:not(.go){font-weight:700}
+.map{position:relative;min-height:480px;background:var(--ecume)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.9) contrast(.95)}
+
+footer{background:var(--abysse);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(60px,12vw,190px);line-height:.9;margin-bottom:50px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 1.1s,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav{display:none}
+  .burger{display:block}
+  .i-grid,.c-head,.v-grid,.steps{grid-template-columns:1fr}
+  .stack{display:none}
+  .st{min-height:0;opacity:1;margin-bottom:60px}
+  .st .mob{display:block;aspect-ratio:4/3;margin-bottom:24px;position:relative;overflow:hidden}
+  .st .mob img{width:100%;height:114%;object-fit:cover}
+  .t-grid{grid-template-columns:1fr 1fr}
+  .t-grid article:nth-child(3){margin-top:0}
+  .offer{grid-template-columns:1fr}
+  .rings{grid-template-columns:1fr 1fr}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:600px}
+  .hero .sub{font-size:17px}
+  .t-grid{grid-template-columns:1fr}
+  .t-grid .ph{aspect-ratio:4/5}
+  .t-grid article:nth-child(2){margin-top:0}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .ph img,.bg{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour la Maison Jean-Jacques Bonnet.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Jean-Jacques Bonnet, accueil">Jean-Jacques Bonnet</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#atelier">L'atelier</a>
+      <a href="#equipe">L'équipe</a>
+      <a href="#creations">Créations et sur mesure</a>
+      <a href="#venir">Venir</a>
+    </nav>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#atelier">L'atelier</a>
+  <a href="#equipe">L'équipe</a>
+  <a href="#creations">Créations</a>
+  <a href="#venir">Venir</a>
+  <a class="small" href="tel:+33450517910">Appeler la maison, 04 50 51 79 10</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Jean-Jacques Bonnet, joaillier à Annecy">
+  <div class="bg" id="herobg"></div>
+  <div class="wrap">
+    <h1>Joaillier à Annecy, depuis 1986</h1>
+    <p class="sub">Des bijoux dessinés et fabriqués dans notre atelier, juste au-dessus de la boutique, place Notre-Dame.</p>
+    <a class="go" href="#creations">Imaginer votre bijou</a>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="intro-t">
+  <div class="wrap">
+    <p class="reveal" id="intro-t">Chez nous, pas de catalogue. Une bague de fiançailles, un bijou de famille à transformer, une médaille de naissance : on vous écoute, on dessine, et on le fabrique ici.</p>
+    <div class="i-grid">
+      <div class="ph"><img id="img-jjb" alt="Jean-Jacques Bonnet regardant à travers une bague, à l'atelier" loading="lazy"></div>
+      <div class="reveal">
+        <p class="body">Jean-Jacques Bonnet a suivi l'École du Louvre et l'Institut national de gemmologie, puis travaillé de longues années comme petite main pour la place Vendôme. En 1986, il ouvre son atelier à Annecy.</p>
+        <p class="body">Aujourd'hui, la maison travaille en grande partie l'or racheté à ses clients, refondu à l'atelier : un circuit fermé, du vieux bijou au neuf.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="atelier" id="atelier" aria-labelledby="at-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="at-t">L'atelier, au-dessus de la boutique</h2>
+    <p class="lead reveal">Il résonne du matin au soir : les coups de maillet, le souffle du chalumeau, les scies, les ponces et la polisseuse. Votre bijou ne voyage pas entre un bureau, un sous-traitant et un diamantaire. Tout se fait ici.</p>
+    <div class="steps">
+      <div class="stack" id="stack" aria-hidden="true"></div>
+      <div id="steplist">
+        <article class="st" data-i="0"><div class="ph mob"></div><h3>Le dessin</h3><p>Votre idée devient un dessin, puis une maquette en trois dimensions, pour voir le bijou avant qu'il existe.</p></article>
+        <article class="st" data-i="1"><div class="ph mob"></div><h3>La forge</h3><p>L'or est fondu, coulé, mis en forme au chalumeau et au maillet sur l'établi.</p></article>
+        <article class="st" data-i="2"><div class="ph mob"></div><h3>Le sertissage</h3><p>Nos sertisseurs posent chaque pierre, choisie dans une collection chinée une à une, au fil des années.</p></article>
+        <article class="st" data-i="3"><div class="ph mob"></div><h3>Les finitions</h3><p>Limes, ponces, polisseuse : la pièce est reprise jusqu'à ce qu'elle soit prête à vous être remise.</p></article>
+      </div>
+    </div>
+    <p class="ants reveal">Six joailliers, deux sertisseurs, deux gemmologues <span>et trois conseillers de vente. Nous l'appelons la fourmilière.</span></p>
+  </div>
+</section>
+
+<section class="team" id="equipe" aria-labelledby="team-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="team-t">Une maison de famille</h2>
+    <div class="t-grid">
+      <article class="reveal"><div class="ph"><img id="img-t1" alt="Jean-Jacques Bonnet, fondateur, une bague devant l'œil" loading="lazy"></div><h3>Jean-Jacques</h3><p class="role">Fondateur</p><p>Un joaillier passionné d'antiquités, de pierres, de cuisine et du lac. Un fondateur de caractère.</p></article>
+      <article class="reveal"><div class="ph"><img id="img-t2" alt="Véronique Bonnet, directrice, à l'atelier" loading="lazy"></div><h3>Véronique</h3><p class="role">Directrice</p><p>Joaillière d'adoption, elle sait écouter : on lui doit la fidélité de nombreux clients.</p></article>
+      <article class="reveal"><div class="ph"><img id="img-t3" alt="Paul-Joseph Bonnet, chef d'atelier, travaillant une pièce" loading="lazy"></div><h3>Paul-Joseph</h3><p class="role">Chef d'atelier</p><p>Tombé dans le métier tout jeune, il incarne la relève.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="crea" id="creations" aria-labelledby="crea-t">
+  <div class="wrap">
+    <div class="c-head">
+      <h2 class="h2 reveal" id="crea-t">Créations et sur mesure</h2>
+      <p class="reveal">Des pierres choisies une par une, une bibliothèque de matières et de textures pour vous projeter, et un conseiller qui vous suit du premier rendez-vous à la remise du bijou.</p>
+    </div>
+    <div class="rings">
+      <div class="ph"><img id="img-r1" alt="Une bague entourage, saphir bleu et diamants" loading="lazy"></div>
+      <div class="ph"><img id="img-r2" alt="Une bague sertie de saphirs de plusieurs bleus" loading="lazy"></div>
+      <div class="ph"><img id="img-r3" alt="Une bague en or rose sertie d'une aigue-marine ovale" loading="lazy"></div>
+      <div class="ph"><img id="img-r4" alt="Une bague en or sertie d'un saphir ovale et de diamants" loading="lazy"></div>
+    </div>
+    <div class="offer">
+      <div class="reveal"><h3>Mariage</h3><p>Bagues de fiançailles et alliances, dessinées pour vous deux.</p></div>
+      <div class="reveal"><h3>Naissance</h3><p>Médailles, gourmettes et pendentifs gravés pour les tout-petits.</p></div>
+      <div class="reveal"><h3>Transformation</h3><p>Un bijou de famille qui dort dans un tiroir peut retrouver une seconde vie. Réparations, mise à taille, gravure, estimation et rachat d'or se font aussi sur place.</p></div>
+    </div>
+    <p class="brands reveal">Fred, Dinh Van, Poiray, Marco Bicego, Arthus Bertrand, Isabelle Langlois <span>et d'autres maisons à essayer en boutique.</span></p>
+  </div>
+</section>
+
+<section class="shop" aria-labelledby="shop-t">
+  <div class="bg" id="shopbg"></div>
+  <div class="wrap">
+    <h2 class="h2 reveal" id="shop-t">Place Notre-Dame</h2>
+    <p class="reveal">Au cœur de la vieille ville, à trois minutes à pied du parking de l'hôtel de ville.</p>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap v-grid">
+    <div>
+      <h2 class="h2 reveal" id="venir-t">Venir nous voir</h2>
+      <p class="addr">14 place Notre-Dame<br>Annecy</p>
+      <p>En décembre, ouvert tous les jours : du mardi au jeudi de 10 h à 12 h et de 14 h à 18 h 30, le vendredi et le samedi de 10 h à 18 h 30, le dimanche de 11 h à 17 h 30 et le lundi de 13 h à 18 h 30.</p>
+      <p class="muted">Pour un projet sur mesure, prenez rendez-vous : un conseiller vous sera dédié.</p>
+      <div class="acts">
+        <a class="go dark" href="mailto:maison@jeanjacquesbonnet.com?subject=Rendez-vous%20projet%20bijou">Prendre rendez-vous</a>
+        <a href="tel:+33450517910">04 50 51 79 10</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Jean-Jacques+Bonnet+14+place+Notre+Dame+Annecy" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès, 14 place Notre-Dame à Annecy" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.1195%2C45.8965%2C6.1300%2C45.9020&amp;layer=mapnik&amp;marker=45.8993%2C6.1247"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Jean-Jacques Bonnet</div>
+    <div class="foot">
+      <p>14 place Notre-Dame, Annecy. <a href="tel:+33450517910">04 50 51 79 10</a></p>
+      <p><a href="mailto:maison@jeanjacquesbonnet.com">maison@jeanjacquesbonnet.com</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Textes et photos : Maison Jean-Jacques Bonnet.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const U = (f) => `https://jeanjacquesbonnet.com/wp-content/uploads/${f}`;
+  const IM = {
+    jjbBig: '2022/06/2022_04_25_manonguenot_jjbonnet_amg07668.jpg',
+    jjb: '2022/06/2022_04_25_manonguenot_jjbonnet_amg07668-768x1152.jpg',
+    vero: '2022/06/2022_04_25_manonguenot_jjbonnet_amg07110-min-768x1152.jpg',
+    pj: '2022/04/2021_04_08_manonguenot_jjbonnet_amg09698-768x1152.jpg',
+    hands: '2022/06/2021_04_08_manonguenot_jjbonnet_amg09596-min.jpg',
+    cad: '2022/06/2022_04_25_manonguenot_jjbonnet_amg08393-768x1152.jpg',
+    torch: '2022/06/2021_04_08_manonguenot_jjbonnet_amg01117-min-768x1152.jpg',
+    sertir: '2022/06/2021_04_08_manonguenot_jjbonnet_amg00514-min-768x1152.jpg',
+    polish: '2022/06/2022_04_25_manonguenot_jjbonnet_amg08138-min-768x1152.jpg',
+    r1: '2024/01/img_5359-min-768x1024.jpeg',
+    r2: '2024/10/img_6059-min-e1729762868847-768x1169.jpeg',
+    r3: '2024/10/img_3481-min-e1729699234994-768x1075.jpeg',
+    r4: '2024/01/img_8674-min-768x1024.jpg',
+    shop: '2024/02/img_1582-min.jpeg',
+  };
+  const set = (id, k) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = U(IM[k]); } };
+  $('#herobg').innerHTML = `<img src="${U(IM.hands)}" alt="Les mains d'un joaillier travaillant une bague à l'établi, en noir et blanc" fetchpriority="high" referrerpolicy="no-referrer">`;
+  $('#shopbg').innerHTML = `<img src="${U(IM.shop)}" alt="La boutique, murs bleu lagon et vitrines éclairées sous un lustre de verre" loading="lazy" referrerpolicy="no-referrer">`;
+  set('img-jjb', 'jjb'); set('img-t1', 'jjb'); set('img-t2', 'vero'); set('img-t3', 'pj');
+  set('img-r1', 'r1'); set('img-r2', 'r2'); set('img-r3', 'r3'); set('img-r4', 'r4');
+  const ij = document.getElementById('img-jjb');
+  ij.src = U('2022/06/2022_04_25_manonguenot_jjbonnet_amg07819-min-1-scaled-e1656059196983-768x1041.jpg');
+  ij.alt = 'La façade de la maison Jean-Jacques Bonnet, place Notre-Dame';
+
+  const STEPS = ['cad', 'torch', 'sertir', 'polish'];
+  const ALTS = ['Un joaillier dessine une bague en trois dimensions sur ordinateur', 'La flamme du chalumeau sur l\'établi', 'Les mains d\'un sertisseur posant une pierre', 'Un joaillier au polissage'];
+  const stack = $('#stack');
+  stack.innerHTML = STEPS.map((k, i) => `<img src="${U(IM[k])}" alt="" referrerpolicy="no-referrer" loading="lazy" class="${i === 0 ? 'on' : ''}">`).join('');
+  document.querySelectorAll('.st .mob').forEach((m, i) => { m.innerHTML = `<img src="${U(IM[STEPS[i]])}" alt="${ALTS[i]}" referrerpolicy="no-referrer" loading="lazy">`; });
+  const sts = [...document.querySelectorAll('.st')], stImgs = [...stack.children];
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg'), shopBg = $('#shopbg'), shop = document.querySelector('.shop');
+  const pars = [...document.querySelectorAll('.ph img')];
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    let cur = 0;
+    sts.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .55) cur = i; });
+    sts.forEach((s, i) => s.classList.toggle('on', i === cur));
+    stImgs.forEach((im, i) => im.classList.toggle('on', i === cur));
+    if (reduce) return;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .25).toFixed(1)}px,0)`;
+    const r = shop.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) shopBg.style.transform = `translate3d(0,${((r.top / innerHeight) * -60).toFixed(1)}px,0)`;
+    for (const im of pars) {
+      const q = im.parentElement.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((q.top + q.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
