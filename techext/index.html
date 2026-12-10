@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Technique Extrême, le plus grand magasin de sport de Chamonix (proposition de site)</title>
+<meta name="description" content="Proposition de site pour Technique Extrême : 1 050 m² sur deux étages au pied de l'Aiguille du Midi. Ski, haute montagne, trail, randonnée, location de skis et de VTT électriques.">
+<meta property="og:title" content="Technique Extrême, Chamonix">
+<meta property="og:description" content="1 050 m² de matériel de montagne, au pied de l'Aiguille du Midi.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E100D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E100D'/%3E%3Cpath d='M4 25 13 9l5 8 3-4 7 12z' fill='%2394D63C'/%3E%3C/svg%3E">
+<style>
+:root{
+  --noir:#0E100D; --noir2:#1A1D18; --vert:#94D63C; --blanc:#fff; --beton:#ECEEEA; --encre:#121410; --gris:#5F645B; --clair:#A9AFA3;
+  --d:'Barlow Condensed', 'Arial Narrow', sans-serif; --t:'Barlow', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.6 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:800;line-height:.9;letter-spacing:-.005em;text-transform:uppercase}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--vert);outline-offset:3px}
+
+.demo{background:#000;color:#A9AFA3;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s}
+.hdr.solid{background:var(--noir)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:78px}
+.mark{font-family:var(--d);font-weight:800;font-size:28px;text-transform:uppercase;text-decoration:none;white-space:nowrap;letter-spacing:.01em}
+.mark span{color:var(--vert)}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--vert)}
+.book{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--vert);color:var(--noir);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.book:hover{background:#A9E556}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--noir);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-weight:800;text-transform:uppercase;font-size:52px;line-height:1.1;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;text-transform:none;color:var(--vert)}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1150px;overflow:hidden;background:var(--noir);color:#fff}
+.hero .bg{position:absolute;inset:-5% 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,9,.75) 0%,rgba(10,12,9,.35) 50%,rgba(10,12,9,.05) 80%),linear-gradient(180deg,rgba(10,12,9,.5) 0%,rgba(10,12,9,0) 25%,rgba(10,12,9,0) 60%,rgba(10,12,9,.7) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(72px,min(12vw,19vh),220px);max-width:6em}
+.hero .sub{font-size:20px;max-width:28em;margin-top:24px}
+.hero .acts{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.hero .acts a:not(.book){font-weight:600}
+.hero .book{min-height:58px;padding:0 30px;font-size:16px}
+
+/* Size */
+.size{padding:clamp(110px,13vw,190px) 0 clamp(80px,9vw,130px)}
+.size .grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,100px);align-items:end}
+.size .num{font-family:var(--d);font-weight:800;font-size:clamp(130px,21vw,340px);line-height:.78;letter-spacing:-.02em}
+.size .num small{font-size:.38em;margin-left:.08em}
+.size p.big{font-size:clamp(22px,2vw,28px);line-height:1.38;font-weight:500}
+.size p.small{color:var(--gris);font-size:18px;margin-top:22px;max-width:30em}
+
+/* Rayons: pinned horizontal */
+.rayons{position:relative;background:var(--noir);color:#fff}
+.rayons .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.rayons .head{padding-top:clamp(70px,8vh,110px);width:100%}
+.rayons .head h2{font-size:clamp(46px,6vw,96px)}
+.track{display:flex;gap:clamp(16px,2vw,28px);padding:clamp(30px,5vh,56px) var(--g) 0;will-change:transform}
+.card{flex:0 0 auto;width:clamp(280px,30vw,460px)}
+.card .ph{aspect-ratio:4/5}
+.card h3{font-size:clamp(36px,3.4vw,54px);margin-top:20px;color:#fff}
+.card p{color:#C9CEC3;font-size:16px;margin-top:8px;max-width:24em}
+.card .brands{color:var(--vert);font-weight:600;font-size:15px;margin-top:10px}
+
+.ph{position:relative;overflow:hidden;background:var(--beton)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rayons .ph{background:var(--noir2)}
+
+/* Location */
+.loc{padding:clamp(110px,13vw,190px) 0}
+.lc{display:grid;grid-template-columns:6fr 6fr;gap:clamp(40px,6vw,100px);align-items:center}
+.lc .ph{aspect-ratio:4/3}
+.loc h2{font-size:clamp(54px,7vw,112px)}
+.loc .lead{font-size:19px;color:var(--gris);margin-top:24px;max-width:30em}
+.gear{font-family:var(--d);font-weight:700;text-transform:uppercase;font-size:clamp(28px,2.6vw,40px);line-height:1.12;margin-top:36px}
+.gear span{color:#9AA094}
+.loc .acts{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-top:40px}
+.loc .acts a:not(.go){font-weight:600}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--noir);color:#fff;text-decoration:none;font-weight:600;transition:background .25s}
+.go:hover{background:#2A2E27}
+
+/* Team */
+.team{background:var(--beton);padding:clamp(100px,12vw,170px) 0}
+.tm{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px);align-items:center}
+.tm .ph{aspect-ratio:4/5}
+.tm h2{font-size:clamp(50px,6vw,96px)}
+.tm p{font-size:19px;color:var(--gris);margin-top:22px;max-width:30em}
+.tm .q{font-family:var(--d);font-weight:700;text-transform:uppercase;font-size:clamp(30px,2.8vw,44px);line-height:1.05;color:var(--encre);margin-top:40px;max-width:16em}
+.tm .q small{display:block;font-family:var(--t);font-weight:500;text-transform:none;font-size:15px;color:var(--gris);margin-top:12px}
+
+/* Venir */
+.venir{padding:clamp(100px,12vw,170px) 0}
+.vn{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.vn h2{font-size:clamp(54px,7vw,112px)}
+.addr{font-family:var(--d);font-weight:700;text-transform:uppercase;font-size:clamp(34px,3.2vw,50px);line-height:1;margin:30px 0 22px}
+.vn p{max-width:30em}
+.vn .muted{color:var(--gris);margin-top:10px}
+.vn .tels{margin-top:30px;display:grid;gap:6px}
+.vn .tels a{font-weight:600}
+.vn .acts{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;margin-top:36px}
+.vn .acts .book{min-height:56px;padding:0 28px}
+.map{position:relative;min-height:480px;background:var(--beton)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(.95)}
+
+footer{background:var(--noir);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);font-weight:800;text-transform:uppercase;color:#fff;font-size:clamp(64px,12.5vw,210px);line-height:.82;margin-bottom:50px}
+footer .big span{color:var(--vert)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .book{display:none}
+  .burger{display:block}
+  .size .grid,.lc,.tm,.vn{grid-template-columns:1fr}
+  .rayons .pin{position:relative;height:auto;padding-bottom:80px}
+  .track{overflow-x:auto;scroll-snap-type:x mandatory;transform:none!important;padding-bottom:10px}
+  .card{scroll-snap-align:start;width:78vw}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .bg{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de site non officielle, réalisée par Matt Gonnet Barjon pour Technique Extrême.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Technique Extrême, accueil">Technique <span>Extrême</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#rayons">Les rayons</a>
+      <a href="#location">Location</a>
+      <a href="#equipe">L'équipe</a>
+      <a href="#venir">Venir</a>
+    </nav>
+    <a class="book" href="https://www.ski-republic.com/stations-ski/chamonix/technique-extreme" target="_blank" rel="noopener">Louer vos skis</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#rayons">Les rayons</a>
+  <a href="#location">Location</a>
+  <a href="#equipe">L'équipe</a>
+  <a href="#venir">Venir</a>
+  <a class="small" href="https://www.ski-republic.com/stations-ski/chamonix/technique-extreme" target="_blank" rel="noopener">Réserver vos skis en ligne</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Technique Extrême, Chamonix">
+  <div class="bg" id="herobg"></div>
+  <div class="wrap">
+    <h1>Tout pour la montagne</h1>
+    <p class="sub">Le plus grand magasin de sport de Chamonix, au pied de l'Aiguille du Midi. Ski, haute montagne, trail et randonnée, au meilleur rapport qualité-prix.</p>
+    <div class="acts">
+      <a class="book" href="https://www.ski-republic.com/stations-ski/chamonix/technique-extreme" target="_blank" rel="noopener">Réserver vos skis en ligne</a>
+      <a href="tel:+33450536314">04 50 53 63 14</a>
+    </div>
+  </div>
+</section>
+
+<section class="size" aria-labelledby="size-t">
+  <div class="wrap grid">
+    <p class="num reveal" aria-hidden="true">1 050<small>m²</small></p>
+    <div>
+      <p class="big reveal" id="size-t">Sur deux étages, avenue de l'Aiguille du Midi : de quoi trouver la bonne chaussure, le bon piolet ou le bon ski sans faire trois boutiques.</p>
+      <p class="small reveal">La famille Perrot aux commandes depuis 1989. Ouvert tous les jours de l'année.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rayons" id="rayons" aria-labelledby="ray-t">
+  <div class="pin" id="pin">
+    <div class="wrap head"><h2 id="ray-t">Les rayons</h2></div>
+    <div class="track" id="track">
+      <article class="card"><div class="ph"><img id="c1" alt="Des cordes d'escalade de toutes les couleurs, rangées en bobines" loading="lazy"></div><h3>Haute montagne</h3><p>Crampons, piolets, cordes, baudriers : le matériel pour l'alpinisme et la cascade de glace.</p><p class="brands">Grivel, Black Diamond, Beal</p></article>
+      <article class="card"><div class="ph"><img id="c2" alt="Le rayon matériel technique, au rez-de-chaussée" loading="lazy"></div><h3>Ski</h3><p>Skis, chaussures et fixations, pour la piste comme pour le hors-piste et la randonnée.</p><p class="brands">Salomon, Rossignol, Dynastar</p></article>
+      <article class="card"><div class="ph"><img id="c3" alt="Un mur de sacs à dos de montagne de toutes les tailles" loading="lazy"></div><h3>Randonnée</h3><p>Sacs, chaussures, bâtons et tout ce qu'il faut pour partir à la journée ou en refuge.</p><p class="brands">Meindl, Cairn</p></article>
+      <article class="card"><div class="ph"><img id="c4" alt="Un rayon de vestes et doudounes techniques" loading="lazy"></div><h3>Vêtements</h3><p>Doudounes, vestes, couches techniques, et la collection Technique Extrême dessinée à Chamonix.</p><p class="brands">Designed in Chamonix Mont-Blanc</p></article>
+      <article class="card"><div class="ph"><img id="c5" alt="L'escalier qui mène à l'étage du magasin, rayons de part et d'autre" loading="lazy"></div><h3>Trail</h3><p>Chaussures, sacs d'hydratation et équipement pour courir sur les sentiers de la vallée.</p><p class="brands">Salomon et d'autres</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="loc" id="location" aria-labelledby="loc-t">
+  <div class="wrap lc">
+    <div class="ph"><img id="img-loc" alt="Le parc de location, skis alignés sur les racks" loading="lazy"></div>
+    <div>
+      <h2 class="reveal" id="loc-t">Location</h2>
+      <p class="lead reveal">Réservez en ligne au meilleur prix avec Ski Republic, et récupérez votre matériel réglé au magasin.</p>
+      <p class="gear reveal">Ski alpin, snowboard, ski de randonnée, raquettes, luges <span>et, l'été, VTT à assistance électrique.</span></p>
+      <div class="acts reveal">
+        <a class="go" href="https://www.ski-republic.com/stations-ski/chamonix/technique-extreme" target="_blank" rel="noopener">Voir les tarifs et réserver</a>
+        <a href="tel:+33450536313">04 50 53 63 13</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="equipe" aria-labelledby="team-t">
+  <div class="wrap tm">
+    <div class="ph"><img id="img-team" alt="Le magasin vu depuis l'escalier, vêtements et chaussures" loading="lazy"></div>
+    <div>
+      <h2 class="reveal" id="team-t">Des vendeurs qui pratiquent</h2>
+      <p class="reveal">Une équipe jeune, qui skie, grimpe et court ici. Elle vous renseigne et vous oriente vers les produits les plus adaptés à votre pratique.</p>
+      <p class="q reveal">4,5 sur 5, sur plus de mille avis Google.<small>Merci à tous ceux qui ont pris le temps de l'écrire.</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap vn">
+    <div>
+      <h2 class="reveal" id="venir-t">Venir</h2>
+      <p class="addr">200 avenue de l'Aiguille du Midi<br>Chamonix Sud</p>
+      <p>À deux pas du téléphérique de l'Aiguille du Midi.</p>
+      <p class="muted">Ouvert tous les jours, toute l'année.</p>
+      <div class="tels">
+        <a href="tel:+33450536314">Magasin : 04 50 53 63 14</a>
+        <a href="tel:+33450536313">Location : 04 50 53 63 13</a>
+      </div>
+      <div class="acts">
+        <a class="book" href="https://www.google.com/maps/search/?api=1&query=Technique+Extr%C3%AAme+200+avenue+de+l%27Aiguille+du+Midi+Chamonix" target="_blank" rel="noopener">Itinéraire</a>
+        <a href="https://www.facebook.com/chxrider/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/techniqueextreme/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès, 200 avenue de l'Aiguille du Midi à Chamonix" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.8630%2C45.9165%2C6.8745%2C45.9222&amp;layer=mapnik&amp;marker=45.9193588%2C6.8687127"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Technique<br><span>Extrême</span></div>
+    <div class="foot">
+      <p>200 avenue de l'Aiguille du Midi, 74400 Chamonix-Mont-Blanc.</p>
+      <p><a href="tel:+33450536314">04 50 53 63 14</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Photos : Google Maps.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const G = (id, w, h) => `https://lh3.googleusercontent.com/gps-cs-s/${id}=w${w}-h${h}-k-no`;
+  const P = {
+    facade: 'ANWiy9ShYTPsi8GHXCBtfp_SlzJpmfFjOq0deu_vQ7braA2CQgYJHb__fjft_tjpIqBsEcQ6O0tkz8UhBAH3r1F0gXmOQeP5r8DOU2I7aa7nUJzllhq8Fx-7P0VuulZpbmy8lkL-LmNR',
+    gear: 'ANWiy9RHy5VoQNWEjFzSZCuyeo9gCqm0yQ_LNmx9qfaBYlDnA8gw5P13qlmnQsa-Y0DOZHlfzIdWwdD4nHiCKMfuAGscwF_g88Z1qXAcEuprc26kOLBgLV2GOlyt8Vi7HSzJmoCJC4Ea_d36sYDU',
+    socks: 'ANWiy9TZ9cFUEvcX2t6rFJxsCs-wSOPEQwBHamuI6i9vO6h1jm8q9lRRO5mV2Q4SCF_tT55GBg8Kc_-QKElxETMGzlVPptr5BwKZhXWaqsThUf9oOTEZr1dO_ccu6krIpC1wSRu3oVE8KfC0MYkx',
+    bags: 'ANWiy9SfqMpoLqacMq0FPmZloIOKHIDOEWBAq5iSx-njVsLCXU_yWT6Hyq99PldEhvcsJDflRo4cKOcZtOP0kG64mc4dJXKTxVhlu7rKvmhCRaG61QgBYI-KiY4RgMQzk4b2dSMfvmey4j77_jHV',
+    ropes: 'ANWiy9RooISW7E6Ns-TvNbNpUiw7-7unmhFDyBdBWqqb1AISGW4sWu1m_6yNgSUlmWqsimRY5RpU-eJ9LkF-t_OSQ2PZMeZq9NpBuH42C-fPasVYVFUitN6kbb_w5L_bvnAGMf7TmfKh9XDiVwPJ',
+    skis: 'ANWiy9SCfBVTrrOWt9STo_M9ygyJmcK-Fr89fW8Lkj2X0i3qv-QtsMbN6q6pq9uNgKbDVYTRIOv6ISia_UNZukHFwC567zynm1T0RP8n_PAGJk88jKlKHL1rpbLD7H7_68doaZK9Ygs9Oy13n4be',
+    stairs: 'ANWiy9QLpzQ_-Po2dtzDUbM0Lk5UsZvLQx3Vl9U0GsNtYg7wR5lLdKh2S0haIZt4LXSH8wAP1ucI6KNVndMD7hSIZ89B0r6G70RwCaTGqACFM6i9PHtks78fWPwbZEZ6mAIydLRCsrA5Cg',
+    rental: 'ANWiy9T_SjA73B5rUbJfjbKt3z8HTKaSsZU55PSTZVwDrXN_WT5Yd19C_t11mJAa1_DX6p8xZp6awpw8NaM1zFb7mPHfc55U2XaXesqnvR-w_VgKsK0DWcIkhLH_5pMzNlbibv0Q_k1i',
+    jackets: 'ANWiy9Re71cbj0Jv6tQBKFgA-5qpcLhx5Eovt31kv_qGhBEs3TEmm7q3Jm1W2bi-Ak9SPRn7jfQoDnqO0WnYPRHOkLG6mHpu4U0LcmiLBz4IkNhX0Zq75UcZYFbdnk_EH1WQuyXKGLvh',
+  };
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  $('#herobg').innerHTML = `<img src="${G(P.facade, 2400, 1800)}" alt="La façade de Technique Extrême, avenue de l'Aiguille du Midi, avec les Aiguilles de Chamonix au fond" fetchpriority="high" referrerpolicy="no-referrer">`;
+  set('c1', G(P.ropes, 920, 1150));
+  set('c2', G(P.gear, 920, 1150));
+  set('c3', G(P.bags, 920, 1150));
+  set('c4', G(P.jackets, 920, 1150));
+  set('c5', G(P.stairs, 920, 1150));
+  set('img-loc', G(P.skis, 1400, 1050));
+  set('img-team', G(P.socks, 1100, 1380));
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rayons = $('#rayons'), track = $('#track'), pin = $('#pin');
+  const sizeRayons = () => {
+    if (innerWidth <= 1000 || reduce) { rayons.style.height = ''; track.style.transform = ''; return; }
+    const extra = Math.max(0, track.scrollWidth - innerWidth);
+    rayons.style.height = (innerHeight + extra) + 'px';
+  };
+
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg');
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    if (reduce) return;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .22).toFixed(1)}px,0)`;
+    if (innerWidth > 1000) {
+      const r = rayons.getBoundingClientRect();
+      const extra = Math.max(0, track.scrollWidth - innerWidth);
+      const k = Math.min(1, Math.max(0, -r.top / Math.max(1, rayons.offsetHeight - innerHeight)));
+      track.style.transform = `translate3d(${(-extra * k).toFixed(1)}px,0,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', () => { sizeRayons(); onScroll(); });
+  addEventListener('load', () => { sizeRayons(); onScroll(); });
+  sizeRayons(); onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
