@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Jean Sports, location et vente de ski au Vieux Village de Val d'Isère (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour Jean Sports, magasin de ski au Vieux Village de Val d'Isère depuis 1970 : location, test avant achat, boot fitting, atelier, VTT l'été.">
+<meta property="og:title" content="Jean Sports, Val d'Isère, depuis 1970">
+<meta property="og:description" content="Location, vente, boot fitting et atelier au Vieux Village de Val d'Isère.">
+<meta property="og:image" content="https://www.jeansports.com/upload/shop-jeansport.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#B5121B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23B5121B'/%3E%3Cpath d='M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{
+  --rouge:#B5121B; --rouge2:#8E0D14; --neige:#fff; --givre:#F2F4F5; --pierre:#24211F; --pierre2:#3A3532; --gris:#686260; --clair:#C9C2BE;
+  --d:'Young Serif', Georgia, serif; --t:'Albert Sans', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--neige);color:var(--pierre);font:400 17px/1.65 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p,blockquote{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.02;letter-spacing:-.015em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--rouge);outline-offset:3px}
+
+.demo{background:#000;color:#C9C2BE;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s,color .4s}
+.hdr.solid{background:#fff;color:var(--pierre)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{display:flex;align-items:center;gap:12px;font-family:var(--d);font-size:26px;text-decoration:none;white-space:nowrap}
+.mark i{display:grid;place-items:center;width:34px;height:34px;background:var(--rouge)}
+.mark i svg{width:20px;height:20px}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.book{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--rouge);color:#fff;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.book:hover{background:var(--rouge2)}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--rouge);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:44px;line-height:1.25;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:700}
+.menu-open .hdr{background:transparent;color:#fff}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1150px;overflow:hidden;background:var(--pierre);color:#fff}
+.hero .bg{position:absolute;inset:-5% 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,14,.55) 0%,rgba(20,16,14,.1) 30%,rgba(20,16,14,.15) 55%,rgba(20,16,14,.82) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(58px,9vw,150px);max-width:9em;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.hero .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 60px;margin-top:30px}
+.hero .sub{font-size:19px;max-width:30em}
+.hero .acts{display:flex;gap:14px 26px;align-items:center;flex-wrap:wrap}
+.hero .acts a:not(.book){font-weight:700}
+.hero .book{min-height:58px;padding:0 30px;font-size:16px}
+
+/* Intro */
+.intro{padding:clamp(110px,13vw,190px) 0 clamp(90px,10vw,150px)}
+.intro p.big{font-family:var(--d);font-size:clamp(32px,3.9vw,58px);line-height:1.14;max-width:20em}
+.intro .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);margin-top:clamp(60px,7vw,100px);color:var(--gris);font-size:18px}
+.intro .two p{max-width:30em}
+
+/* Services: big list */
+.svc{padding-bottom:clamp(110px,13vw,190px)}
+.svc-row{display:grid;grid-template-columns:5fr 4fr 3fr;gap:clamp(24px,4vw,64px);align-items:start;padding:clamp(40px,5vw,64px) 0}
+.svc-row+.svc-row{padding-top:0}
+.svc-row h3{font-size:clamp(44px,5.4vw,88px);line-height:.95}
+.svc-row h3 span{display:block;font-family:var(--t);font-size:16px;font-weight:700;color:var(--rouge);letter-spacing:0;margin-top:16px;line-height:1.4}
+.svc-row p{font-size:18px;color:var(--gris)}
+.svc-row ul{list-style:none;margin:0;padding:0;font-size:16px;color:var(--pierre);columns:1}
+.svc-row li{padding:2px 0}
+.svc-row .ph{aspect-ratio:3/2}
+
+.ph{position:relative;overflow:hidden;background:var(--givre)}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;will-change:transform}
+
+/* Bronzés */
+.duss{position:relative;background:var(--rouge);color:#fff;padding:clamp(110px,13vw,190px) 0 0;overflow:hidden}
+.duss .q{font-family:var(--d);font-size:clamp(46px,7vw,118px);line-height:1;max-width:11em;position:relative;z-index:2}
+.duss .q small{display:block;font-family:var(--t);font-size:17px;margin-top:22px;color:#FFD9DB;line-height:1.5;letter-spacing:0}
+.duss .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);margin-top:clamp(60px,7vw,100px);font-size:19px;position:relative;z-index:2}
+.duss .cols p{max-width:30em}
+.slope{position:relative;height:clamp(260px,30vw,420px);margin-top:clamp(40px,5vw,70px);overflow:hidden}
+.slope canvas{position:absolute;inset:0;width:100%;height:100%}
+.pole{position:absolute;left:62%;bottom:calc(32% - 4px);width:14px;height:58%;transform-origin:50% 100%;transform:translateY(var(--py,-120%)) rotate(var(--pr,-24deg));pointer-events:none;z-index:2}
+.pole svg{width:100%;height:100%;overflow:visible}
+
+/* Shop strip */
+.shop{padding:clamp(110px,13vw,190px) 0}
+.s-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(50px,6vw,90px)}
+.h2{font-size:clamp(50px,6.8vw,108px)}
+.s-head p{color:var(--gris);font-size:18px;max-width:30em}
+.s-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(10px,1.4vw,20px);align-items:start}
+.s-grid .a{grid-column:1/7;aspect-ratio:3/2}
+.s-grid .b{grid-column:7/11;aspect-ratio:3/2;margin-top:12%}
+.s-grid .c{grid-column:3/7;aspect-ratio:3/2}
+.s-grid .d{grid-column:7/13;aspect-ratio:3/2;margin-top:-4%}
+
+/* Night */
+.night{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#0B0E14}
+.night .bg{position:absolute;inset:-8% 0;will-change:transform}
+.night .bg img{width:100%;height:100%;object-fit:cover}
+.night::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,14,0) 40%,rgba(8,10,14,.85) 100%)}
+.night .wrap{position:relative;z-index:2;padding-bottom:clamp(50px,7vw,100px);width:100%}
+.night p{font-size:20px;max-width:30em;margin-top:22px}
+
+/* Venir */
+.venir{padding:clamp(100px,12vw,170px) 0}
+.v-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.addr{font-family:var(--d);font-size:clamp(36px,3.6vw,56px);line-height:1.05;margin:34px 0 26px}
+.venir p{max-width:30em}
+.venir .muted{color:var(--gris);margin-top:10px}
+.status{font-weight:700;margin-top:16px}
+.v-acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;margin-top:40px}
+.v-acts a:not(.book){font-weight:700}
+.v-acts .book{min-height:56px;padding:0 28px}
+.map{position:relative;min-height:480px;background:var(--givre)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85)}
+
+footer{background:var(--pierre);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(80px,15vw,240px);line-height:.85;margin-bottom:50px;letter-spacing:-.03em}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .book{display:none}
+  .burger{display:block}
+  .intro .two,.duss .cols,.s-head,.v-grid{grid-template-columns:1fr}
+  .svc-row{grid-template-columns:1fr 1fr}
+  .svc-row h3{grid-column:1/3}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .svc-row{grid-template-columns:1fr}
+  .svc-row h3{grid-column:auto}
+  .s-grid .a,.s-grid .b,.s-grid .c,.s-grid .d{grid-column:1/13;margin-top:0}
+  .pole{left:70%}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .ph img,.bg{transform:none!important}
+  .pole{--py:0%!important;--pr:-8deg!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour Jean Sports.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Jean Sports, accueil"><i aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M7.5 2h5v5.5H18v5h-5.5V18h-5v-5.5H2v-5h5.5z" fill="#fff"/></svg></i>Jean Sports</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services">Location et vente</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#bronzes">Monsieur Duss</a>
+      <a href="#venir">Venir</a>
+    </nav>
+    <a class="book" href="https://www.notresphere.com/destination/val-d-isere/magasins/jeansports" target="_blank" rel="noopener">Réserver vos skis</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#services">Location et vente</a>
+  <a href="#atelier">Atelier</a>
+  <a href="#bronzes">Monsieur Duss</a>
+  <a href="#venir">Venir</a>
+  <a class="small" href="https://www.notresphere.com/destination/val-d-isere/magasins/jeansports" target="_blank" rel="noopener">Réserver vos skis en ligne</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Jean Sports, Val d'Isère">
+  <div class="bg" id="herobg"></div>
+  <div class="wrap">
+    <h1>Au Vieux Village de Val d'Isère, depuis 1970</h1>
+    <div class="row">
+      <p class="sub">Location, vente, boot fitting et atelier. Ouvert 7 jours sur 7 toute la saison, à deux pas des pistes.</p>
+      <div class="acts">
+        <a class="book" href="https://www.notresphere.com/destination/val-d-isere/magasins/jeansports" target="_blank" rel="noopener">Réserver vos skis en ligne</a>
+        <a href="tel:+33479060444">04 79 06 04 44</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="intro-t">
+  <div class="wrap">
+    <p class="big reveal" id="intro-t">Ici, on vous chausse comme il faut, on vous laisse essayer avant d'acheter, et on affûte vos carres pour rien quand vos skis viennent de chez nous.</p>
+    <div class="two">
+      <p class="reveal">Nicolas Ughetto vous accueille avec son équipe de spécialistes, en plein centre, près de l'office du tourisme. Serge Bonnevie est au magasin tout l'hiver pour vous conseiller le matériel adapté à votre ski.</p>
+      <p class="reveal">Piste, fond, randonnée, raquettes : réservez en ligne au meilleur tarif, et votre matériel vous attend réglé à votre arrivée.</p>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services" aria-label="Nos services">
+  <div class="wrap">
+    <article class="svc-row reveal">
+      <h3>Location<span>Skis de piste, de fond, de rando, raquettes</span></h3>
+      <p>Du matériel entretenu chaque jour, et l'entretien de vos skis de location est offert pendant tout le séjour.</p>
+      <div class="ph"><img id="img-s1" alt="Le parc de location, skis alignés sur les racks" loading="lazy"></div>
+    </article>
+    <article class="svc-row reveal">
+      <h3>Tester, puis acheter<span>Deux jours d'essai</span></h3>
+      <p>Prenez les skis deux jours sur les pistes. Si vous les achetez chez nous, la location ne vous coûte rien.</p>
+      <div class="ph"><img id="img-s2" alt="Le mur de skis neufs en vente au magasin" loading="lazy"></div>
+    </article>
+    <article class="svc-row reveal">
+      <h3>Boot fitting<span>Adieu les douleurs aux pieds</span></h3>
+      <ul><li>Forçage de la coque</li><li>Ajustement à votre pied</li><li>Semelles sur mesure</li><li>Thermoformage du chausson</li></ul>
+      <div class="ph"><img id="img-s3" alt="L'espace chaussures, fauteuils rouges et étagères de chaussures de ski" loading="lazy"></div>
+    </article>
+    <article class="svc-row reveal" id="atelier">
+      <h3>L'atelier<span>Entretien et réparation</span></h3>
+      <ul><li>Affûtage et fartage</li><li>Surmoulage et empiècement</li><li>Pose de fixations, gravure</li><li>Découpe de peaux sur mesure</li><li>Fartage de fin de saison</li></ul>
+      <div class="ph"><img id="img-s4" alt="L'atelier, machines d'affûtage et établis" loading="lazy"></div>
+    </article>
+    <article class="svc-row reveal">
+      <h3>L'été aussi<span>VTT, vélo électrique, via ferrata</span></h3>
+      <p>Quand la neige fond, on loue des vélos de route, des VTT, des vélos à assistance électrique et l'équipement de via ferrata.</p>
+      <div class="ph"><img id="img-s5" alt="Deux vététistes en haut des pistes de Val d'Isère l'été" loading="lazy"></div>
+    </article>
+  </div>
+</section>
+
+<section class="duss" id="bronzes" aria-labelledby="duss-t">
+  <div class="wrap">
+    <blockquote class="q reveal" id="duss-t">« Le planté de bâton, Monsieur Duss&nbsp;! »<small>Les Bronzés font du ski, tourné à Val d'Isère en 1978.</small></blockquote>
+    <div class="cols">
+      <p class="reveal">Pour le tournage, la production cherchait un moniteur de ski pour Jean-Claude Duss. Fernand Bonnevie, avalin de souche, avait le profil idéal.</p>
+      <p class="reveal">Nicolas Ughetto, qui tient Jean Sports aujourd'hui, est son petit-fils, et Serge, le fils de Fernand, vous reçoit au magasin. Quelques photos du tournage vous attendent sur les murs.</p>
+    </div>
+  </div>
+  <div class="slope" id="slope" aria-hidden="true">
+    <canvas id="snow"></canvas>
+    <div class="pole" id="pole"><svg viewBox="0 0 14 330" preserveAspectRatio="none"><rect x="5.5" y="0" width="3" height="300" fill="#fff"/><rect x="3" y="0" width="8" height="46" rx="3" fill="#24211F"/><ellipse cx="7" cy="296" rx="13" ry="3.2" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M7 300v24" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+  </div>
+</section>
+
+<section class="shop" aria-labelledby="shop-t">
+  <div class="wrap">
+    <div class="s-head">
+      <h2 class="h2 reveal" id="shop-t">Le magasin</h2>
+      <p class="reveal">Du bois, des fauteuils rouges pour essayer ses chaussures tranquillement, et un grand choix de skis de piste et de hors-piste.</p>
+    </div>
+    <div class="s-grid">
+      <div class="ph a"><img id="img-m1" alt="L'intérieur du magasin, comptoir et rangées de skis" loading="lazy"></div>
+      <div class="ph b"><img id="img-m2" alt="Un panneau de bois à la croix de Savoie, signé Jean Sports" loading="lazy"></div>
+      <div class="ph c"><img id="img-m3" alt="Le coin vêtements et sacs" loading="lazy"></div>
+      <div class="ph d"><img id="img-m4" alt="Le salon de chaussures, canapés en cuir" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="night" aria-labelledby="night-t">
+  <div class="bg" id="nightbg"></div>
+  <div class="wrap">
+    <h2 class="h2 reveal" id="night-t">On vous attend jusqu'à 19&nbsp;h&nbsp;30</h2>
+    <p class="reveal">Récupérez vos skis la veille au soir, en descendant de voiture, et soyez sur les pistes à la première benne.</p>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap v-grid">
+    <div>
+      <h2 class="h2 reveal" id="venir-t">Venir</h2>
+      <p class="addr">Le Vieux Village<br>Val d'Isère</p>
+      <p>Tous les jours de la saison d'hiver, de 8 h 30 à 19 h 30.</p>
+      <p class="muted">Fermeture de la saison le 5 mai à 18 h.</p>
+      <p class="status" id="status" hidden></p>
+      <div class="v-acts">
+        <a class="book" href="https://www.notresphere.com/destination/val-d-isere/magasins/jeansports" target="_blank" rel="noopener">Réserver en ligne</a>
+        <a href="tel:+33479060444">04 79 06 04 44</a>
+        <a href="mailto:contact@jeansports.com">contact@jeansports.com</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès à Jean Sports, Vieux Village de Val d'Isère" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.9760%2C45.4458%2C6.9870%2C45.4506&amp;layer=mapnik&amp;marker=45.4482159%2C6.9814405"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Jean Sports</div>
+    <div class="foot">
+      <p>Le Vieux Village, 73150 Val d'Isère. <a href="tel:+33479060444">04 79 06 04 44</a></p>
+      <p><a href="https://www.facebook.com/jeansportsval/" target="_blank" rel="noopener">Facebook</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Textes et photos : Jean Sports et Google Maps.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const J = (f) => `https://www.jeansports.com/upload/${f}`;
+  const G = (id, w, h) => `https://lh3.googleusercontent.com/gps-cs-s/${id}=w${w}-h${h}-k-no`;
+  const NIGHT = 'ANWiy9SvhHohrsC37HjKdPoqrvtyi_RvOxD-rNkK933pdAGGSaoHu5ur4kHJEW8haf-jB8T_vFOsG_If_FsLslz0qcMiMoIZ5_ntnAvMDmKn4Zci4ZNWxmb1FYe1JGVS-A9gyHYJWBeOig';
+  const BIKE = 'ANWiy9Q5qyqdDJMhhxDDQxRMPch2HnxIbg_STc1AxhF2hJhwekKH42Uab20vvFIud5V6N-ubjy5L_keQlmAB1cjpnfwltpEOFQMNx0shy5o1yVeqWN3wvjFn_KLYuAhI-2j2urQRM3RU1SHfrvS3';
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  $('#herobg').innerHTML = `<img src="${J('shop-jeansport.jpg')}" alt="La façade de Jean Sports sous la neige, entre deux sapins" fetchpriority="high" referrerpolicy="no-referrer">`;
+  $('#nightbg').innerHTML = `<img src="${G(NIGHT, 2000, 1300)}" alt="Le magasin Jean Sports éclairé un soir de neige" loading="lazy" referrerpolicy="no-referrer">`;
+  set('img-s1', J('jean-sports-img_4724.jpg'));
+  set('img-s2', J('jean-sports-img_4735.jpg'));
+  set('img-s3', J('jean-sports-img_4733.jpg'));
+  set('img-s4', J('jean-sports-img_4749.jpg'));
+  set('img-s5', G(BIKE, 1200, 800));
+  set('img-m1', J('jean-sports-img_4725.jpg'));
+  set('img-m2', J('jean-sports-img_4764.jpg'));
+  set('img-m3', J('jean-sports-img_4736.jpg'));
+  set('img-m4', J('jean-sports-img_4729.jpg'));
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // The pole plant: scroll-linked drop, then a burst of snow
+  const slope = $('#slope'), pole = $('#pole'), cv = $('#snow'), cx = cv.getContext('2d');
+  let W = 0, H = 0, dpr = 1, parts = [], planted = false, lastT = 0;
+  const size = () => { dpr = Math.min(2, devicePixelRatio || 1); W = slope.clientWidth; H = slope.clientHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+  const groundY = (x) => H * .68 + Math.sin(x / W * 3.1 + .6) * H * .05 - (x / W) * H * .1;
+  const drawGround = () => {
+    cx.clearRect(0, 0, W, H);
+    cx.fillStyle = '#fff';
+    cx.beginPath(); cx.moveTo(0, H);
+    for (let x = 0; x <= W + 8; x += 8) cx.lineTo(x, groundY(x));
+    cx.lineTo(W + 8, H + 2); cx.lineTo(0, H + 2); cx.closePath(); cx.fill();
+  };
+  const burst = () => {
+    const px = W * (innerWidth <= 640 ? .7 : .62) + 7, py = groundY(px);
+    for (let i = 0; i < 90; i++) {
+      const a = -Math.PI / 2 + (Math.random() - .5) * 2.4, s = 1.5 + Math.random() * 5.5;
+      parts.push({ x: px + (Math.random() - .5) * 18, y: py - 2, vx: Math.cos(a) * s, vy: Math.sin(a) * s, r: 1 + Math.random() * 2.6, life: 1 });
+    }
+  };
+  const tick = (t) => {
+    const dt = Math.min(2, (t - lastT) / 16.7 || 1); lastT = t;
+    drawGround();
+    for (const p of parts) {
+      p.vy += .16 * dt; p.vx *= .99; p.x += p.vx * dt; p.y += p.vy * dt; p.life -= .011 * dt;
+      if (p.y > groundY(p.x)) p.life = 0;
+      cx.globalAlpha = Math.max(0, p.life); cx.fillStyle = '#fff';
+      cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, Math.PI * 2); cx.fill();
+    }
+    cx.globalAlpha = 1;
+    parts = parts.filter((p) => p.life > 0);
+    if (parts.length) requestAnimationFrame(tick); else drawGround();
+  };
+  size(); drawGround();
+  new ResizeObserver(() => { size(); drawGround(); polePos(); }).observe(slope);
+  const polePos = () => {
+    pole.style.bottom = (H - groundY(W * (innerWidth <= 640 ? .7 : .62) + 7) - 4) + 'px';
+    if (reduce) return;
+    const r = slope.getBoundingClientRect();
+    const k = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * .55)));
+    const e = k * k * (3 - 2 * k);
+    pole.style.setProperty('--py', (-120 * (1 - e)).toFixed(1) + '%');
+    pole.style.setProperty('--pr', (-24 + 16 * e).toFixed(2) + 'deg');
+    if (k >= 1 && !planted) { planted = true; burst(); lastT = performance.now(); requestAnimationFrame(tick); }
+    if (k < .2) planted = false;
+  };
+
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg'), nightBg = $('#nightbg'), night = $('.night');
+  const pars = [...document.querySelectorAll('.ph img')];
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    polePos();
+    if (reduce) return;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .22).toFixed(1)}px,0)`;
+    const r = night.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) nightBg.style.transform = `translate3d(0,${((r.top / innerHeight) * -60).toFixed(1)}px,0)`;
+    for (const im of pars) {
+      const q = im.parentElement.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((q.top + q.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+
+  // Live status, winter season (December to 5 May)
+  const p = Object.fromEntries(new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+  const m = +p.month, d = +p.day, t = +p.hour * 60 + +p.minute;
+  const inSeason = m === 12 || m <= 4 || (m === 5 && d <= 5);
+  const st = $('#status');
+  if (inSeason) {
+    const close = m === 5 && d === 5 ? 1080 : 1170;
+    if (t >= 510 && t < close) { st.textContent = `Ouvert en ce moment, jusqu'à ${close === 1080 ? '18 h' : '19 h 30'}.`; }
+    else { st.textContent = t < 510 ? 'Le magasin ouvre ce matin à 8 h 30.' : 'Fermé pour ce soir, on rouvre demain à 8 h 30.'; }
+    st.hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
