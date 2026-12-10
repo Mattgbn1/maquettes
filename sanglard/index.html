@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Sanglard Sports, location de ski à Chamonix et Argentière depuis 1924 (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour Sanglard Sports : location de ski, d'alpinisme et de VTT à Chamonix et Argentière depuis 1924. Atelier Wintersteiger, bootfitting, livraison au chalet.">
+<meta property="og:title" content="Sanglard Sports, Chamonix, depuis 1924">
+<meta property="og:description" content="Location de ski et de matériel de montagne à Chamonix et Argentière.">
+<meta property="og:image" content="https://www.rentski.com/static/images/qui-sommes-nous-header.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101820">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23101820'/%3E%3Cpath d='M3 25 11 12l4 6 4-9 10 16z' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{
+  --nuit:#101820; --nuit2:#1B2833; --rouge:#D2232A; --glace:#E8EFF2; --blanc:#fff; --encre:#0E1419; --gris:#5C666E; --clair:#A8B6BF;
+  --d:'Bodoni Moda', 'Didot', Georgia, serif; --t:'Familjen Grotesk', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.62 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p,blockquote,figure{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:500;line-height:1;letter-spacing:-.02em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--rouge);outline-offset:3px}
+
+.demo{background:#000;color:#A8B6BF;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s,color .4s}
+.hdr.solid{background:#fff;color:var(--encre)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{font-family:var(--d);font-weight:600;font-size:28px;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.book{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--rouge);color:#fff;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.book:hover{background:#B01C22}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--nuit);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:44px;line-height:1.25;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:700}
+.menu-open .hdr{background:transparent;color:#fff}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1150px;overflow:hidden;background:var(--nuit);color:#fff}
+.hero .bg{position:absolute;inset:-5% 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,20,.5) 0%,rgba(8,14,20,0) 26%,rgba(8,14,20,.1) 55%,rgba(8,14,20,.8) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(52px,min(8.4vw,12.5vh),142px);max-width:8.6em}
+.hero .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px 60px;margin-top:30px}
+.hero .sub{font-size:19px;max-width:30em}
+.hero .acts{display:flex;gap:14px 26px;align-items:center;flex-wrap:wrap}
+.hero .acts a:not(.book){font-weight:700}
+.hero .book{min-height:58px;padding:0 30px;font-size:16px}
+
+/* 1924 */
+.year{padding:clamp(110px,13vw,190px) 0}
+.year .grid{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,7vw,120px);align-items:end}
+.year .num{font-family:var(--d);font-weight:400;font-size:clamp(130px,22vw,360px);line-height:.78;letter-spacing:-.05em;color:var(--nuit)}
+.year p.big{font-family:var(--d);font-size:clamp(28px,2.8vw,42px);line-height:1.18}
+.year p.small{color:var(--gris);font-size:18px;margin-top:26px;max-width:30em}
+.bw{margin-top:clamp(80px,10vw,140px);position:relative}
+.bw .ph{aspect-ratio:21/9}
+.bw figcaption{margin-top:14px;font-size:14px;color:var(--gris)}
+
+.ph{position:relative;overflow:hidden;background:var(--glace)}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;will-change:transform}
+
+/* Ridge */
+.ridge{background:var(--nuit);color:#fff;padding:clamp(110px,13vw,180px) 0 clamp(90px,10vw,140px);overflow:hidden}
+.h2{font-size:clamp(50px,6.8vw,108px)}
+.ridge .lead{color:var(--clair);font-size:19px;max-width:32em;margin-top:26px}
+.prof{position:relative;margin-top:clamp(50px,6vw,90px);aspect-ratio:1000/360}
+.prof svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.prof .line{fill:none;stroke:#fff;stroke-width:1.6}
+.prof .fill{fill:url(#fade);opacity:.5}
+.pt{position:absolute;transform:translate(-50%,-100%);text-align:center;opacity:0;transition:opacity .6s,transform .6s;white-space:nowrap;pointer-events:none}
+.pt.on{opacity:1;transform:translate(-50%,calc(-100% - 6px))}
+.pt b{display:block;font-family:var(--d);font-weight:500;font-size:clamp(17px,1.6vw,24px)}
+.pt span{font-size:14px;color:var(--clair)}
+.pt.shop b{color:#fff}
+.pt.shop span{color:#FF8A8E}
+.pt::after{content:'';display:block;width:1px;height:18px;background:rgba(255,255,255,.5);margin:6px auto 0}
+.pt.shop::after{background:var(--rouge);height:26px;width:2px}
+.shops{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);margin-top:clamp(60px,7vw,100px)}
+.shops h3{font-size:clamp(36px,3.4vw,54px);margin-bottom:14px}
+.shops p{color:#D5DEE3;max-width:30em}
+.shops .addr{color:#fff;font-weight:700;margin-top:16px}
+.shops a{font-weight:700}
+.extra{margin-top:clamp(50px,6vw,80px);color:var(--clair);max-width:44em}
+
+/* Services */
+.svc{padding:clamp(110px,13vw,190px) 0}
+.s-feature{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,100px);align-items:center}
+.s-feature + .s-feature{margin-top:clamp(90px,11vw,160px)}
+.s-feature.rev{grid-template-columns:5fr 7fr}
+.s-feature.rev .ph{order:2}
+.s-feature .ph{aspect-ratio:4/3}
+.s-feature h3{font-size:clamp(40px,4.4vw,70px);margin-bottom:22px}
+.s-feature p{font-size:18px;color:var(--gris);max-width:30em}
+.s-feature p + p{margin-top:12px}
+.more{margin-top:clamp(90px,11vw,160px);font-family:var(--d);font-size:clamp(28px,3vw,46px);line-height:1.25;max-width:24em}
+.more span{color:#97A3AB}
+
+/* Packs */
+.packs{background:var(--glace);padding:clamp(100px,12vw,170px) 0}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,4vw,64px);margin-top:clamp(50px,6vw,90px)}
+.p-grid h3{font-size:clamp(32px,2.8vw,44px);margin-bottom:12px}
+.p-grid p{color:var(--gris);max-width:24em}
+.p-grid .who{font-weight:700;color:var(--encre);margin-bottom:8px}
+.packs .go{margin-top:clamp(50px,6vw,80px)}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--nuit);color:#fff;text-decoration:none;font-weight:700;transition:background .25s}
+.go:hover{background:#000}
+
+/* Voices */
+.voices{padding:clamp(110px,13vw,180px) 0}
+.v-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,120px);align-items:center}
+.v-grid .ph{aspect-ratio:4/5}
+.v-grid blockquote{font-family:var(--d);font-size:clamp(28px,3vw,46px);line-height:1.2}
+.v-grid blockquote + blockquote{margin-top:46px;font-size:clamp(22px,2.1vw,32px);color:#3A444C}
+.v-grid cite{display:block;font-family:var(--t);font-style:normal;font-size:15px;color:var(--gris);margin-top:14px}
+
+/* Venir */
+.venir{padding:clamp(100px,12vw,170px) 0;background:var(--nuit);color:#fff}
+.vn{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.vn .shop{margin-top:38px}
+.vn .shop h3{font-size:clamp(30px,2.6vw,40px);margin-bottom:8px}
+.vn .shop p{color:#D5DEE3}
+.vn .shop a{font-weight:700;color:#fff}
+.vn .acts{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;margin-top:44px}
+.vn .acts a:not(.book){font-weight:700}
+.vn .acts .book{min-height:56px;padding:0 28px}
+.map{position:relative;min-height:480px;background:var(--nuit2)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.88) contrast(.9)}
+
+footer{background:#0A1016;color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(80px,16vw,260px);line-height:.8;letter-spacing:-.04em;margin-bottom:50px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .book{display:none}
+  .burger{display:block}
+  .year .grid,.shops,.s-feature,.s-feature.rev,.v-grid,.vn{grid-template-columns:1fr}
+  .s-feature.rev .ph{order:0}
+  .p-grid{grid-template-columns:1fr}
+  .pt span{display:none}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .bw .ph{aspect-ratio:4/3}
+  .pt b{font-size:14px}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .ph img,.bg{transform:none!important}
+  .pt{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour Sanglard Sports.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Sanglard Sports, accueil">Sanglard</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#magasins">Les magasins</a>
+      <a href="#services">Atelier et bootfitting</a>
+      <a href="#packs">Les packs</a>
+      <a href="#venir">Venir</a>
+    </nav>
+    <a class="book" href="https://www.rentski.com/location" target="_blank" rel="noopener">Louer en ligne</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#magasins">Les magasins</a>
+  <a href="#services">Atelier et bootfitting</a>
+  <a href="#packs">Les packs</a>
+  <a href="#venir">Venir</a>
+  <a class="small" href="https://www.rentski.com/location" target="_blank" rel="noopener">Louer votre matériel en ligne</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Sanglard Sports, Chamonix">
+  <div class="bg" id="herobg"></div>
+  <div class="wrap">
+    <h1>Louer ses skis à Chamonix, depuis 1924</h1>
+    <div class="row">
+      <p class="sub">Ski, snowboard, rando, alpinisme et VTT. Deux magasins dans la vallée, Chamonix et Argentière, et votre matériel livré au chalet.</p>
+      <div class="acts">
+        <a class="book" href="https://www.rentski.com/location" target="_blank" rel="noopener">Réserver votre matériel</a>
+        <a href="tel:+33450532470">04 50 53 24 70</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="year" aria-labelledby="year-t">
+  <div class="wrap">
+    <div class="grid">
+      <div class="num reveal" aria-hidden="true">1924</div>
+      <div>
+        <p class="big reveal" id="year-t">L'année des premiers Jeux olympiques d'hiver, ici même, à Chamonix. Sanglard ouvrait la même année.</p>
+        <p class="small reveal">Plus de cent ans plus tard, on loue toujours du ski en hiver et du matériel de montagne en été, choisi avec soin, entretenu chaque jour, avec des chaussures séchées et désinfectées entre deux clients.</p>
+      </div>
+    </div>
+    <figure class="bw">
+      <div class="ph"><img id="img-bw" alt="Une cordée de skieurs traversant un glacier, en noir et blanc" loading="lazy"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="ridge" id="magasins" aria-labelledby="ridge-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="ridge-t">Deux magasins, au pied des deux domaines</h2>
+    <p class="lead reveal">Chamonix à l'entrée de la ville, Argentière au pied des Grands Montets. Le seul magasin de sport de Chamonix à avoir aussi un pied sur les pistes.</p>
+    <div class="prof" id="prof" aria-hidden="true">
+      <svg viewBox="0 0 1000 360" preserveAspectRatio="none">
+        <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+        <path class="fill" id="pfill" d=""/>
+        <path class="line" id="pline" d="" pathLength="1000"/>
+      </svg>
+    </div>
+    <div class="shops">
+      <div class="reveal">
+        <h3>Chamonix</h3>
+        <p>Le magasin principal, ouvert toute l'année, face au parking du Mont-Blanc. Un parking privé à l'arrière pour charger les skis sans stress.</p>
+        <p class="addr">199 place du Mont-Blanc, <a href="tel:+33450532470">04 50 53 24 70</a></p>
+      </div>
+      <div class="reveal">
+        <h3>Argentière</h3>
+        <p>Au pied des Grands Montets, juste à côté de la télécabine de Plan Joran. Des consignes sécurisées, et chauffées, pour vos skis et vos chaussures.</p>
+        <p class="addr">98 chemin de la Glacière, <a href="tel:+33450540527">04 50 54 05 27</a></p>
+      </div>
+    </div>
+    <p class="extra reveal">Et deux points Skimium de plus dans la vallée : à l'hôtel Les Aiglons, et avenue de l'Aiguille du Midi.</p>
+  </div>
+</section>
+
+<section class="svc" id="services" aria-label="Services">
+  <div class="wrap">
+    <article class="s-feature">
+      <div class="ph"><img id="img-atelier" alt="L'atelier de préparation des skis, machines Wintersteiger" loading="lazy"></div>
+      <div>
+        <h3 class="reveal">L'atelier le plus moderne de la vallée</h3>
+        <p class="reveal">Équipé par Wintersteiger, la référence autrichienne de la préparation de ski. Affûtage, fartage, réparation : vos skis repartent comme neufs.</p>
+      </div>
+    </article>
+    <article class="s-feature rev">
+      <div class="ph"><img id="img-boot" alt="L'espace bootfitting, banc en bois et machines de formage des chaussures" loading="lazy"></div>
+      <div>
+        <h3 class="reveal">Le bootfitting, par deux anciens de la Coupe du monde</h3>
+        <p class="reveal">Jules et Damien ont préparé le matériel des coureurs. Ils vous reçoivent sur rendez-vous pour prendre soin de vos pieds et vous guider dans le choix de vos chaussures.</p>
+      </div>
+    </article>
+    <p class="more reveal">Livraison gratuite au chalet ou à l'hôtel, navette aller-retour dès 4 personnes, forfaits en vente au magasin, location de vêtements <span>et, l'été, les VTT récupérés directement à votre hôtel.</span></p>
+  </div>
+</section>
+
+<section class="packs" id="packs" aria-labelledby="packs-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="packs-t">Trois packs pour l'hiver</h2>
+    <div class="p-grid">
+      <div class="reveal"><h3>Expérience</h3><p class="who">Pour les bons skieurs</p><p>Des skis haut de gamme, dernière génération, pour un maximum de sensations.</p></div>
+      <div class="reveal"><h3>Émotion</h3><p class="who">Pour le skieur occasionnel</p><p>De quoi profiter de sensations, en toute sérénité.</p></div>
+      <div class="reveal"><h3>Progression</h3><p class="who">Pour ceux qui débutent</p><p>Pour le skieur qui a déjà quelques jours de pistes derrière lui.</p></div>
+    </div>
+    <a class="go reveal" href="https://www.rentski.com/location" target="_blank" rel="noopener">Voir les tarifs et réserver</a>
+  </div>
+</section>
+
+<section class="voices" aria-labelledby="voices-t">
+  <div class="wrap v-grid">
+    <div class="ph"><img id="img-boots" alt="Des chaussures d'alpinisme posées sur une rambarde en altitude, un chocard à côté" loading="lazy"></div>
+    <div>
+      <h2 class="h2 reveal" id="voices-t" style="margin-bottom:46px">Ce qu'en disent les clients</h2>
+      <blockquote class="reveal">« Les crampons bien affûtés ont été un facteur de réussite de notre sortie. »<cite>Un client, location de matériel d'alpinisme</cite></blockquote>
+      <blockquote class="reveal">« J'avais réservé en avance et tout était déjà prêt. »<cite>Julie, location estivale</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap vn">
+    <div>
+      <h2 class="h2 reveal" id="venir-t">Venir</h2>
+      <div class="shop"><h3>Chamonix</h3><p>199 place du Mont-Blanc, ouvert toute l'année. Parking privé.<br><a href="tel:+33450532470">04 50 53 24 70</a></p></div>
+      <div class="shop"><h3>Argentière</h3><p>98 chemin de la Glacière, au pied des Grands Montets.<br><a href="tel:+33450540527">04 50 54 05 27</a></p></div>
+      <div class="acts">
+        <a class="book" href="https://www.rentski.com/location" target="_blank" rel="noopener">Louer en ligne</a>
+        <a href="mailto:contact@rentski.com">contact@rentski.com</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès au magasin Sanglard Sports de Chamonix" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.8650%2C45.9205%2C6.8815%2C45.9290&amp;layer=mapnik&amp;marker=45.9247414%2C6.8732962"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Sanglard</div>
+    <div class="foot">
+      <p>Chamonix et Argentière, depuis 1924.</p>
+      <p><a href="https://www.instagram.com/sanglard_sports/" target="_blank" rel="noopener">Instagram</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Textes et photos : Sanglard Sports et Google Maps.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const G = (id, w, h) => `https://lh3.googleusercontent.com/gps-cs-s/${id}=w${w}-h${h}-k-no`;
+  const P = {
+    skier: 'ANWiy9TvWStiUiM8mMHCnc3HsY05YfN7dKXSIviaHgF33wZTwLmxjiayvq1qzCMsqCUvgcAtXYfdjaWOMDj_cIULl_EvxxAOBR3gjNg0bye1gz6-mbL0jUSCL2km0o8VAjHqXdOwv-tQZBrrOrvb',
+    boot: 'ANWiy9QOkMAOe3Zi6dYKig2h9BHP4Cid5Cwyx78601K0bkjKGxMD1l9YfkZ5cMI1pb0BEebIKciGiagNEP7kMDjz3yvfVQcZTxU9zMRI0j-JeAMW75N-ylcOTIhgQiWku6ZCQrnJbScWAQ',
+    atelier: 'ANWiy9SPJ-8QPCYzxr5KUVw-Cym_1YRjR_WxDiHIHLSm_qfdiDQfQ1M8qBRa7ZLLpOIr0MPXYzCzWkJuKgOdyihEdyJVKJxdD9GLSULkalqhcfePlQ80fbryxvXhBixryVNJv5OfKuD3LiwZsYgW',
+    chough: 'ANWiy9SURQGWfkWZZj-o2pp86hdFIRfGHDvfVA_UPfpoq1kWgjityN6gvVuq-_ZVH8uL32wEUES9h4VbL1W7r7B93Auk_aFWwB3Nifq2GmsDOdyHeNnXkjVktwfp1mNvx6FWLZlCWy2aWiGVsn2M',
+  };
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  $('#herobg').innerHTML = `<img src="${G(P.skier, 2400, 1600)}" alt="Un skieur face au massif du Mont-Blanc, sur une piste damée" fetchpriority="high" referrerpolicy="no-referrer">`;
+  set('img-bw', 'https://www.rentski.com/static/images/qui-sommes-nous-header.webp');
+  set('img-atelier', G(P.atelier, 1400, 1050));
+  set('img-boot', G(P.boot, 1400, 1050));
+  set('img-boots', G(P.chough, 1100, 1380));
+
+  // The valley profile: Mont Blanc to the Grands Montets, drawn as you scroll
+  const PTS = [
+    { x: 0, alt: 3400 }, { x: 60, alt: 4100 }, { x: 110, alt: 4805, n: 'Mont Blanc', a: '4 805 m' }, { x: 160, alt: 4300 }, { x: 200, alt: 3900 },
+    { x: 250, alt: 3842, n: 'Aiguille du Midi', a: '3 842 m' }, { x: 300, alt: 3100 }, { x: 350, alt: 2000 }, { x: 395, alt: 1150 },
+    { x: 430, alt: 1035, n: 'Chamonix', a: 'Sanglard, 1 035 m', shop: true }, { x: 480, alt: 1080 }, { x: 560, alt: 1150 }, { x: 640, alt: 1200 },
+    { x: 700, alt: 1252, n: 'Argentière', a: 'Sanglard, 1 252 m', shop: true }, { x: 760, alt: 1900 }, { x: 820, alt: 2700 },
+    { x: 870, alt: 3275, n: 'Grands Montets', a: '3 275 m' }, { x: 920, alt: 3500 }, { x: 960, alt: 3000 }, { x: 1000, alt: 3300 },
+  ];
+  const Y = (alt) => 350 - ((alt - 900) / (4900 - 900)) * 330;
+  const smooth = (pts) => {
+    let d = `M${pts[0].x},${Y(pts[0].alt).toFixed(1)}`;
+    for (let i = 1; i < pts.length; i++) {
+      const p0 = pts[i - 1], p1 = pts[i], mx = (p0.x + p1.x) / 2;
+      d += ` C${mx},${Y(p0.alt).toFixed(1)} ${mx},${Y(p1.alt).toFixed(1)} ${p1.x},${Y(p1.alt).toFixed(1)}`;
+    }
+    return d;
+  };
+  const line = $('#pline'), fill = $('#pfill'), prof = $('#prof');
+  const d = smooth(PTS);
+  line.setAttribute('d', d);
+  fill.setAttribute('d', d + ' L1000,360 L0,360 Z');
+  const labels = PTS.filter((p) => p.n).map((p) => {
+    const el = document.createElement('div');
+    el.className = 'pt' + (p.shop ? ' shop' : '');
+    el.style.left = (p.x / 10) + '%';
+    el.style.top = (Y(p.alt) / 360 * 100) + '%';
+    el.innerHTML = `<b>${p.n}</b><span>${p.a}</span>`;
+    prof.appendChild(el);
+    return { el, x: p.x };
+  });
+  const len = 1000;
+  line.style.strokeDasharray = len;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const drawProfile = () => {
+    let k = 1;
+    if (!reduce) {
+      const r = prof.getBoundingClientRect();
+      k = Math.min(1, Math.max(0, (innerHeight * .92 - r.top) / (innerHeight * .6)));
+    }
+    line.style.strokeDashoffset = (len * (1 - k)).toFixed(1);
+    fill.style.clipPath = `inset(0 ${(100 - k * 100).toFixed(1)}% 0 0)`;
+    labels.forEach((l) => l.el.classList.toggle('on', k * 1000 >= l.x - 5));
+  };
+
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg');
+  const pars = [...document.querySelectorAll('.ph img')];
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    drawProfile();
+    if (reduce) return;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .22).toFixed(1)}px,0)`;
+    for (const im of pars) {
+      const q = im.parentElement.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((q.top + q.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
