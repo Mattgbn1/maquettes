@@ -64,7 +64,8 @@ h1,h2,h3{font-family:var(--s);font-weight:300;line-height:1;letter-spacing:-.02e
 .hero .then{clip-path:inset(0 calc(100% - var(--x,38%)) 0 0)}
 .hero .then img{filter:grayscale(1) sepia(.18) contrast(1.05);object-position:50% 35%}
 @keyframes in{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,15,.5) 0%,rgba(10,12,15,0) 24%,rgba(10,12,15,0) 48%,rgba(10,12,15,.8) 100%);pointer-events:none}
+.hero .shade{position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 25% 78%,rgba(10,12,15,.55),rgba(10,12,15,0) 75%),linear-gradient(180deg,rgba(10,12,15,.55) 0%,rgba(10,12,15,.05) 24%,rgba(10,12,15,.1) 45%,rgba(10,12,15,.85) 100%);pointer-events:none}
+.hero h1,.hero .sub{text-shadow:0 2px 24px rgba(0,0,0,.45)}
 .split{position:absolute;top:0;bottom:0;left:var(--x,38%);width:0;z-index:3;pointer-events:none}
 .split::before{content:'';position:absolute;top:0;bottom:0;left:-.5px;width:1px;background:rgba(255,255,255,.75)}
 .knob{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);display:grid;place-items:center;pointer-events:auto;cursor:ew-resize;border:0;color:#fff}
