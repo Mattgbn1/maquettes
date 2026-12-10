@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Le Fournil de mon Père, boulangerie de la famille Neveu autour du lac d'Annecy depuis 1944 (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour Le Fournil de mon Père : la boulangerie de la famille Neveu depuis 1944, à Annecy-le-Vieux, Menthon-Saint-Bernard et Talloires. Pains au levain, pâtisseries régionales, White Pearl, meilleur sandwich de France 2016.">
+<meta property="og:title" content="Le Fournil de mon Père, depuis 1944">
+<meta property="og:description" content="Quatre générations de boulangers Neveu, autour du lac d'Annecy.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C1916">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C1916'/%3E%3Cpath d='M9 22c3-7 9-11 14-12M11 17l3 3M14 13l3 3M18 11l2 3' stroke='%23F3A81E' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --four:#1C1916; --four2:#2A2521; --ble:#F3A81E; --blanc:#fff; --farine:#F3F3F1; --encre:#181513; --gris:#67605A; --clair:#BDB4AC;
+  --d:'Caprasimo', 'Cooper Black', Georgia, serif; --t:'Instrument Sans', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.62 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1;letter-spacing:-.01em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--ble);outline-offset:3px}
+
+.demo{background:#000;color:#BDB4AC;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s}
+.hdr.solid{background:var(--four)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{font-family:var(--d);font-size:26px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--ble)}
+.order{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ble);color:var(--four);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.order:hover{background:#F8BD4F}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--four);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:46px;line-height:1.2;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;color:var(--ble)}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1100px;overflow:hidden;background:var(--four);color:#fff}
+.hero .bg{position:absolute;inset:-5% 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,17,15,.8) 0%,rgba(20,17,15,.45) 45%,rgba(20,17,15,.15) 80%),linear-gradient(180deg,rgba(20,17,15,.4) 0%,rgba(20,17,15,0) 25%,rgba(20,17,15,0) 60%,rgba(20,17,15,.6) 100%)}
+.scores{position:absolute;inset:0;z-index:2;pointer-events:none}
+.scores path{fill:none;stroke:var(--ble);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:cut .55s cubic-bezier(.6,0,.2,1) forwards;opacity:.9}
+.scores path:nth-child(2){animation-delay:.35s}
+.scores path:nth-child(3){animation-delay:.7s}
+.scores path:nth-child(4){animation-delay:1.05s}
+@keyframes cut{to{stroke-dashoffset:0}}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:3;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(58px,min(8.4vw,13vh),146px);max-width:8.4em}
+.hero .sub{font-size:19px;max-width:30em;margin-top:24px}
+.hero .acts{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.hero .acts a:not(.order){font-weight:600}
+.hero .order{min-height:58px;padding:0 30px;font-size:16px}
+
+/* Gens */
+.gens{padding:clamp(110px,13vw,190px) 0}
+.g-head{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,6vw,100px);align-items:end}
+.h2{font-size:clamp(52px,6.8vw,108px)}
+.g-head p{font-size:18px;color:var(--gris);max-width:30em}
+.g-list{margin-top:clamp(70px,9vw,120px);display:grid;gap:clamp(60px,8vw,110px)}
+.g{display:grid;grid-template-columns:3fr 5fr 4fr;gap:clamp(24px,4vw,64px);align-items:start}
+.g .yr{font-family:var(--d);font-size:clamp(64px,7vw,116px);line-height:.85;color:var(--ble)}
+.g h3{font-size:clamp(28px,2.4vw,38px);line-height:1.1;margin-bottom:14px}
+.g p{font-size:18px;color:var(--gris)}
+.g .ph{aspect-ratio:3/2;margin-top:6px}
+
+.ph{position:relative;overflow:hidden;background:var(--farine)}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;will-change:transform}
+
+/* Fournil (B&W) */
+.fournil{background:var(--four);color:#fff;padding:clamp(110px,13vw,190px) 0}
+.f-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,22px);align-items:start;margin-top:clamp(60px,7vw,100px)}
+.f-grid .a{grid-column:1/5;aspect-ratio:2/3}
+.f-grid .b{grid-column:5/9;aspect-ratio:2/3;margin-top:16%}
+.f-grid .c{grid-column:9/13;aspect-ratio:2/3;margin-top:6%}
+.fournil .lead{font-size:20px;max-width:32em;color:#E7DED6;margin-top:26px}
+.tranch{display:grid;grid-template-columns:5fr 7fr;gap:clamp(30px,5vw,80px);margin-top:clamp(80px,10vw,140px);align-items:end}
+.tranch .kg{font-family:var(--d);font-size:clamp(90px,12vw,190px);line-height:.85;color:var(--ble)}
+.tranch .kg small{font-size:.32em;margin-left:.1em}
+.tranch h3{font-size:clamp(34px,3vw,48px);margin-bottom:12px}
+.tranch p{color:#D9CFC6;max-width:32em}
+
+/* Vitrine */
+.vit{padding:clamp(110px,13vw,190px) 0}
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px);margin-top:clamp(60px,7vw,100px)}
+.item .ph{aspect-ratio:4/3}
+.item h3{font-size:clamp(28px,2.4vw,38px);margin-top:20px}
+.item .tag{font-weight:600;color:#B9740C;margin-top:6px}
+.item p{color:var(--gris);margin-top:8px;max-width:28em}
+.v-grid .item:nth-child(3n+2){margin-top:8%}
+
+/* Boutiques */
+.shops{background:var(--farine);padding:clamp(100px,12vw,170px) 0}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,4vw,64px);margin-top:clamp(50px,6vw,90px)}
+.s-grid h3{font-size:clamp(32px,2.8vw,44px);margin-bottom:12px}
+.s-grid p{color:var(--gris)}
+.s-grid .when{color:var(--encre);margin-top:10px}
+.s-grid a{font-weight:600}
+.map{position:relative;aspect-ratio:21/8;margin-top:clamp(60px,7vw,100px);background:#e5e3df}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.9)}
+
+footer{background:var(--four);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(60px,11vw,190px);line-height:.9;margin-bottom:50px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .order{display:none}
+  .burger{display:block}
+  .g-head,.tranch{grid-template-columns:1fr}
+  .g{grid-template-columns:1fr 2fr}
+  .g .ph{grid-column:1/3}
+  .v-grid,.s-grid{grid-template-columns:1fr 1fr}
+  .v-grid .item:nth-child(3n+2){margin-top:0}
+  .map{aspect-ratio:4/3}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .g{grid-template-columns:1fr}
+  .g .ph{grid-column:auto}
+  .v-grid,.s-grid{grid-template-columns:1fr}
+  .f-grid .a,.f-grid .b,.f-grid .c{grid-column:span 12;margin-top:0;aspect-ratio:4/5}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .scores path{stroke-dashoffset:0}
+  .reveal{opacity:1;transform:none}
+  .ph img,.bg{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour Le Fournil de mon Père.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Le Fournil de mon Père, accueil">Le Fournil de mon Père</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#famille">La famille</a>
+      <a href="#fournil">Le fournil</a>
+      <a href="#vitrine">La vitrine</a>
+      <a href="#boutiques">Les boutiques</a>
+    </nav>
+    <a class="order" href="https://lefournildemonpere.com/commande/" target="_blank" rel="noopener">Commander en ligne</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#famille">La famille</a>
+  <a href="#fournil">Le fournil</a>
+  <a href="#vitrine">La vitrine</a>
+  <a href="#boutiques">Les boutiques</a>
+  <a class="small" href="https://lefournildemonpere.com/commande/" target="_blank" rel="noopener">Commander en ligne</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Le Fournil de mon Père">
+  <div class="bg" id="herobg"></div>
+  <svg class="scores" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path pathLength="1" d="M1040 220 C 1110 175, 1190 160, 1270 170"/>
+    <path pathLength="1" d="M1070 290 C 1140 245, 1220 230, 1300 240"/>
+    <path pathLength="1" d="M1100 360 C 1170 315, 1250 300, 1330 310"/>
+    <path pathLength="1" d="M1130 430 C 1200 385, 1280 370, 1360 380"/>
+  </svg>
+  <div class="wrap">
+    <h1>Du pain Neveu, depuis 1944</h1>
+    <p class="sub">La boulangerie de la même famille depuis quatre générations, avec trois boutiques autour du lac d'Annecy.</p>
+    <div class="acts">
+      <a class="order" href="https://lefournildemonpere.com/commande/" target="_blank" rel="noopener">Commander en ligne</a>
+      <a href="#boutiques">Trouver une boutique</a>
+    </div>
+  </div>
+</section>
+
+<section class="gens" id="famille" aria-labelledby="gens-t">
+  <div class="wrap">
+    <div class="g-head">
+      <h2 class="h2 reveal" id="gens-t">Quatre générations de Neveu</h2>
+      <p class="reveal">Si vous demandez à un Neveu ce qu'est la boulangerie, il vous répondra simplement : la famille.</p>
+    </div>
+    <div class="g-list">
+      <article class="g reveal"><p class="yr">1944</p><div><h3>Pierre Neveu, dit la Gringole</h3><p>Il transforme une menuiserie en boulangerie, et allume la flamme que la famille garde depuis.</p></div></article>
+      <article class="g reveal"><p class="yr">1954</p><div><h3>Guy et Agnès Neveu</h3><p>Ils reprennent la boulangerie et font la réputation de la maison, à La Meule de Pierre. Guy crée le Paillasson, le pain historique de la famille.</p></div><div class="ph"><img id="h1" alt="Une photo ancienne d'Agnès et Guy Neveu à La Meule de Pierre" loading="lazy"></div></article>
+      <article class="g reveal"><p class="yr">1974</p><div><h3>Mireille, Jean-Pierre et Fabienne</h3><p>Mireille accueille tout Annecy à Albigny. En 1980, Jean-Pierre, pâtissier autodidacte, se lance avec Fabienne, son épouse et le pilier de la maison.</p></div><div class="ph"><img id="h2" alt="Mireille et Jean-Pierre Neveu devant la boulangerie d'Albigny" loading="lazy"></div></article>
+      <article class="g reveal"><p class="yr">1984</p><div><h3>Kevin, Lolita, Pénélope et Léonard</h3><p>Kevin grandit la nuit dans le fournil, part huit ans chez les Compagnons, de Lyon à Naples et jusqu'aux États-Unis, puis revient reprendre le flambeau avec ses frères et sœurs.</p></div><div class="ph"><img id="h3" alt="La famille Neveu réunie derrière une table couverte de pains" loading="lazy"></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="fournil" id="fournil" aria-labelledby="four-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="four-t">La nuit, au fournil</h2>
+    <p class="lead reveal">Des farines de Savoie, du levain maison, du sel de Guérande et du temps. Beaucoup de temps.</p>
+    <div class="f-grid">
+      <div class="ph a"><img id="f1" alt="Un boulanger saupoudre de la farine au tamis, en noir et blanc" loading="lazy"></div>
+      <div class="ph b"><img id="f2" alt="La lame qui grigne un pain avant la cuisson, en noir et blanc" loading="lazy"></div>
+      <div class="ph c"><img id="f3" alt="Un boulanger porte une planche de pâtons, en noir et blanc" loading="lazy"></div>
+    </div>
+    <div class="tranch">
+      <p class="kg reveal" aria-hidden="true">2,8<small>kg</small></p>
+      <div class="reveal">
+        <h3>Le Tranchoir</h3>
+        <p>Rapporté par Kevin de son Tour de France : un pain de près de trois kilos, au levain et sans levure, avec du blé exclusivement savoyard. Une fermentation lente pour un pain qui se garde, et qu'on coupe dans l'épaisseur comme les tranchoirs d'autrefois.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vit" id="vitrine" aria-labelledby="vit-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="vit-t">Dans la vitrine</h2>
+    <div class="v-grid">
+      <article class="item reveal"><div class="ph"><img id="p1" alt="Un pain rond aux amandes et noisettes, coupé en deux" loading="lazy"></div><h3>Miel, amandes et noisettes</h3><p class="tag">Recette tenue secrète</p><p>Noisettes romaines, amandes entières et miel. Parfait avec le foie gras ou les fromages.</p></article>
+      <article class="item reveal"><div class="ph"><img id="p2" alt="Le White Pearl, sandwich au jambon et au chèvre dans une baguette" loading="lazy"></div><h3>White Pearl</h3><p class="tag">Meilleur sandwich de France 2016</p><p>Jambon de pays rôti au miel à basse température et bûchette de chèvre frais.</p></article>
+      <article class="item reveal"><div class="ph"><img id="p3" alt="Une tarte aux pommes paysanne, une part coupée" loading="lazy"></div><h3>La Paysanne</h3><p class="tag">Pâtisserie régionale</p><p>Une tarte aux pommes généreuse, qui gagne les concours de goût plutôt que de beauté.</p></article>
+      <article class="item reveal"><div class="ph"><img id="p4" alt="Une Rose des Aravis, feuilletage roulé au jambon et à l'abondance" loading="lazy"></div><h3>Rose des Aravis</h3><p class="tag">Née à La Meilleure Boulangerie de France</p><p>Jambon de pays, oignons frits, béchamel à l'abondance et noix.</p></article>
+      <article class="item reveal"><div class="ph"><img id="p5" alt="Un Saint-Genix, brioche aux pralines, tranchée" loading="lazy"></div><h3>Saint-Genix</h3><p class="tag">Brioche aux pralines</p><p>Une brioche tendre au cœur rempli de pralines.</p></article>
+      <article class="item reveal"><div class="ph"><img id="p6" alt="Un grand pain rond à la croûte bien cuite, coupé en deux" loading="lazy"></div><h3>Le Paillasson</h3><p class="tag">Le pain de la famille depuis 1980</p><p>Une création de Guy Neveu : croûte bien cuite, mie douce.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="shops" id="boutiques" aria-labelledby="shops-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="shops-t">Trois boutiques au bord du lac</h2>
+    <div class="s-grid">
+      <div class="reveal"><h3>Annecy-le-Vieux</h3><p>111 route de Thônes, 74940 Annecy</p><p class="when">Du mardi au dimanche, de 6 h 30 à 20 h.</p><p><a href="tel:+33450448942">04 50 44 89 42</a></p></div>
+      <div class="reveal"><h3>Menthon-Saint-Bernard</h3><p>12 route de Ramponnet</p><p class="when">Du mardi au dimanche, de 7 h à 19 h 30.</p><p><a href="tel:+33450601351">04 50 60 13 51</a></p></div>
+      <div class="reveal"><h3>Talloires</h3><p>Chef-lieu, Talloires-Montmin</p><p class="when">Du mardi au dimanche, de 7 h 30 à 19 h l'été, et jusqu'à 13 h l'hiver.</p><p><a href="tel:+33450607136">04 50 60 71 36</a></p></div>
+    </div>
+    <div class="map"><iframe title="Plan des trois boutiques autour du lac d'Annecy" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.1350%2C45.8000%2C6.2900%2C45.9350&amp;layer=mapnik&amp;marker=45.9220650%2C6.1762550"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Le Fournil de mon Père</div>
+    <div class="foot">
+      <p>Annecy-le-Vieux, Menthon-Saint-Bernard et Talloires.</p>
+      <p><a href="https://www.instagram.com/lefournildemonpere/" target="_blank" rel="noopener">Instagram</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Textes et photos : Le Fournil de mon Père.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const C = (f) => `https://lefournildemonpere.com/templates/yootheme/cache/${f}`;
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  $('#herobg').innerHTML = `<img src="${C('fabrication-pain-d2c00728.jpeg')}" alt="Une grosse miche à la croûte dorée, sur fond sombre" fetchpriority="high" referrerpolicy="no-referrer">`;
+  set('h1', C('boulangerie-meule-3-c4382927.jpeg'));
+  set('h2', C('boulangerie-mireille-2-551158e1.jpeg'));
+  set('h3', C('famille-neveu-fond-3-72206a01.jpeg'));
+  set('f1', C('boulangerie-1-34a28f23.jpeg'));
+  set('f2', C('boulangerie-3-60f2ffe7.jpeg'));
+  set('f3', C('boulangerie-6-e27a260d.jpeg'));
+  set('p1', C('pain-1-05776c32.jpeg'));
+  set('p2', C('sandwich-3-b633d6a5.jpeg'));
+  set('p3', C('tarte-2-16db9464.jpeg'));
+  set('p4', C('rose-des-aravis-f81a99f5.jpeg'));
+  set('p5', C('saint-genix-3-15443e07.jpeg'));
+  set('p6', C('pain-4-7ab2bdaa.jpeg'));
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg');
+  const pars = [...document.querySelectorAll('.ph img')];
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    if (reduce) return;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .22).toFixed(1)}px,0)`;
+    for (const im of pars) {
+      const q = im.parentElement.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((q.top + q.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
