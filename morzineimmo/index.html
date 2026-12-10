@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Morzine Immobilier, agence immobilière aux Portes du Soleil depuis plus de 40 ans (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour Morzine Immobilier : chalets, appartements, corps de ferme et terrains à Morzine, Les Gets, Montriond et dans la vallée d'Aulps. Vente, location, estimation.">
+<meta property="og:title" content="Morzine Immobilier">
+<meta property="og:description" content="Chalets, appartements et fermes aux Portes du Soleil, depuis plus de 40 ans.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1E2830">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231E2830'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='18' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ardoise:#1E2830; --ardoise2:#2B3843; --rouge:#B3161F; --blanc:#fff; --neige:#F1F3F4; --encre:#11171C; --gris:#5D666E; --clair:#AAB4BC;
+  --d:'EB Garamond', Garamond, Georgia, serif; --t:'Albert Sans', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.62 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1;letter-spacing:-.015em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--rouge);outline-offset:3px}
+
+.demo{background:#000;color:#AAB4BC;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s,color .4s}
+.hdr.solid{background:#fff;color:var(--encre)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{font-family:var(--d);font-size:28px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--rouge);color:#fff;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.cta:hover{background:#8F1118}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--ardoise);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:46px;line-height:1.2;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600}
+.menu-open .hdr{background:transparent;color:#fff}
+
+/* Hero slideshow */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1150px;overflow:hidden;background:var(--ardoise);color:#fff}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.6s ease,transform 9s linear}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,17,21,.6) 0%,rgba(12,17,21,.2) 55%,rgba(12,17,21,0) 80%),linear-gradient(180deg,rgba(12,17,21,.45) 0%,rgba(12,17,21,0) 25%,rgba(12,17,21,0) 55%,rgba(12,17,21,.75) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(58px,min(8.6vw,13vh),150px);max-width:9em}
+.hero .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 60px;margin-top:28px}
+.hero .sub{font-size:19px;max-width:30em}
+.hero .acts{display:flex;gap:14px 26px;align-items:center;flex-wrap:wrap}
+.hero .acts a:not(.cta){font-weight:600}
+.hero .cta{min-height:58px;padding:0 30px;font-size:16px}
+.hero .cap{position:absolute;right:var(--g);top:calc(var(--top,36px) + 104px);z-index:2;font-family:var(--d);font-style:italic;font-size:20px;opacity:.9}
+
+/* Intro */
+.intro{padding:clamp(110px,13vw,190px) 0}
+.in-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,120px);align-items:start}
+.in-grid .forty{font-family:var(--d);font-size:clamp(150px,22vw,360px);line-height:.75;letter-spacing:-.04em;color:var(--ardoise)}
+.in-grid .forty small{display:block;font-family:var(--t);font-size:17px;letter-spacing:0;color:var(--gris);margin-top:22px;line-height:1.5}
+.in-grid p.big{font-family:var(--d);font-size:clamp(30px,3.2vw,50px);line-height:1.16}
+.in-grid p.small{font-size:18px;color:var(--gris);margin-top:28px;max-width:32em}
+.villages{margin-top:clamp(80px,10vw,140px);font-family:var(--d);font-size:clamp(30px,3.4vw,54px);line-height:1.2;max-width:22em}
+.villages span{color:#9AA3AB}
+
+/* Listings */
+.biens{background:var(--neige);padding:clamp(100px,12vw,170px) 0}
+.b-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 40px;margin-bottom:clamp(50px,6vw,90px)}
+.h2{font-size:clamp(52px,7vw,112px)}
+.b-head a{font-weight:600}
+.b-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,36px)}
+.bien{text-decoration:none;display:block}
+.bien .ph{aspect-ratio:4/5}
+.bien .ph img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.bien:hover .ph img{transform:scale(1.04)}
+.bien .where{font-size:15px;color:var(--gris);margin-top:18px}
+.bien h3{font-size:clamp(26px,2.2vw,34px);line-height:1.1;margin-top:6px}
+.bien .price{font-weight:600;margin-top:10px}
+.b-grid .bien:nth-child(2){margin-top:12%}
+
+.ph{position:relative;overflow:hidden;background:#dfe3e6}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Interiors band */
+.band{padding:clamp(110px,13vw,190px) 0}
+.ba-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,24px);align-items:start}
+.ba-grid .a{grid-column:1/8;aspect-ratio:3/2}
+.ba-grid .b{grid-column:8/13;aspect-ratio:4/5;margin-top:22%}
+.ba-grid .c{grid-column:3/8;aspect-ratio:4/3;margin-top:-8%}
+.ba-text{max-width:30em;margin-top:clamp(40px,5vw,70px);margin-left:auto}
+.ba-text p.big{font-family:var(--d);font-size:clamp(28px,2.8vw,42px);line-height:1.2}
+.ba-text p{color:var(--gris);font-size:18px;margin-top:18px}
+
+/* Services */
+.svc{background:var(--ardoise);color:#fff;padding:clamp(110px,13vw,180px) 0}
+.sv-list{margin-top:clamp(50px,6vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,80px) clamp(40px,6vw,100px)}
+.sv-list h3{font-size:clamp(36px,3.4vw,54px);margin-bottom:12px}
+.sv-list p{color:#D3DAE0;max-width:30em}
+.sv-list a{color:#fff;font-weight:600}
+
+/* Venir */
+.venir{padding:clamp(100px,12vw,170px) 0}
+.vn{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.vn .ag{margin-top:34px}
+.vn .ag h3{font-size:clamp(30px,2.6vw,40px);margin-bottom:6px}
+.vn .ag p{color:var(--gris)}
+.vn .acts{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;margin-top:40px}
+.vn .acts a:not(.cta){font-weight:600}
+.vn .acts .cta{min-height:56px;padding:0 28px}
+.map{position:relative;min-height:480px;background:var(--neige)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.9)}
+
+footer{background:var(--ardoise);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(70px,13vw,220px);line-height:.85;margin-bottom:50px;letter-spacing:-.03em}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .cta{display:none}
+  .burger{display:block}
+  .in-grid,.vn,.sv-list{grid-template-columns:1fr}
+  .b-grid{grid-template-columns:1fr 1fr}
+  .b-grid .bien:nth-child(2){margin-top:0}
+  .hero .cap{display:none}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .b-grid{grid-template-columns:1fr}
+  .ba-grid .a,.ba-grid .b,.ba-grid .c{grid-column:1/13;margin-top:0}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour Morzine Immobilier.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Morzine Immobilier, accueil">Morzine Immobilier</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#biens">Acheter</a>
+      <a href="#services">Vendre et louer</a>
+      <a href="#agence">L'agence</a>
+      <a href="#venir">Nous trouver</a>
+    </nav>
+    <a class="cta" href="https://morzine-immo.com/fr/estimation-de-votre-bien" target="_blank" rel="noopener">Estimer mon bien</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#biens">Acheter</a>
+  <a href="#services">Vendre et louer</a>
+  <a href="#agence">L'agence</a>
+  <a href="#venir">Nous trouver</a>
+  <a class="small" href="tel:+33450791309">Appeler l'agence, 04 50 79 13 09</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Morzine Immobilier">
+  <div class="slides" id="slides" aria-hidden="true"></div>
+  <p class="cap" id="cap" aria-hidden="true"></p>
+  <div class="wrap">
+    <h1>Votre chalet aux Portes du Soleil</h1>
+    <div class="row">
+      <p class="sub">Chalets, appartements, corps de ferme et terrains à Morzine, aux Gets et dans la vallée d'Aulps. Une agence d'ici, depuis plus de quarante ans.</p>
+      <div class="acts">
+        <a class="cta" href="https://morzine-immo.com/fr/tous-nos-biens" target="_blank" rel="noopener">Voir tous nos biens</a>
+        <a href="tel:+33450791309">04 50 79 13 09</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="intro" id="agence" aria-labelledby="in-t">
+  <div class="wrap">
+    <div class="in-grid">
+      <p class="forty reveal" aria-hidden="true">40<small>ans à vendre et à louer des chalets dans la vallée.</small></p>
+      <div>
+        <p class="big reveal" id="in-t">On connaît chaque quartier, chaque pente, chaque notaire et chaque artisan du coin. C'est ce qui fait qu'une vente se passe bien.</p>
+        <p class="small reveal">Notre équipe est française et britannique : on vous répond dans votre langue, que vous achetiez votre premier pied-à-terre ou que vous vendiez la ferme de famille.</p>
+      </div>
+    </div>
+    <p class="villages reveal">Morzine, Les Gets, Montriond, Saint-Jean-d'Aulps, Seytroux, <span>Essert-Romand, La Côte-d'Arbroz et Le Biot.</span></p>
+  </div>
+</section>
+
+<section class="biens" id="biens" aria-labelledby="biens-t">
+  <div class="wrap">
+    <div class="b-head">
+      <h2 class="h2 reveal" id="biens-t">En ce moment</h2>
+      <a class="reveal" href="https://morzine-immo.com/fr/tous-nos-biens" target="_blank" rel="noopener">Tous nos biens à vendre</a>
+    </div>
+    <div class="b-grid">
+      <a class="bien reveal" href="https://morzine-immo.com/fr/propriete/vente+appartement+morzine+ski-aux-pieds-appartement-neuf-de-2-chambres-dans-la-residence-aubergade-meilleur-emplacement-de-morzine+86476774" target="_blank" rel="noopener">
+        <div class="ph"><img id="l1" alt="Le séjour lumineux d'un appartement neuf, canapé et fauteuils clairs" loading="lazy"></div>
+        <p class="where">Morzine, résidence Aubergade</p>
+        <h3>Appartement neuf de 2 chambres, ski aux pieds</h3>
+        <p class="price">595 000 €</p>
+      </a>
+      <a class="bien reveal" href="https://morzine-immo.com/fr/propriete/vente+maison+saint-jean-d-aulps+coup-de-coeur-maison-de-6-chambres-et-249-m-avec-terrain-plat-de-1-202-m-et-vue-montagne+87634267" target="_blank" rel="noopener">
+        <div class="ph"><img id="l2" alt="Une grande maison de montagne vue du ciel, entourée de prés" loading="lazy"></div>
+        <p class="where">Saint-Jean-d'Aulps</p>
+        <h3>Maison de 249 m², terrain plat de 1 202 m² et vue montagne</h3>
+        <p class="price">610 000 €</p>
+      </a>
+      <a class="bien reveal" href="https://morzine-immo.com/fr/propriete/vente+maison+morzine+corps-de-ferme-a-renover-morzine+85594242" target="_blank" rel="noopener">
+        <div class="ph"><img id="l3" alt="Un ancien corps de ferme en bois et pierre, dans un pré" loading="lazy"></div>
+        <p class="where">Morzine</p>
+        <h3>Corps de ferme à rénover</h3>
+        <p class="price">625 000 €</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="band-t">
+  <div class="wrap">
+    <div class="ba-grid">
+      <div class="ph a"><img id="i1" alt="Un grand séjour sous charpente, poutres en bois et baies vitrées" loading="lazy"></div>
+      <div class="ph b"><img id="i2" alt="Un salon avec cheminée et murs en pierre" loading="lazy"></div>
+      <div class="ph c"><img id="i3" alt="Un salon sous les toits, canapés bleus et vue sur les montagnes" loading="lazy"></div>
+    </div>
+    <div class="ba-text">
+      <p class="big reveal" id="band-t">Des chalets de famille aux programmes neufs, en passant par les fermes à rénover.</p>
+      <p class="reveal">Et pour les projets professionnels, une sélection de commerces à reprendre.</p>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services" aria-labelledby="svc-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="svc-t">Vendre, acheter, louer</h2>
+    <div class="sv-list">
+      <div class="reveal"><h3>Faire estimer votre bien</h3><p>Une estimation au juste prix, par une agence qui suit le marché de la vallée depuis quarante ans. <a href="https://morzine-immo.com/fr/estimation-de-votre-bien" target="_blank" rel="noopener">Demander une estimation</a></p></div>
+      <div class="reveal"><h3>Acheter</h3><p>Chalets, appartements, fermes et terrains, avec un accès aux biens qui ne restent pas longtemps sur le marché.</p></div>
+      <div class="reveal"><h3>Programmes neufs</h3><p>Les nouvelles résidences de Morzine et des environs. <a href="https://morzine-immo.com/fr/programmes-neufs" target="_blank" rel="noopener">Voir les programmes</a></p></div>
+      <div class="reveal"><h3>Louer</h3><p>Des appartements et des chalets à louer à Morzine et dans les villages voisins.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap vn">
+    <div>
+      <h2 class="h2 reveal" id="venir-t">Nous trouver</h2>
+      <div class="ag"><h3>Deux agences, route de la Plagne</h3><p>Au 210 et au 8 route de la Plagne, à Morzine.<br>Du lundi au samedi, de 9 h à 12 h et de 14 h à 18 h.</p></div>
+      <div class="acts">
+        <a class="cta" href="tel:+33450791309">04 50 79 13 09</a>
+        <a href="mailto:contact@morzine-immo.com">contact@morzine-immo.com</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès, route de la Plagne à Morzine" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.6920%2C46.1830%2C6.7035%2C46.1888&amp;layer=mapnik&amp;marker=46.1859234%2C6.6977203"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Morzine Immobilier</div>
+    <div class="foot">
+      <p>210 et 8 route de la Plagne, 74110 Morzine. <a href="tel:+33450791309">04 50 79 13 09</a></p>
+      <p><a href="mailto:contact@morzine-immo.com">contact@morzine-immo.com</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Photos : Morzine Immobilier.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const M = (f) => `https://d36vnx92dgl2c5.cloudfront.net/prod/Elone-v2/4499/media/${f}`;
+  const SLIDES = [
+    { f: 'fd34042c11fd32d0551bc3c9c1e08cbf.webp', c: 'La vallée sous la neige', alt: 'Une vallée enneigée, forêts de sapins et télécabine' },
+    { f: '8e4935af0aa396372d54ec3276f0ae5c.webp', c: 'Un chalet neuf au soleil couchant', alt: 'Un grand chalet en bois sous la neige au coucher du soleil' },
+    { f: '176dbeb4d16d76401c1ab51847a6fcff.webp', c: 'Un séjour sous la charpente', alt: 'Un séjour moderne sous une charpente en bois' },
+  ];
+  const sl = $('#slides'), cap = $('#cap');
+  sl.innerHTML = SLIDES.map((s, i) => `<img src="${M(s.f)}" alt="" referrerpolicy="no-referrer" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} class="${i === 0 ? 'on' : ''}">`).join('');
+  const imgs = [...sl.children];
+  let k = 0; cap.textContent = SLIDES[0].c;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) setInterval(() => {
+    if (document.hidden) return;
+    imgs[k].classList.remove('on'); k = (k + 1) % imgs.length; imgs[k].classList.add('on'); cap.textContent = SLIDES[k].c;
+  }, 6500);
+
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  set('l1', M('1d0e00282743fd2e52ffa4dff18fadde.jpg'));
+  set('l2', M('105f6f4470d6218e34e566f51a80b62d.jpg'));
+  set('l3', M('d30293c1c6b704097e150c93f97707f3.jpg'));
+  set('i1', M('9e859889faa6cee6bfe7a37a04548014.webp'));
+  set('i2', M('f5e18a2fda5a992cd685b7433297ac73.webp'));
+  set('i3', M('fbc71d63c5a823c88eecf5421362f256.webp'));
+
+  const hdr = $('#hdr'), demo = $('.demo');
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
