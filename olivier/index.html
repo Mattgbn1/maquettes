@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Agence Olivier, immobilier à Morzine et aux Gets depuis 1952 (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour l'Agence Olivier : vente, location saisonnière et syndic de copropriété à Morzine, aux Gets et dans la vallée d'Aulps, depuis 1952.">
+<meta property="og:title" content="Agence Olivier, depuis 1952">
+<meta property="og:description" content="Vente, location saisonnière et syndic à Morzine et aux Gets.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141413">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141413'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='18' fill='%23C9974A' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --nuit:#141413; --nuit2:#22211F; --ocre:#C9974A; --blanc:#fff; --lait:#F2F2F0; --encre:#151514; --gris:#62605B; --clair:#B3AEA6;
+  --d:'Bellefair', 'Didot', Georgia, serif; --t:'Hanken Grotesk', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.62 var(--t);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1;letter-spacing:-.005em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--ocre);outline-offset:3px}
+
+.demo{background:#000;color:#B3AEA6;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s}
+.hdr.solid{background:var(--nuit)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{font-family:var(--d);font-size:30px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--ocre)}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ocre);color:var(--nuit);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.cta:hover{background:#D8AA62}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--nuit);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:50px;line-height:1.15;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;color:var(--ocre)}
+
+/* Hero video */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1150px;overflow:hidden;background:var(--nuit);color:#fff}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,13,.6) 0%,rgba(14,14,13,.2) 55%,rgba(14,14,13,0) 80%),linear-gradient(180deg,rgba(14,14,13,.45) 0%,rgba(14,14,13,0) 25%,rgba(14,14,13,0) 55%,rgba(14,14,13,.75) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(60px,min(9vw,14vh),160px);max-width:8em}
+.hero .row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 60px;margin-top:26px}
+.hero .sub{font-size:19px;max-width:30em}
+.hero .acts{display:flex;gap:14px 26px;align-items:center;flex-wrap:wrap}
+.hero .acts a:not(.cta){font-weight:600}
+.hero .cta{min-height:58px;padding:0 30px;font-size:16px}
+.hero .pause{position:absolute;right:var(--g);top:calc(var(--top,36px) + 100px);z-index:3;background:none;border:0;color:#fff;font:600 14px var(--t);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+
+/* Story */
+.story{padding:clamp(110px,13vw,190px) 0}
+.st-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,120px);align-items:end}
+.st-grid .y{font-family:var(--d);font-size:clamp(140px,21vw,340px);line-height:.78;color:var(--ocre)}
+.st-grid p.big{font-family:var(--d);font-size:clamp(32px,3.6vw,56px);line-height:1.12}
+.st-grid p.small{font-size:18px;color:var(--gris);margin-top:26px;max-width:32em}
+
+/* Métiers */
+.met{background:var(--lait);padding:clamp(100px,12vw,170px) 0}
+.h2{font-size:clamp(54px,7vw,116px)}
+.m-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,4vw,64px);margin-top:clamp(50px,6vw,90px)}
+.m-grid h3{font-size:clamp(36px,3.2vw,52px);margin-bottom:14px}
+.m-grid p{color:var(--gris);max-width:26em}
+.m-grid a{display:inline-block;margin-top:16px;font-weight:600}
+
+/* Villages accordion */
+.vil{background:var(--nuit);color:#fff;padding:clamp(100px,12vw,170px) 0}
+.vil .lead{color:var(--clair);font-size:19px;max-width:30em;margin-top:22px}
+.acc{display:flex;gap:10px;height:clamp(380px,56vh,560px);margin-top:clamp(50px,6vw,90px)}
+.acc a{position:relative;flex:1;min-width:0;overflow:hidden;text-decoration:none;background:var(--nuit2);transition:flex .7s cubic-bezier(.2,.7,.2,1)}
+.acc a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.35) brightness(.75);transition:filter .7s,transform 1.2s}
+.acc a::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.acc a span{position:absolute;left:18px;bottom:18px;z-index:2;font-family:var(--d);font-size:clamp(22px,1.9vw,30px);line-height:1.05;white-space:nowrap;writing-mode:vertical-rl;transform:rotate(180deg);transition:all .5s}
+.acc a.on{flex:4.2}
+.acc a.on img{filter:none}
+.acc a.on span{writing-mode:horizontal-tb;transform:none;font-size:clamp(34px,3vw,48px)}
+
+/* Agences */
+.ag{padding:clamp(110px,13vw,190px) 0}
+.ag-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,48px);margin-top:clamp(50px,6vw,90px)}
+.ag-grid .ph{aspect-ratio:3/2}
+.ag-grid h3{font-size:clamp(38px,3.4vw,56px);margin-top:22px}
+.ag-grid p{color:var(--gris);margin-top:8px}
+.ag-grid .c{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px}
+.ag-grid .c a{font-weight:600}
+.hours{margin-top:clamp(40px,5vw,70px);color:var(--gris);max-width:40em}
+
+.ph{position:relative;overflow:hidden;background:var(--lait)}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;will-change:transform}
+
+/* Estimer */
+.est{position:relative;min-height:80vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--nuit)}
+.est .bg{position:absolute;inset:-8% 0;will-change:transform}
+.est .bg img{width:100%;height:100%;object-fit:cover}
+.est::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,13,.1) 30%,rgba(14,14,13,.85) 100%)}
+.est .wrap{position:relative;z-index:2;padding-bottom:clamp(50px,7vw,100px);width:100%}
+.est p{font-size:20px;max-width:32em;margin-top:20px}
+.est .cta{margin-top:32px;min-height:58px;padding:0 30px;font-size:16px}
+
+footer{background:var(--nuit);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(80px,15vw,250px);line-height:.85;margin-bottom:50px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .cta{display:none}
+  .burger{display:block}
+  .st-grid,.ag-grid{grid-template-columns:1fr}
+  .m-grid{grid-template-columns:1fr}
+  .acc{height:auto;flex-direction:column}
+  .acc a{flex:none;height:76px}
+  .acc a.on{flex:none;height:300px}
+  .acc a span{writing-mode:horizontal-tb;transform:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .ph img,.bg{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour l'Agence Olivier.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Agence Olivier, accueil">Agence Olivier</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#metiers">Acheter, louer, gérer</a>
+      <a href="#villages">Les villages</a>
+      <a href="#agences">Nos agences</a>
+    </nav>
+    <a class="cta" href="https://www.agence-olivier.fr/vendre.html" target="_blank" rel="noopener">Faire estimer mon bien</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#metiers">Acheter, louer, gérer</a>
+  <a href="#villages">Les villages</a>
+  <a href="#agences">Nos agences</a>
+  <a class="small" href="tel:+33450791121">Appeler l'agence de Morzine</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Agence Olivier, Morzine et Les Gets">
+  <img class="poster" id="poster" alt="" aria-hidden="true">
+  <video id="vid" muted loop playsinline preload="metadata" aria-label="Vue aérienne de Morzine sous la neige"></video>
+  <button class="pause" id="pause" type="button">Mettre la vidéo en pause</button>
+  <div class="wrap">
+    <h1>L'immobilier à Morzine, depuis 1952</h1>
+    <div class="row">
+      <p class="sub">Vente, location saisonnière et syndic de copropriété, à Morzine, aux Gets et dans toute la vallée d'Aulps.</p>
+      <div class="acts">
+        <a class="cta" href="https://www.agence-olivier.fr/acheter.html" target="_blank" rel="noopener">Voir les biens à vendre</a>
+        <a href="tel:+33450791121">04 50 79 11 21</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" aria-labelledby="st-t">
+  <div class="wrap st-grid">
+    <p class="y reveal" aria-hidden="true">1952</p>
+    <div>
+      <p class="big reveal" id="st-t">Plus de soixante-dix ans dans la vallée, et une agence qui a grandi avec elle, génération après génération.</p>
+      <p class="small reveal">Comme nous gérons un grand nombre de copropriétés, nous connaissons les immeubles de l'intérieur : charges, travaux votés, vie de la résidence. Avant d'acheter, c'est exactement ce qu'il faut savoir.</p>
+    </div>
+  </div>
+</section>
+
+<section class="met" id="metiers" aria-labelledby="met-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="met-t">Trois métiers, une seule équipe</h2>
+    <div class="m-grid">
+      <div class="reveal"><h3>Acheter et vendre</h3><p>Appartements, chalets et terrains à Morzine, aux Gets et dans les villages voisins, avec une estimation juste quand vous vendez.</p><a href="https://www.agence-olivier.fr/acheter.html" target="_blank" rel="noopener">Les biens à vendre</a></div>
+      <div class="reveal"><h3>Louer pour les vacances</h3><p>Des appartements et des chalets en location saisonnière, et la gestion locative pour les propriétaires qui veulent louer leur bien.</p><a href="https://www.agence-olivier.fr/louer.html" target="_blank" rel="noopener">Les locations</a></div>
+      <div class="reveal"><h3>Syndic de copropriété</h3><p>La gestion d'immeubles à Morzine et aux Gets, avec un espace en ligne pour chaque copropriétaire.</p><a href="https://www.agence-olivier.fr/syndic.html" target="_blank" rel="noopener">Le syndic</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="vil" id="villages" aria-labelledby="vil-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="vil-t">Huit villages, un même coin de montagne</h2>
+    <p class="lead reveal">Du sommet de Chamossière, on voit le Léman au nord et le Mont-Blanc au sud. Entre les deux, les villages où nous travaillons.</p>
+    <div class="acc" id="acc"></div>
+  </div>
+</section>
+
+<section class="ag" id="agences" aria-labelledby="ag-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="ag-t">Nos deux agences</h2>
+    <div class="ag-grid">
+      <article class="reveal"><div class="ph"><img id="a1" alt="La vitrine de l'agence Olivier à Morzine, place de l'office de tourisme" loading="lazy"></div><h3>Morzine</h3><p>27 place de l'office de tourisme, 74110 Morzine</p><div class="c"><a href="tel:+33450791121">04 50 79 11 21</a><a href="mailto:morzine@agence-olivier.fr">morzine@agence-olivier.fr</a></div></article>
+      <article class="reveal"><div class="ph"><img id="a2" alt="Le chalet de l'agence Olivier aux Gets, sur le front de neige" loading="lazy"></div><h3>Les Gets</h3><p>172 route du Front de Neige, 74260 Les Gets</p><div class="c"><a href="tel:+33450758628">04 50 75 86 28</a><a href="mailto:lesgets@agence-olivier.fr">lesgets@agence-olivier.fr</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="est" aria-labelledby="est-t">
+  <div class="bg" id="estbg"></div>
+  <div class="wrap">
+    <h2 class="h2 reveal" id="est-t">Vous pensez vendre ?</h2>
+    <p class="reveal">Nous estimons votre bien avec soixante-dix ans de ventes dans la vallée pour comparer.</p>
+    <a class="cta reveal" href="https://www.agence-olivier.fr/vendre.html" target="_blank" rel="noopener">Faire estimer mon bien</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Olivier</div>
+    <div class="foot">
+      <p>Morzine, 27 place de l'office de tourisme. Les Gets, 172 route du Front de Neige.</p>
+      <p><a href="https://www.instagram.com/agence_olivier/" target="_blank" rel="noopener">Instagram</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Textes, vidéo et photos : Agence Olivier.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const U = (f) => `https://www.agence-olivier.fr/_img/${f}`;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const vid = $('#vid'), poster = $('#poster'), pause = $('#pause');
+  poster.referrerPolicy = 'no-referrer'; poster.src = U('slider/1725441982.jpg');
+  if (!reduce) {
+    vid.src = U('videos/agence_olivier_morzine.mp4');
+    vid.play().catch(() => {});
+    pause.addEventListener('click', () => { if (vid.paused) { vid.play(); pause.textContent = 'Mettre la vidéo en pause'; } else { vid.pause(); pause.textContent = 'Relancer la vidéo'; } });
+  } else { vid.remove(); pause.remove(); }
+
+  const V = [
+    ['morzine', 'Morzine'], ['les-gets', 'Les Gets'], ['montriond', 'Montriond'], ['st-jean-d-aulps', 'Saint-Jean-d\'Aulps'],
+    ['essert-romand', 'Essert-Romand'], ['la-cote-d-arbroz', 'La Côte-d\'Arbroz'], ['le-biot', 'Le Biot'], ['seytroux', 'Seytroux'],
+  ];
+  const acc = $('#acc');
+  acc.innerHTML = V.map(([k, n], i) => `<a href="https://www.agence-olivier.fr/${k}.html" target="_blank" rel="noopener" class="${i === 0 ? 'on' : ''}" aria-label="${n}"><img src="${U('villes_home/' + k + '.jpg')}" alt="" referrerpolicy="no-referrer" loading="lazy"><span>${n}</span></a>`).join('');
+  const items = [...acc.children];
+  const open = (el) => items.forEach((a) => a.classList.toggle('on', a === el));
+  items.forEach((a) => { a.addEventListener('mouseenter', () => open(a)); a.addEventListener('focus', () => open(a)); });
+
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  set('a1', U('pages/1_1658820165.jpg'));
+  set('a2', U('bandes/5_1658820182.jpg'));
+  $('#estbg').innerHTML = `<img src="${U('css/fond.jpg')}" alt="Un sommet enneigé en noir et blanc" loading="lazy" referrerpolicy="no-referrer">`;
+
+  const hdr = $('#hdr'), demo = $('.demo'), eBg = $('#estbg'), est = $('.est');
+  const pars = [...document.querySelectorAll('.ph img')];
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    if (reduce) return;
+    const r = est.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) eBg.style.transform = `translate3d(0,${((r.top / innerHeight) * -60).toFixed(1)}px,0)`;
+    for (const im of pars) {
+      const q = im.parentElement.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((q.top + q.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
