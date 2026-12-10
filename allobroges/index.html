@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Allobroges Park Hôtel, hôtel 3 étoiles au centre d'Annecy (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour l'Allobroges Park Hôtel, 49 chambres au cœur d'Annecy, à 50 mètres de la gare et 5 minutes à pied du lac.">
+<meta property="og:title" content="Allobroges Park Hôtel, Annecy">
+<meta property="og:description" content="49 chambres dans une impasse calme, à deux pas de la gare et du lac.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16213A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316213A'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' fill='%23EAD94C' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --nuit:#16213A; --nuit2:#22304F; --jaune:#EAD94C; --blanc:#fff; --brume:#EEF1F4; --encre:#131826; --gris:#5E6577; --clair:#AEB7C8;
+  --d:'DM Serif Display', Georgia, serif; --t:'Instrument Sans', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.62 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p,blockquote{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--jaune);outline-offset:3px}
+
+.demo{background:#000;color:#AEB7C8;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s,color .4s}
+.hdr.solid{background:var(--nuit)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{font-family:var(--d);font-size:27px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.book{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--jaune);color:var(--nuit);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.book:hover{background:#F4E66A}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--nuit);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:44px;line-height:1.25;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;color:var(--jaune)}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1100px;overflow:hidden;background:var(--nuit);color:#fff}
+.hero .bg{position:absolute;inset:-5% 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,19,34,.7) 0%,rgba(13,19,34,.3) 50%,rgba(13,19,34,.05) 80%),linear-gradient(180deg,rgba(13,19,34,.5) 0%,rgba(13,19,34,0) 25%,rgba(13,19,34,0) 60%,rgba(13,19,34,.6) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(52px,min(8vw,12.5vh),136px);max-width:8em}
+.hero .sub{font-size:19px;max-width:28em;margin-top:26px}
+.hero .acts{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.hero .acts a:not(.book){font-weight:600}
+.hero .book{min-height:58px;padding:0 30px;font-size:16px}
+
+/* Lieu */
+.lieu{padding:clamp(110px,13vw,190px) 0}
+.lieu p.big{font-family:var(--d);font-size:clamp(32px,3.8vw,58px);line-height:1.14;max-width:19em}
+.dist{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(70px,8vw,120px)}
+.dist b{display:block;font-family:var(--d);font-weight:400;font-size:clamp(60px,7vw,112px);line-height:.9;color:var(--nuit)}
+.dist span{display:block;margin-top:12px;color:var(--gris);font-size:17px;max-width:18em}
+
+.ph{position:relative;overflow:hidden;background:var(--brume)}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;will-change:transform}
+
+/* Rooms chooser */
+.rooms{background:var(--nuit);color:#fff;padding:clamp(110px,13vw,180px) 0}
+.h2{font-size:clamp(50px,6.8vw,108px)}
+.rooms .lead{color:var(--clair);font-size:19px;max-width:30em;margin-top:24px}
+.chooser{display:grid;grid-template-columns:4fr 7fr;gap:clamp(30px,5vw,80px);margin-top:clamp(60px,7vw,100px);align-items:start}
+.rlist{list-style:none;margin:0;padding:0}
+.rlist button{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:20px;width:100%;background:none;border:0;color:#7F8AA3;font:inherit;text-align:left;padding:12px 0;cursor:pointer;transition:color .3s}
+.rlist button .n{font-family:var(--d);font-size:clamp(28px,2.6vw,40px);line-height:1.05}
+.rlist button .m{font-size:15px}
+.rlist button:hover,.rlist button[aria-selected=true]{color:#fff}
+.rlist button[aria-selected=true] .n{color:var(--jaune)}
+.stage{position:sticky;top:110px}
+.stage .ph{aspect-ratio:3/2;background:var(--nuit2)}
+.stage .ph img{opacity:0;transition:opacity .7s,transform 1.2s cubic-bezier(.2,.7,.2,1);transform:scale(1.04);top:0;height:100%}
+.stage .ph img.on{opacity:1;transform:none}
+.stage .info{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 40px;margin-top:26px}
+.stage .info p{font-size:18px;color:#D9DEE8;max-width:26em}
+.stage .price{font-family:var(--d);font-size:clamp(34px,3vw,48px);color:#fff;white-space:nowrap}
+.stage .price small{font-family:var(--t);font-size:15px;color:var(--clair);margin-right:8px}
+
+/* Salon */
+.salon{padding:clamp(110px,13vw,190px) 0}
+.sa-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,24px);align-items:start}
+.sa-grid .a{grid-column:1/8;aspect-ratio:3/2}
+.sa-grid .b{grid-column:8/13;aspect-ratio:4/5;margin-top:16%}
+.sa-text{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);margin-top:clamp(50px,6vw,90px)}
+.sa-text p{font-size:18px;color:var(--gris);max-width:30em}
+.sa-text p.big{font-family:var(--d);font-size:clamp(28px,2.8vw,42px);line-height:1.18;color:var(--encre)}
+
+/* Matin */
+.matin{position:relative;min-height:86vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--nuit)}
+.matin .bg{position:absolute;inset:-8% 0;will-change:transform}
+.matin .bg img{width:100%;height:100%;object-fit:cover}
+.matin::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,19,34,0) 35%,rgba(13,19,34,.85) 100%)}
+.matin .wrap{position:relative;z-index:2;padding-bottom:clamp(50px,7vw,100px);width:100%}
+.matin p{font-size:20px;max-width:32em;margin-top:22px}
+
+/* Avis */
+.avis{padding:clamp(110px,13vw,180px) 0}
+.av-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,4vw,64px);margin-top:clamp(50px,6vw,90px)}
+.av-grid blockquote{font-family:var(--d);font-size:clamp(24px,2.1vw,32px);line-height:1.22}
+.av-grid cite{display:block;font-family:var(--t);font-style:normal;font-size:15px;color:var(--gris);margin-top:16px}
+.svc{margin-top:clamp(80px,10vw,140px);font-family:var(--d);font-size:clamp(26px,2.8vw,42px);line-height:1.28;max-width:26em}
+.svc span{color:#9AA2B3}
+
+/* Venir */
+.venir{background:var(--brume);padding:clamp(100px,12vw,170px) 0}
+.vn{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.addr{font-family:var(--d);font-size:clamp(36px,3.6vw,56px);line-height:1.05;margin:34px 0 24px}
+.venir p{max-width:30em}
+.venir .muted{color:var(--gris);margin-top:10px}
+.vn .acts{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;margin-top:40px}
+.vn .acts a:not(.book){font-weight:600}
+.vn .acts .book{min-height:56px;padding:0 28px}
+.map{position:relative;min-height:480px;background:#dde2e8}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.9)}
+
+footer{background:var(--nuit);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(70px,13vw,210px);line-height:.85;margin-bottom:50px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .book{display:none}
+  .burger{display:block}
+  .chooser,.sa-text,.vn{grid-template-columns:1fr}
+  .stage{position:relative;top:0;order:-1}
+  .av-grid{grid-template-columns:1fr}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .dist{grid-template-columns:1fr}
+  .sa-grid .a,.sa-grid .b{grid-column:1/13;margin-top:0}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .ph img,.bg{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour l'Allobroges Park Hôtel.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Allobroges Park Hôtel, accueil">Allobroges</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#chambres">Les chambres</a>
+      <a href="#salon">Le salon</a>
+      <a href="#matin">Petit-déjeuner</a>
+      <a href="#venir">Venir</a>
+    </nav>
+    <a class="book" href="https://www.secure-hotel-booking.com/Allobroges-Park-Hotel/2DGB/fr" target="_blank" rel="noopener">Réserver</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#chambres">Les chambres</a>
+  <a href="#salon">Le salon</a>
+  <a href="#matin">Petit-déjeuner</a>
+  <a href="#venir">Venir</a>
+  <a class="small" href="https://www.secure-hotel-booking.com/Allobroges-Park-Hotel/2DGB/fr" target="_blank" rel="noopener">Réserver au meilleur tarif</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Allobroges Park Hôtel, Annecy">
+  <div class="bg" id="herobg"></div>
+  <div class="wrap">
+    <h1>Un hôtel calme, en plein Annecy</h1>
+    <p class="sub">49 chambres au fond d'une impasse qui donne sur un parc, à 50 mètres de la gare et à cinq minutes à pied du lac.</p>
+    <div class="acts">
+      <a class="book" href="https://www.secure-hotel-booking.com/Allobroges-Park-Hotel/2DGB/fr" target="_blank" rel="noopener">Voir les disponibilités</a>
+      <a href="tel:+33450450311">04 50 45 03 11</a>
+    </div>
+  </div>
+</section>
+
+<section class="lieu" aria-labelledby="lieu-t">
+  <div class="wrap">
+    <p class="big reveal" id="lieu-t">Des boiseries d'époque, des moulures, une cour intérieure, et juste ce qu'il faut de moderne pour s'y sentir chez soi.</p>
+    <div class="dist">
+      <p class="reveal"><b>50 m</b><span>de la gare d'Annecy. Descendez du TGV, vous êtes arrivé.</span></p>
+      <p class="reveal"><b>5 min</b><span>à pied du lac, de la vieille ville et des rues commerçantes.</span></p>
+      <p class="reveal"><b>24 h/24</b><span>une réception ouverte jour et nuit, et des places de parking à réserver.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="rooms" id="chambres" aria-labelledby="rooms-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="rooms-t">Sept façons de dormir ici</h2>
+    <p class="lead reveal">Des murs sombres, des coussins jaunes, une literie qui fait l'unanimité. Choisissez votre chambre, le prix suit.</p>
+    <div class="chooser">
+      <ul class="rlist" role="tablist" aria-label="Types de chambres" id="rlist"></ul>
+      <div class="stage" id="stage">
+        <div class="ph" id="rimg"></div>
+        <div class="info">
+          <p id="rdesc"></p>
+          <p class="price" id="rprice"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="salon" id="salon" aria-labelledby="salon-t">
+  <div class="wrap">
+    <div class="sa-grid">
+      <div class="ph a"><img id="img-sa1" alt="Le salon de l'hôtel, fauteuils jaunes, canapés bleus et cheminée" loading="lazy"></div>
+      <div class="ph b"><img id="img-sa2" alt="Un coin lecture près de la cheminée, bibliothèque et fauteuil jaune" loading="lazy"></div>
+    </div>
+    <div class="sa-text">
+      <p class="big reveal" id="salon-t">Le salon, devant le feu, où l'on prend un café l'après-midi ou un verre au bar le soir.</p>
+      <p class="reveal">Thé et café sont offerts de 13 h à 21 h. Les grandes tables et le wifi en font aussi un bon endroit pour travailler entre deux rendez-vous.</p>
+    </div>
+  </div>
+</section>
+
+<section class="matin" id="matin" aria-labelledby="matin-t">
+  <div class="bg" id="matinbg"></div>
+  <div class="wrap">
+    <h2 class="h2 reveal" id="matin-t">Le petit-déjeuner</h2>
+    <p class="reveal">Viennoiseries, pain frais, fruits et œufs, servis en buffet chaque matin.</p>
+  </div>
+</section>
+
+<section class="avis" aria-labelledby="avis-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="avis-t">Ce que disent les clients</h2>
+    <div class="av-grid">
+      <blockquote class="reveal">« Petit déjeuner au top, c'est fort appréciable. »<cite>Laurent A.</cite></blockquote>
+      <blockquote class="reveal">« Literie de bonne qualité, bien situé, proche du centre-ville. »<cite>Chantal H.</cite></blockquote>
+      <blockquote class="reveal">« Il y a même un espace thé et café disponible l'après-midi. »<cite>Un client, sur le site de l'hôtel</cite></blockquote>
+    </div>
+    <p class="svc reveal">Wifi gratuit, climatisation, ascenseur, bagagerie, accès handicapés, <span>service de réveil, journaux et bar.</span></p>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap vn">
+    <div>
+      <h2 class="h2 reveal" id="venir-t">Venir</h2>
+      <p class="addr">11 rue Sommeiller<br>Annecy</p>
+      <p>Dans une petite impasse calme, à 50 mètres de la gare.</p>
+      <p class="muted">Parking privé sur réservation, selon disponibilité.</p>
+      <div class="acts">
+        <a class="book" href="https://www.secure-hotel-booking.com/Allobroges-Park-Hotel/2DGB/fr" target="_blank" rel="noopener">Réserver en direct</a>
+        <a href="tel:+33450450311">04 50 45 03 11</a>
+        <a href="mailto:info@allobroges.com">info@allobroges.com</a>
+      </div>
+      <p class="muted" style="margin-top:24px">Réserver sur ce site, c'est la garantie du meilleur tarif disponible.</p>
+    </div>
+    <div class="map"><iframe title="Plan d'accès, 11 rue Sommeiller à Annecy" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.1180%2C45.8995%2C6.1295%2C45.9050&amp;layer=mapnik&amp;marker=45.9023176%2C6.1238120"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Allobroges</div>
+    <div class="foot">
+      <p>Allobroges Park Hôtel, 11 rue Sommeiller, 74000 Annecy. <a href="tel:+33450450311">04 50 45 03 11</a></p>
+      <p><a href="mailto:info@allobroges.com">info@allobroges.com</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Textes et photos : Allobroges Park Hôtel.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const U = (f) => `https://allobroges.com/wp-content/uploads/${f}`;
+  const P = '2022/06/Ho%CC%82tel-Allobroge-Ho%CC%82tel-a%CC%80-Annecy-Haute-Savoie-';
+  const ROOMS = [
+    { n: 'Small', m: '10 m²', p: 71, img: P + 'Chambre-Small-2.jpg', d: 'La plus petite, pour une nuit de passage, tout près de la gare.' },
+    { n: 'Économique', m: '12 m²', p: 76, img: P + 'Chambre-Economique.jpg', d: 'Simple et bien pensée, pour une personne ou un couple qui voyage léger.' },
+    { n: 'Standard', m: '15 m²', p: 81, img: P + 'Chambre-Standard-2.jpg', d: 'Un peu plus d\'espace pour poser ses affaires et rester quelques jours.' },
+    { n: 'Classique', m: '18 m²', p: 91, img: P + 'Chambre-Classique-3.jpg', d: 'Le bon équilibre, avec un coin pour travailler.' },
+    { n: 'Privilège', m: '20 m²', p: 111, img: P + 'Chambre-Privile%CC%80ge-1.jpg', d: 'Plus d\'espace et plus de confort, pour un séjour à deux.' },
+    { n: 'Classique familiale', m: '20 m²', p: 121, img: P + 'Chambre-Classique-Familiale-2.jpg', d: 'Pour venir en famille sans se marcher dessus.' },
+    { n: 'Familiale Privilège', m: '30 m²', p: 141, img: '2024/01/Hotel-Allobroges-Nouvelle-Chambre-6.jpg', d: 'La plus grande, 30 m² pour les familles et les petits groupes.' },
+  ];
+  const list = $('#rlist'), rimg = $('#rimg'), rdesc = $('#rdesc'), rprice = $('#rprice');
+  rimg.innerHTML = ROOMS.map((r, i) => `<img src="${U(r.img)}" alt="La chambre ${r.n}" referrerpolicy="no-referrer" ${i ? 'loading="lazy"' : ''} class="${i === 0 ? 'on' : ''}">`).join('');
+  list.innerHTML = ROOMS.map((r, i) => `<li><button role="tab" id="rt${i}" aria-selected="${i === 0}" aria-controls="stage" data-i="${i}"><span class="n">${r.n}</span><span class="m">${r.m}</span></button></li>`).join('');
+  const imgs = [...rimg.children], btns = [...list.querySelectorAll('button')];
+  let cur = -1;
+  const show = (i) => {
+    if (i === cur) return; cur = i;
+    imgs.forEach((im, k) => im.classList.toggle('on', k === i));
+    btns.forEach((b, k) => { b.setAttribute('aria-selected', k === i); b.tabIndex = k === i ? 0 : -1; });
+    rdesc.textContent = ROOMS[i].d;
+    rprice.innerHTML = `<small>à partir de</small>${ROOMS[i].p} €`;
+  };
+  btns.forEach((b) => {
+    b.addEventListener('click', () => show(+b.dataset.i));
+    b.addEventListener('mouseenter', () => { if (matchMedia('(hover:hover)').matches) show(+b.dataset.i); });
+    b.addEventListener('keydown', (e) => {
+      const k = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0;
+      if (k) { e.preventDefault(); const n = (cur + k + ROOMS.length) % ROOMS.length; show(n); btns[n].focus(); }
+    });
+  });
+  show(4);
+
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  $('#herobg').innerHTML = `<img src="${U('2024/01/Hotel-Allobroges-Coworking-23.jpg')}" alt="Le salon de l'hôtel, cheminée allumée, fauteuils jaunes et grandes fenêtres sur le parc" fetchpriority="high" referrerpolicy="no-referrer">`;
+  $('#matinbg').innerHTML = `<img src="${U('2024/01/Hotel-Allobroges-Petit-Dejeuner-63.jpg')}" alt="Une corbeille de croissants et de pains au chocolat au buffet du petit-déjeuner" loading="lazy" referrerpolicy="no-referrer">`;
+  set('img-sa1', U('2024/01/Hotel-Allobroges-Coworking-38.jpg'));
+  set('img-sa2', U('2024/01/Hotel-Allobroges-Coworking-40.jpg'));
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg'), mBg = $('#matinbg'), matin = $('.matin');
+  const pars = [...document.querySelectorAll('.sa-grid .ph img')];
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    if (reduce) return;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .22).toFixed(1)}px,0)`;
+    const r = matin.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) mBg.style.transform = `translate3d(0,${((r.top / innerHeight) * -60).toFixed(1)}px,0)`;
+    for (const im of pars) {
+      const q = im.parentElement.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((q.top + q.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
