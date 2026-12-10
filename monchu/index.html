@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Le Monchu, restaurant savoyard au feu de bois à Chamonix depuis 1972 (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour Le Monchu : raclettes au racleto à la braise, brasérades et grillades au feu de bois, au centre de Chamonix depuis 1972. Terrasse de 120 places, deux bars, cave à vins.">
+<meta property="og:title" content="Le Monchu, Chamonix, depuis 1972">
+<meta property="og:description" content="Raclettes à la braise et cuisine au feu de bois, au centre de Chamonix.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16110D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316110D'/%3E%3Cpath d='M16 5c3 5 7 7 7 13a7 7 0 0 1-14 0c0-3 2-5 3-6 0 3 2 4 3 4-1-4 0-8 1-11z' fill='%23E9762B'/%3E%3C/svg%3E">
+<style>
+:root{
+  --suie:#16110D; --suie2:#241B15; --braise:#E9762B; --blanc:#fff; --cendre:#F1EFEE; --encre:#17120F; --gris:#6A615B; --clair:#B9ADA4;
+  --d:'Zilla Slab', Rockwell, Georgia, serif; --t:'Albert Sans', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.62 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:.98;letter-spacing:-.01em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--braise);outline-offset:3px}
+
+.demo{background:#000;color:#B9ADA4;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s}
+.hdr.solid{background:var(--suie)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{font-family:var(--d);font-weight:700;font-size:30px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--braise)}
+.book{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--braise);color:var(--suie);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.book:hover{background:#F48D47}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--suie);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-weight:700;font-size:48px;line-height:1.15;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;color:var(--braise)}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1150px;overflow:hidden;background:var(--suie);color:#fff}
+.hero .bg{position:absolute;inset:-5% 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,13,10,.75) 0%,rgba(18,13,10,.35) 50%,rgba(18,13,10,.1) 80%),linear-gradient(180deg,rgba(18,13,10,.5) 0%,rgba(18,13,10,0) 25%,rgba(18,13,10,0) 55%,rgba(18,13,10,.75) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(60px,min(9vw,14vh),160px);max-width:8em}
+.hero .sub{font-size:19px;max-width:30em;margin-top:24px}
+.hero .acts{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.hero .acts a:not(.book){font-weight:600}
+.hero .book{min-height:58px;padding:0 30px;font-size:16px}
+
+/* Intro */
+.intro{padding:clamp(110px,13vw,190px) 0}
+.in-grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,7vw,120px);align-items:end}
+.in-grid p.big{font-family:var(--d);font-weight:600;font-size:clamp(32px,3.6vw,56px);line-height:1.12}
+.in-grid p.small{font-size:18px;color:var(--gris);max-width:30em}
+.in-grid p.small + p.small{margin-top:16px}
+.objs{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,22px);margin-top:clamp(70px,9vw,130px);align-items:start}
+.objs .a{grid-column:1/6;aspect-ratio:4/5}
+.objs .b{grid-column:6/13;aspect-ratio:3/2;margin-top:10%}
+.objs .c{grid-column:8/11;aspect-ratio:1/1;margin-top:-4%}
+
+.ph{position:relative;overflow:hidden;background:var(--cendre)}
+.ph img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;will-change:transform}
+
+/* Feu */
+.feu{position:relative;background:var(--suie);color:#fff;overflow:hidden;padding:clamp(120px,15vw,220px) 0}
+.feu .bg{position:absolute;inset:0;opacity:.55}
+.feu .bg img{width:100%;height:100%;object-fit:cover}
+.feu::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,var(--suie) 0%,rgba(22,17,13,.2) 30%,rgba(22,17,13,.2) 70%,var(--suie) 100%);z-index:1}
+.feu canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.feu .wrap{position:relative;z-index:3}
+.feu h2{font-size:clamp(60px,9vw,150px);max-width:7em}
+.feu p.lead{font-size:20px;max-width:30em;margin-top:30px;color:#F2E6DD}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(70px,9vw,120px)}
+.dishes h3{font-size:clamp(30px,2.6vw,42px);color:var(--braise);margin-bottom:10px}
+.dishes p{color:#E4D7CD;max-width:24em}
+
+/* Raclette photo + cave */
+.cave{padding:clamp(110px,13vw,190px) 0}
+.cv{display:grid;grid-template-columns:6fr 6fr;gap:clamp(40px,6vw,100px);align-items:center}
+.cv .ph{aspect-ratio:4/5}
+.cv h2{font-size:clamp(50px,6.4vw,104px)}
+.cv p{font-size:18px;color:var(--gris);margin-top:22px;max-width:30em}
+.cv .links{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:34px}
+.cv .links a{font-weight:600}
+
+/* Terrasse */
+.terr{position:relative;min-height:90vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--suie)}
+.terr .bg{position:absolute;inset:-8% 0;will-change:transform}
+.terr .bg img{width:100%;height:100%;object-fit:cover}
+.terr::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,13,10,0) 35%,rgba(18,13,10,.85) 100%)}
+.terr .wrap{position:relative;z-index:2;padding-bottom:clamp(50px,7vw,100px);width:100%}
+.terr h2{font-size:clamp(54px,7vw,112px)}
+.terr p{font-size:20px;max-width:32em;margin-top:22px}
+
+/* Groupes */
+.grp{padding:clamp(100px,12vw,170px) 0;background:var(--cendre)}
+.gp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px);align-items:end}
+.gp h2{font-size:clamp(50px,6.4vw,104px)}
+.gp .n{font-family:var(--d);font-weight:700;font-size:clamp(90px,12vw,190px);line-height:.85;color:var(--braise)}
+.gp .n small{display:block;font-family:var(--t);font-weight:500;font-size:17px;color:var(--gris);margin-top:14px;line-height:1.5}
+.gp p{font-size:18px;color:var(--gris);max-width:30em;margin-top:22px}
+
+/* Venir */
+.venir{padding:clamp(100px,12vw,170px) 0}
+.vn{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.vn h2{font-size:clamp(54px,7vw,112px)}
+.addr{font-family:var(--d);font-weight:600;font-size:clamp(34px,3.4vw,52px);line-height:1.04;margin:30px 0 22px}
+.vn p{max-width:30em}
+.vn .muted{color:var(--gris);margin-top:10px}
+.vn .acts{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;margin-top:38px}
+.vn .acts a:not(.book){font-weight:600}
+.vn .acts .book{min-height:56px;padding:0 28px}
+.map{position:relative;min-height:480px;background:var(--cendre)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.9) sepia(.15)}
+
+footer{background:var(--suie);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);font-weight:700;color:#fff;font-size:clamp(90px,17vw,280px);line-height:.82;margin-bottom:50px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .book{display:none}
+  .burger{display:block}
+  .in-grid,.cv,.gp,.vn{grid-template-columns:1fr}
+  .dishes{grid-template-columns:1fr}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .objs .a,.objs .b,.objs .c{grid-column:1/13;margin-top:0}
+  .objs .c{display:none}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .ph img,.bg{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour le restaurant Le Monchu.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Le Monchu, accueil">Le Monchu</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#feu">La cuisine</a>
+      <a href="#cave">Carte et vins</a>
+      <a href="#terrasse">La terrasse</a>
+      <a href="#groupes">Groupes</a>
+      <a href="#venir">Venir</a>
+    </nav>
+    <a class="book" id="book1" href="#" target="_blank" rel="noopener">Réserver une table</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#feu">La cuisine</a>
+  <a href="#cave">Carte et vins</a>
+  <a href="#terrasse">La terrasse</a>
+  <a href="#groupes">Groupes</a>
+  <a href="#venir">Venir</a>
+  <a class="small" href="tel:+33450530480">Réserver au 04 50 53 04 80</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Le Monchu, Chamonix">
+  <div class="bg" id="herobg"></div>
+  <div class="wrap">
+    <h1>La raclette à la braise, depuis 1972</h1>
+    <p class="sub">Un restaurant savoyard au centre de Chamonix, à deux pas de l'Aiguille du Midi. Feu de bois, vieux objets de montagne et grandes tablées.</p>
+    <div class="acts">
+      <a class="book" id="book2" href="#" target="_blank" rel="noopener">Réserver une table</a>
+      <a href="tel:+33450530480">04 50 53 04 80</a>
+    </div>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="in-t">
+  <div class="wrap">
+    <div class="in-grid">
+      <p class="big reveal" id="in-t">Ici, on mange au milieu des cloches de vaches, des vieilles photos et des objets d'époque, comme dans les refuges d'autrefois.</p>
+      <div>
+        <p class="small reveal">Le Monchu est une institution de Chamonix depuis plus de cinquante ans. Les nouveaux propriétaires lui donnent un coup de jeune, sans toucher à ce qui fait son âme.</p>
+        <p class="small reveal">Deux niveaux, deux bars, et jusqu'à 200 personnes autour du feu.</p>
+      </div>
+    </div>
+    <div class="objs">
+      <div class="ph a"><img id="o1" alt="De vieilles cloches de vaches en bronze accrochées au mur" loading="lazy"></div>
+      <div class="ph b"><img id="o2" alt="La salle du restaurant, poutres apparentes, peaux de mouton sur les chaises et objets anciens" loading="lazy"></div>
+      <div class="ph c"><img id="o3" alt="Les touches d'une ancienne caisse enregistreuse" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="feu" id="feu" aria-labelledby="feu-t">
+  <div class="bg" id="feubg"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="reveal" id="feu-t">Tout passe par le feu</h2>
+    <p class="lead reveal">Devant l'immense cheminée, les serveurs jonglent avec les racletos d'autrefois, qui fondent le fromage à la braise. C'est sur eux que Le Monchu a bâti sa réputation.</p>
+    <div class="dishes">
+      <div class="reveal"><h3>Raclette</h3><p>Fondue au racleto, à la braise, et servie à table comme il y a cinquante ans.</p></div>
+      <div class="reveal"><h3>Brasérade et pierrade</h3><p>Les grandes spécialités savoyardes, à partager, parfumées au feu de bois.</p></div>
+      <div class="reveal"><h3>Au gril</h3><p>Grillades, poissons et même légumes, cuits sur les braises de la cheminée.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cave" id="cave" aria-labelledby="cave-t">
+  <div class="wrap cv">
+    <div class="ph"><img id="img-rac" alt="Une demi-meule de fromage à raclette, charcuterie et bouteille de vin rouge" loading="lazy"></div>
+    <div>
+      <h2 class="reveal" id="cave-t">Une vraie cave</h2>
+      <p class="reveal">Petits producteurs locaux, jeunes vignerons audacieux, terroirs méconnus et grandes maisons : notre sommelier a composé une large carte, et il vous guide.</p>
+      <div class="links reveal">
+        <a href="https://lemonchu-chamonix.fr/wp-content/uploads/2026/11/Carte-restaurant-Le-Monchu-H2026.pdf" target="_blank" rel="noopener">La carte du restaurant</a>
+        <a href="https://lemonchu-chamonix.fr/wp-content/uploads/2026/01/Carte-Vin-Le-Monchu-web-H2025-2026.pdf" target="_blank" rel="noopener">La carte des vins</a>
+        <a href="https://lemonchu-chamonix.fr/wp-content/uploads/2026/06/Carte-Boissons-Le-Monchu-web-juin-2026.pdf" target="_blank" rel="noopener">Les boissons</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="terr" id="terrasse" aria-labelledby="terr-t">
+  <div class="bg" id="terrbg"></div>
+  <div class="wrap">
+    <h2 class="reveal" id="terr-t">L'été, en terrasse</h2>
+    <p class="reveal">120 places sur une terrasse privée et couverte. Service continu toute la journée : déjeuner, glaces artisanales, crêpes, gaufres, thé ou café après la randonnée.</p>
+  </div>
+</section>
+
+<section class="grp" id="groupes" aria-labelledby="grp-t">
+  <div class="wrap gp">
+    <div>
+      <h2 class="reveal" id="grp-t">Groupes et séminaires</h2>
+      <p class="reveal">Groupes, séminaires, réceptions : deux niveaux et deux bars à privatiser, au centre de Chamonix. Pour les groupes de plus de 20 personnes, appelez-nous.</p>
+    </div>
+    <p class="n reveal">200<small>convives à l'intérieur, et 120 de plus en terrasse l'été.</small></p>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap vn">
+    <div>
+      <h2 class="reveal" id="venir-t">Venir</h2>
+      <p class="addr">1 rue du Lyret<br>Chamonix</p>
+      <p>Au centre de Chamonix, au pied du Mont-Blanc et de l'Aiguille du Midi.</p>
+      <div class="acts">
+        <a class="book" id="book3" href="#" target="_blank" rel="noopener">Réserver en ligne</a>
+        <a href="tel:+33450530480">04 50 53 04 80</a>
+        <a href="https://www.instagram.com/lemonchuchamonix/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès, 1 rue du Lyret à Chamonix" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.8640%2C45.9195%2C6.8755%2C45.9250&amp;layer=mapnik&amp;marker=45.9222957%2C6.8697456"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Le Monchu</div>
+    <div class="foot">
+      <p>1 rue du Lyret, 74400 Chamonix. <a href="tel:+33450530480">04 50 53 04 80</a></p>
+      <p><a href="https://www.facebook.com/lemonchuchamonix" target="_blank" rel="noopener">Facebook</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Textes et photos : Le Monchu.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const U = (f) => `https://lemonchu-chamonix.fr/wp-content/uploads/${f}`;
+  const BOOK = 'https://app.overfull.fr/booking/?key_id=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJrZXkiOjM3N30.qJAugLavex_PtvpQ_oD1pJJU3ZI7el-iwjzOBeAPPBc&source=Web';
+  ['book1', 'book2', 'book3'].forEach((id) => { const a = document.getElementById(id); if (a) a.href = BOOK; });
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  $('#herobg').innerHTML = `<img src="${U('2021/04/restaurant-le-monchu-chamonix-1.jpg')}" alt="La salle du Monchu, boiseries, poutres et peaux de mouton sur les chaises" fetchpriority="high" referrerpolicy="no-referrer">`;
+  $('#feubg').innerHTML = `<img src="${U('2021/05/restaurant-chamonix-2.jpg')}" alt="" loading="lazy" referrerpolicy="no-referrer">`;
+  $('#terrbg').innerHTML = `<img src="${U('2021/05/restaurant-le-monchu-chamonix-4.jpg')}" alt="La terrasse fleurie, chaises en rotin rouge et géraniums" loading="lazy" referrerpolicy="no-referrer">`;
+  set('o1', U('2021/05/restaurant-chamonix-4.jpg'));
+  set('o2', U('2021/05/restaurant-le-monchu-chamonix-3.jpg'));
+  set('o3', U('2021/05/restaurant-chamonix-3-1.jpg'));
+  set('img-rac', U('2021/05/restaurant-chamonix-9-1.jpg'));
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Embers rising over the fire section
+  const feu = $('#feu'), cv = $('#embers'), cx = cv.getContext('2d');
+  let W = 0, H = 0, dpr = 1, sparks = [], running = false, last = 0;
+  const size = () => { dpr = Math.min(2, devicePixelRatio || 1); W = feu.clientWidth; H = feu.clientHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+  const spawn = () => ({ x: Math.random() * W, y: H + Math.random() * 40, vx: (Math.random() - .5) * .4, vy: -(0.6 + Math.random() * 1.6), r: .8 + Math.random() * 2.2, life: 1, wob: Math.random() * 6.28, hue: 18 + Math.random() * 22 });
+  const tick = (t) => {
+    if (!running) return;
+    const dt = Math.min(2, (t - last) / 16.7 || 1); last = t;
+    cx.clearRect(0, 0, W, H);
+    if (sparks.length < Math.min(140, W / 9)) sparks.push(spawn());
+    cx.globalCompositeOperation = 'lighter';
+    for (const s of sparks) {
+      s.wob += .05 * dt; s.x += (s.vx + Math.sin(s.wob) * .35) * dt; s.y += s.vy * dt; s.life -= .0028 * dt;
+      const a = Math.max(0, Math.min(1, s.life)) * Math.min(1, (H - s.y) / 80);
+      const g = cx.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 4);
+      g.addColorStop(0, `hsla(${s.hue},100%,70%,${a})`);
+      g.addColorStop(1, `hsla(${s.hue},100%,50%,0)`);
+      cx.fillStyle = g; cx.beginPath(); cx.arc(s.x, s.y, s.r * 4, 0, Math.PI * 2); cx.fill();
+    }
+    cx.globalCompositeOperation = 'source-over';
+    sparks = sparks.filter((s) => s.life > 0 && s.y > -20);
+    requestAnimationFrame(tick);
+  };
+  if (!reduce) {
+    size(); new ResizeObserver(size).observe(feu);
+    new IntersectionObserver((es) => { const on = es[0].isIntersecting; if (on && !running) { running = true; last = performance.now(); requestAnimationFrame(tick); } else if (!on) running = false; }).observe(feu);
+  }
+
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg'), tBg = $('#terrbg'), terr = $('.terr');
+  const pars = [...document.querySelectorAll('.ph img')];
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    if (reduce) return;
+    if (y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .22).toFixed(1)}px,0)`;
+    const r = terr.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) tBg.style.transform = `translate3d(0,${((r.top / innerHeight) * -60).toFixed(1)}px,0)`;
+    for (const im of pars) {
+      const q = im.parentElement.getBoundingClientRect();
+      if (q.bottom < 0 || q.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((q.top + q.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
