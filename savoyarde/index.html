@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>La Savoyarde, restaurant et bar de la plage de Talloires (proposition de site)</title>
+<meta name="description" content="Proposition de site pour La Savoyarde : restaurant, bar et snack sur la plage de Talloires, au bord du lac d'Annecy. Terrasse panoramique, tartare au couteau, tagliata, pizzas, ouvert de 9 h à 1 h.">
+<meta property="og:title" content="La Savoyarde, plage de Talloires">
+<meta property="og:description" content="Restaurant, bar et snack au bord du lac d'Annecy.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#123C45">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23123C45'/%3E%3Ccircle cx='16' cy='13' r='5' fill='%23F06A3B'/%3E%3Cpath d='M4 22c4-2 8 2 12 0s8-2 12 0' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{
+  --lac:#123C45; --lac2:#1C5560; --corail:#F06A3B; --blanc:#fff; --ecume:#EEF4F4; --encre:#0F1C1F; --gris:#59696C; --clair:#A9C2C5;
+  --d:'Rozha One', Georgia, serif; --t:'Instrument Sans', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1360px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.62 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:.98;letter-spacing:-.01em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--corail);outline-offset:3px}
+
+.demo{background:#000;color:#A9C2C5;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s}
+.hdr.solid{background:var(--lac)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:80px}
+.mark{font-family:var(--d);font-size:30px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--corail);color:#fff;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.cta:hover{background:#D9542A}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--lac);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:50px;line-height:1.15;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;color:var(--corail)}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:640px;max-height:1100px;overflow:hidden;background:var(--lac);color:#fff}
+.hero .bg{position:absolute;inset:-5% 0 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,30,34,.6) 0%,rgba(10,30,34,.2) 55%,rgba(10,30,34,0) 80%),linear-gradient(180deg,rgba(10,30,34,.45) 0%,rgba(10,30,34,0) 25%,rgba(10,30,34,0) 55%,rgba(10,30,34,.75) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(44px,6vw,90px)}
+.hero h1{font-size:clamp(60px,min(9vw,14vh),160px);max-width:8em}
+.hero .sub{font-size:19px;max-width:30em;margin-top:24px}
+.hero .acts{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-top:34px}
+.hero .acts a:not(.cta){font-weight:600}
+.hero .cta{min-height:58px;padding:0 30px;font-size:16px}
+
+/* Day: scroll-driven sky */
+.day{position:relative;color:#fff;background:var(--sky,#7FB8C4);transition:background .6s linear}
+.day .inner{display:grid;grid-template-columns:5fr 6fr;gap:clamp(30px,6vw,100px)}
+.day .pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center}
+.day .clock{font-family:var(--d);font-size:clamp(110px,15vw,240px);line-height:.85}
+.clocklbl{font-size:17px;margin-top:18px;opacity:.9}
+.moments{padding:30vh 0}
+.m{min-height:70vh;display:flex;flex-direction:column;justify-content:center}
+.m h3{font-size:clamp(40px,4.4vw,70px);margin-bottom:16px}
+.m p{font-size:19px;max-width:28em;opacity:.92}
+.m .ph{aspect-ratio:3/2;margin-top:26px;max-width:560px}
+
+.ph{position:relative;overflow:hidden;background:var(--ecume)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.day .ph{background:rgba(255,255,255,.12)}
+
+/* Carte */
+.carte{padding:clamp(110px,13vw,190px) 0}
+.h2{font-size:clamp(54px,7vw,116px)}
+.ca-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,24px);margin-top:clamp(60px,7vw,100px);align-items:start}
+.ca-grid .a{grid-column:1/6;aspect-ratio:4/5}
+.ca-grid .b{grid-column:6/10;aspect-ratio:4/5;margin-top:18%}
+.ca-grid .c{grid-column:10/13;aspect-ratio:3/4;margin-top:6%}
+.dishes{margin-top:clamp(60px,7vw,100px);font-family:var(--d);font-size:clamp(30px,3.4vw,54px);line-height:1.18;max-width:22em}
+.dishes span{color:#97A9AC}
+.carte .note{color:var(--gris);font-size:18px;margin-top:28px;max-width:32em}
+
+/* Salle */
+.salle{background:var(--lac);color:#fff;padding:clamp(100px,12vw,170px) 0}
+.sa{display:grid;grid-template-columns:7fr 5fr;gap:clamp(40px,6vw,100px);align-items:center}
+.sa .ph{aspect-ratio:3/2}
+.sa p{font-size:19px;color:#DCE8EA;margin-top:22px;max-width:28em}
+
+/* Venir */
+.venir{padding:clamp(100px,12vw,170px) 0}
+.vn{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.addr{font-family:var(--d);font-size:clamp(36px,3.6vw,56px);line-height:1.04;margin:30px 0 22px}
+.vn p{max-width:30em}
+.vn .muted{color:var(--gris);margin-top:10px}
+.vn .acts{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;margin-top:38px}
+.vn .acts a:not(.cta){font-weight:600}
+.vn .acts .cta{min-height:56px;padding:0 28px}
+.map{position:relative;min-height:480px;background:var(--ecume)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.6)}
+
+footer{background:var(--lac);color:var(--clair);padding:clamp(70px,9vw,120px) 0 48px;font-size:14px}
+footer .big{font-family:var(--d);color:#fff;font-size:clamp(48px,14vw,250px);line-height:.85;margin-bottom:50px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .cta{display:none}
+  .burger{display:block}
+  .day .inner,.sa,.vn{grid-template-columns:1fr}
+  .day .pin{position:sticky;top:0;height:auto;padding:110px 0 20px;z-index:2;background:var(--sky,#7FB8C4);transition:background .6s linear}
+  .day .clock{font-size:clamp(72px,18vw,120px)}
+  .moments{padding:6vh 0 12vh}
+  .m{min-height:0;padding:50px 0}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:620px}
+  .hero .sub{font-size:17px}
+  .ca-grid .a,.ca-grid .b,.ca-grid .c{grid-column:1/13;margin-top:0}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .bg{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de site non officielle, réalisée par Matt Gonnet Barjon pour La Savoyarde.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="La Savoyarde, accueil">La Savoyarde</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#journee">La journée</a>
+      <a href="#carte">La carte</a>
+      <a href="#venir">Venir</a>
+    </nav>
+    <a class="cta" href="tel:+33450607154">Réserver une table</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#journee">La journée</a>
+  <a href="#carte">La carte</a>
+  <a href="#venir">Venir</a>
+  <a class="small" href="tel:+33450607154">Réserver au 04 50 60 71 54</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="La Savoyarde, plage de Talloires">
+  <div class="bg" id="herobg"></div>
+  <div class="wrap">
+    <h1>Les pieds dans le sable, face au lac</h1>
+    <p class="sub">Restaurant, bar et snack sur la plage de Talloires, au bord du lac d'Annecy. Entièrement rénové.</p>
+    <div class="acts">
+      <a class="cta" href="tel:+33450607154">Réserver au 04 50 60 71 54</a>
+      <a href="#carte">Voir la carte</a>
+    </div>
+  </div>
+</section>
+
+<section class="day" id="journee" aria-labelledby="day-t">
+  <div class="wrap inner">
+    <div class="pin">
+      <h2 class="clock" id="day-t" aria-label="Une journée à La Savoyarde"><span id="clock">9 h</span></h2>
+      <p class="clocklbl">Ouvert de 9 h à 1 h, sans interruption.</p>
+    </div>
+    <div class="moments" id="moments">
+      <article class="m" data-h="9 h" data-sky="#8CC3CE"><h3>Le café face au lac</h3><p>Un café en terrasse, le lac encore calme, la plage presque vide.</p><div class="ph"><img id="m1" alt="La vue sur le lac et les montagnes depuis la terrasse, sous un parasol rouge" loading="lazy"></div></article>
+      <article class="m" data-h="12 h" data-sky="#3F8E9D"><h3>Déjeuner en terrasse</h3><p>Tartare au couteau, tagliata de bœuf ou pizza, face au lac.</p><div class="ph"><img id="m2" alt="Une assiette de tagliata de bœuf, frites et salade" loading="lazy"></div></article>
+      <article class="m" data-h="16 h" data-sky="#2B7686"><h3>Entre deux baignades</h3><p>Le snack-bar de la plage, pour une boisson fraîche sans quitter son maillot.</p><div class="ph"><img id="m3" alt="La plage de Talloires et le lac d'Annecy en plein été" loading="lazy"></div></article>
+      <article class="m" data-h="20 h" data-sky="#B9603F"><h3>L'apéritif au coucher du soleil</h3><p>Quand le soleil passe derrière les montagnes et que le lac change de couleur.</p><div class="ph"><img id="m4" alt="La terrasse du bar de plage, tables et parasols" loading="lazy"></div></article>
+      <article class="m" data-h="1 h" data-sky="#0E2A33"><h3>Et jusqu'à 1 h</h3><p>Le bar reste ouvert tard, pour finir les soirées d'été au bord de l'eau.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="carte" id="carte" aria-labelledby="carte-t">
+  <div class="wrap">
+    <h2 class="h2 reveal" id="carte-t">Une carte généreuse</h2>
+    <div class="ca-grid">
+      <div class="ph a"><img id="c1" alt="Un tartare de bœuf au couteau" loading="lazy"></div>
+      <div class="ph b"><img id="c2" alt="Une pizza sortie du four" loading="lazy"></div>
+      <div class="ph c"><img id="c3" alt="Une tarte aux fraises et chantilly" loading="lazy"></div>
+    </div>
+    <p class="dishes reveal">Tartare au couteau, tagliata de bœuf, poissons, pizzas, salades <span>et des desserts pour finir au soleil.</span></p>
+    <p class="note reveal">Pour une grande tablée, appelez-nous avant de venir.</p>
+  </div>
+</section>
+
+<section class="salle" aria-labelledby="salle-t">
+  <div class="wrap sa">
+    <div class="ph"><img id="s1" alt="La salle rénovée, papier peint jungle, chaises en rotin et grandes fenêtres" loading="lazy"></div>
+    <div>
+      <h2 class="h2 reveal" id="salle-t">Une salle refaite à neuf</h2>
+      <p class="reveal">Rotin, papier peint végétal et lumière du lac. Quand le temps tourne, on se replie à l'intérieur sans quitter la plage.</p>
+    </div>
+  </div>
+</section>
+
+<section class="venir" id="venir" aria-labelledby="venir-t">
+  <div class="wrap vn">
+    <div>
+      <h2 class="h2 reveal" id="venir-t">Venir</h2>
+      <p class="addr">233 route du Port<br>Talloires</p>
+      <p>Sur la plage, à côté du port de Talloires.</p>
+      <p class="muted">En saison, de 9 h à 1 h.</p>
+      <div class="acts">
+        <a class="cta" href="tel:+33450607154">04 50 60 71 54</a>
+        <a href="https://www.instagram.com/lasavoyarde_talloires/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès, 233 route du Port à Talloires" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.2070%2C45.8355%2C6.2190%2C45.8410&amp;layer=mapnik&amp;marker=45.8383972%2C6.2129337"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">La Savoyarde</div>
+    <div class="foot">
+      <p>233 route du Port, 74290 Talloires-Montmin. <a href="tel:+33450607154">04 50 60 71 54</a></p>
+      <p><a href="https://www.instagram.com/lasavoyarde_talloires/" target="_blank" rel="noopener">Instagram</a></p>
+      <p>Maquette réalisée par Matt Gonnet Barjon. Photos : Google Maps.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const G = (id, w, h) => `https://lh3.googleusercontent.com/gps-cs-s/${id}=w${w}-h${h}-k-no`;
+  const P = {
+    salle: 'ANWiy9QMGOcvt59aqjtTrvDMmid5SBPEZWECt5FiZfAG2ZVDMNm-XBFQCcEi6yX5pHGQF6O0RYEp5RmiijfRVt7d2kuPIYnN8rFV7nVPmX4OEsYdyP6MljbMHSDo59Ovf8Ly5Zy1TS3GbK8KjJQ',
+    terrasse: 'ANWiy9TkhMjR-D0S9dDt1lujVeoveDQdCxCKKDOdVzZU_Tmy493bcXIsMqWEqER595Ke1D5XgEEhnTGQab1e--_1YB636ARk96c9PcnHQNqEmX-hi_mGJucBhkIqj0MqQ7gnySiChWRs94wPKN0',
+    vue: 'ANWiy9TGrdF4ZGWhWsygzwx7CsyAxWu7jT2TUzzambESIUgoIvD0ZNtNNCQeUJb5qk0HQssSOumJElly0dRDImZcN9NYVVBXU7SePqwFsD1ESMCrhavzHp9EdR8TBellhRuMJ0571TDz',
+    plage: 'ANWiy9Qsc8BbEiUoFpXUMcAoizp29bQ4bNickQjqXeJhZb6Ut63cLpRaS1JjydrrVZRLroUrtvWZzeHJqzQxgmlJBolezSqOYFkFlwx8YQ6D4O2LaC0N9h5OnejRaYuaSJYbmQ7eVoJWIwceLTY',
+    view2: 'ANWiy9TVXf3zOl3GwnpwXStmbTnfclBp_wb9AR1bubU7BnpAZFFdIYwPPQGnGl8DzM9CygA3nFCchz5QyPzaia3CRYm_OBZmztT6mXQuhN3ir0AjUbK8kQ2lMx6PqMa7fb2CmkSs-8iFxC8EifVj',
+    snack: 'ANWiy9QEWinPxhlmIaMPkaAFtFekpz5Puey-ggpwEkIv70x4H0RqpYh9PRDaqqfpRyK4BxCT1db_u8oY8vSfNWw6qj-XehesZB3QNTkT_zFBk2OXUu9HVXhUoLnFPa21j-A4-xVe2_w2zeQY-w7V',
+    steak: 'ANWiy9R3QiEvsdlbG4tARZDFK87XsV27eeoHXj8vc9FyTDJs8SCU4_ce0UcVyPIxTbOlr9lIz2_7h2idQ5crIbU8xS5vktDu8GFn07egtkzkY-H8UdoMpXohtHVD90RLfQ95m18gwS-zISOnJ1SS',
+    tartare: 'ANWiy9TLy56up76YGVt78eYC3ctnNmzmWfZFwMFUnouj2Xkx2DgBx3XYwGzFczuvC0rWPI9iWNzYl8FvsVOws3gf0w6kCN7Tx0K7ajtnBt0d0R2gYRMRRQ2O5e3CvNaUE7BF2TYtZshLHtLpq9Tj',
+    pizza: 'ANWiy9QbpgxZEHsTSbEb37vEz1Yxwsg7BgZVQfR0v63pWfMqrHNjAR7l82UpsSy4D-9nV2af9d-D5hoH9rFqddrlF4UD5IoZnLsHAltWwEvP0c7C9z4zQZLIAF2zE41SAYOEpnNPFUlK',
+    tarte: 'ANWiy9QskKDfOjDcDCQEOPOHaJjrpYy3NeOIRwgep6R5tpRsnrGXqeiIOL7Y9VsUs7rZZ_-KxRAv1eEvpjghTvWY7zBf1hqqIzjyjMUqpoA300nSchJ8fMaEKqeyfvFPWrDZk24r9aDE',
+  };
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  $('#herobg').innerHTML = `<img src="${G(P.vue, 2400, 1600)}" alt="Le lac d'Annecy et les montagnes vus depuis la terrasse de La Savoyarde" fetchpriority="high" referrerpolicy="no-referrer">`;
+  set('m1', G(P.terrasse, 1200, 800));
+  set('m2', G(P.steak, 1200, 800));
+  set('m3', G(P.plage, 1200, 800));
+  set('m4', G(P.snack, 1200, 800));
+  set('c1', G(P.tartare, 1000, 1250));
+  set('c2', G(P.pizza, 1000, 1250));
+  set('c3', G(P.tarte, 900, 1200));
+  set('s1', G(P.salle, 1600, 1066));
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const day = $('#journee'), clock = $('#clock'), ms = [...document.querySelectorAll('.m')];
+  const hdr = $('#hdr'), demo = $('.demo'), heroBg = $('#herobg');
+  let raf = 0, curH = '';
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * .8);
+    let active = ms[0];
+    ms.forEach((m) => { if (m.getBoundingClientRect().top < innerHeight * .55) active = m; });
+    if (active.dataset.h !== curH) { curH = active.dataset.h; clock.textContent = curH; day.style.setProperty('--sky', active.dataset.sky); }
+    if (!reduce && y < innerHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * .22).toFixed(1)}px,0)`;
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
