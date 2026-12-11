@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>La Clusaz Immobilier, location de vacances et vente d'appartements et chalets à La Clusaz (proposition de site)</title>
+<meta name="description" content="Agence La Clusaz Immobilier, 124 route des Grandes Alpes : location saisonnière d'appartements et chalets à la semaine ou en court séjour, vente à La Clusaz, Saint-Jean-de-Sixt et Manigod.">
+<meta name="theme-color" content="#16303B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316303B'/%3E%3Cpath d='M5 24 13 12l4 5 3-4 7 11z' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{
+  --nuit:#16303B; --sapin:#24453F; --neige:#FBFCFC; --brume:#E9EEF0; --encre:#15202A; --gris:#5C6870; --aube:#E4B7A3; --bleu:#0E5868;
+  --d:'Newsreader', Georgia, serif; --t:'Schibsted Grotesk', system-ui, sans-serif;
+  --g:clamp(22px,5vw,80px); --wrap:1380px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--neige);color:var(--encre);font:400 17px/1.6 var(--t);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+a[href^="tel"]{white-space:nowrap}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.02;letter-spacing:-.015em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--bleu);outline-offset:3px}
+.demo{background:#000;color:#B9C4C9;font-size:13px;text-align:center;padding:8px var(--g)}
+
+.hdr{position:sticky;top:0;z-index:50;background:rgba(251,252,252,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hdr .wrap{display:flex;align-items:center;gap:34px;height:76px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--d);font-size:23px;white-space:nowrap}
+.mark svg{width:30px;height:30px;color:var(--nuit)}
+.nav{display:flex;gap:28px;margin-left:auto;font-size:15px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--nuit);color:#fff;font-weight:500;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
+.btn:hover{background:var(--bleu)}
+.btn.light{background:#fff;color:var(--nuit)}
+.btn.light:hover{background:var(--brume)}
+.burger{display:none;margin-left:auto;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--encre)}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.mnav{position:fixed;inset:76px 0 0;z-index:45;background:var(--neige);padding:40px var(--g);display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--d);font-size:46px;line-height:1.25;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;color:var(--bleu)}
+
+/* Hero: season */
+.hero{display:grid;grid-template-columns:6fr 5fr;min-height:calc(100svh - 112px);max-height:980px}
+.hero .txt{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(40px,6vw,90px) clamp(30px,5vw,80px) clamp(36px,4vw,60px) max(var(--g), calc((100vw - var(--wrap))/2 + var(--g)))}
+.hero h1{font-size:clamp(52px,min(7vw,11vh),118px)}
+.hero .lead{font-size:19px;color:var(--gris);max-width:30em;margin-top:28px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+.hero .acts .btn{min-height:56px;padding:0 28px;font-size:16px}
+.hero .acts .btn.ghost{background:transparent;color:var(--nuit);box-shadow:inset 0 0 0 1.5px var(--nuit)}
+.hero .acts .btn.ghost:hover{background:var(--nuit);color:#fff}
+.hero .meta{font-size:15px;color:var(--gris);margin-top:48px}
+.hero .meta a{color:var(--encre);font-weight:500}
+.season{position:relative;overflow:hidden;background:var(--brume)}
+.season img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.2s ease, transform 8s ease}
+.season img.summer{opacity:0}
+.season.is-summer img.summer{opacity:1}
+.season.is-summer img.winter{opacity:0}
+.season img{transform:scale(1.06)}
+.season.ready img{transform:scale(1)}
+.switch{position:absolute;left:24px;bottom:24px;display:flex;background:rgba(255,255,255,.92);z-index:2}
+.switch button{font:500 15px var(--t);background:none;border:0;padding:13px 20px;min-height:46px;cursor:pointer;color:var(--gris)}
+.switch button[aria-pressed="true"]{background:var(--nuit);color:#fff}
+.season .cap{position:absolute;right:24px;bottom:30px;z-index:2;color:#fff;font-size:14px;text-shadow:0 1px 8px rgba(0,0,0,.5);max-width:16em;text-align:right}
+
+/* Two ways */
+.ways{padding:clamp(100px,12vw,170px) 0 0}
+.ways-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,30px)}
+.way{position:relative;display:block;color:#fff;text-decoration:none;overflow:hidden;aspect-ratio:5/6;background:var(--nuit)}
+.way img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.way:hover img{transform:scale(1.04)}
+.way::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,30,38,0) 40%,rgba(14,30,38,.8))}
+.way .in{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(26px,3.4vw,50px)}
+.way h2{font-size:clamp(46px,5.4vw,86px)}
+.way p{font-size:18px;max-width:24em;margin-top:12px;color:#E8EEF0}
+.way .go{display:inline-block;margin-top:22px;font-weight:600;text-decoration:underline;text-underline-offset:6px}
+
+/* Sales explorer */
+.sales{padding:clamp(110px,13vw,190px) 0}
+.sales-h{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.h2{font-size:clamp(50px,6.4vw,104px)}
+.sales-h p{color:var(--gris);font-size:18px;max-width:26em;margin-top:20px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 30px;margin-top:clamp(46px,5vw,70px)}
+.tabs button{font:500 17px var(--t);background:none;border:0;padding:10px 0;cursor:pointer;color:var(--gris);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:10px;text-decoration-thickness:2px;transition:color .2s,text-decoration-color .2s}
+.tabs button:hover{color:var(--encre)}
+.tabs button[aria-selected="true"]{color:var(--encre);text-decoration-color:var(--nuit)}
+.tabs .n{color:#9AA5AB;font-weight:400;margin-left:4px}
+.list{margin-top:34px}
+.item{display:grid;grid-template-columns:minmax(220px,26%) 1fr auto;gap:clamp(20px,3vw,46px);align-items:center;padding:24px 0;transition:opacity .35s}
+.item + .item{margin-top:6px}
+.item .ph{aspect-ratio:16/10;overflow:hidden;background:var(--brume)}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.item:hover .ph img{transform:scale(1.04)}
+.item .where{font-size:14px;color:var(--gris)}
+.item h3{font-size:clamp(26px,2.4vw,36px);margin-top:6px}
+.item .d{color:var(--gris);margin-top:10px;max-width:40em;font-size:16px}
+.item .price{font-family:var(--d);font-size:clamp(28px,2.4vw,38px);white-space:nowrap;text-align:right}
+.item .price small{display:block;font-family:var(--t);font-size:13px;color:var(--gris);margin-top:4px}
+.item[hidden]{display:none}
+.sold{margin-top:60px;color:var(--gris);font-size:16px;max-width:52em}
+.sold strong{color:var(--encre);font-weight:500}
+
+/* Rent */
+.rent{background:var(--nuit);color:#fff;padding:clamp(100px,12vw,170px) 0}
+.rent-g{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,110px);align-items:center}
+.rent .ph{aspect-ratio:4/5;overflow:hidden;position:relative}
+.rent .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.rent p.big{font-family:var(--d);font-size:clamp(26px,2.4vw,36px);line-height:1.28;margin-top:30px;color:#E6EDEF}
+.rent .facts{margin-top:40px;color:#B8C6CB;font-size:17px;max-width:32em}
+.rent .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.rent .acts .btn{min-height:56px;padding:0 28px}
+.rent .acts a.txt{color:#fff;font-weight:500;align-self:center;margin-left:14px}
+
+/* Agency */
+.agence{padding:clamp(110px,13vw,190px) 0}
+.ag-g{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,6vw,110px)}
+.ag-g p.lead{font-size:20px;line-height:1.55;margin-top:30px;max-width:30em}
+.people{margin-top:50px;font-family:var(--d);font-size:clamp(28px,2.6vw,40px);line-height:1.3}
+.people span{display:block}
+.people-n{font-size:15px;color:var(--gris);margin-top:14px}
+.ag-g .ph{aspect-ratio:1;overflow:hidden}
+.ag-g .ph img{width:100%;height:100%;object-fit:cover}
+.rating{margin-top:22px;color:var(--gris);font-size:16px}
+
+/* Contact */
+.contact{background:var(--brume);padding:clamp(100px,12vw,160px) 0}
+.ct-g{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.addr{font-family:var(--d);font-size:clamp(34px,3.4vw,52px);line-height:1.1;margin:30px 0 26px}
+.ct-g .lines{font-size:18px;line-height:1.9}
+.ct-g .lines a{font-weight:500}
+.map{position:relative;min-height:460px;background:#dfe5e8}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.7) contrast(1.05)}
+
+footer{background:var(--nuit);color:#A9B8BE;padding:70px 0 44px;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot .name{font-family:var(--d);font-size:30px;color:#fff}
+.foot a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1060px){
+  .nav,.hdr .btn{display:none}
+  .burger{display:block}
+  .hero{grid-template-columns:1fr;max-height:none;min-height:0}
+  .hero .txt{padding:48px var(--g) 40px}
+  .season{aspect-ratio:4/5;max-height:80vh}
+  .rent-g,.ag-g,.ct-g{grid-template-columns:1fr}
+  .rent .ph{aspect-ratio:4/3}
+  .item{grid-template-columns:200px 1fr}
+  .item .price{grid-column:2;text-align:left}
+  .sales-h{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .ways-g{grid-template-columns:1fr}
+  .way{aspect-ratio:4/5}
+  .item{grid-template-columns:1fr;gap:14px;padding:20px 0}
+  .item .price{grid-column:auto}
+  .switch{left:14px;bottom:14px}
+  .season .cap{display:none}
+  .map{min-height:340px}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de site non officielle, réalisée par Matt Gonnet Barjon pour La Clusaz Immobilier.</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="La Clusaz Immobilier, accueil">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 26 12 10l5 7 4-5 9 14z" fill="currentColor"/></svg>
+      La Clusaz Immobilier
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#vente">Acheter</a>
+      <a href="#louer">Louer</a>
+      <a href="#agence">L'agence</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+33450026323">04 50 02 63 23</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#vente">Acheter</a>
+  <a href="#louer">Louer</a>
+  <a href="#agence">L'agence</a>
+  <a href="#contact">Contact</a>
+  <a class="small" href="tel:+33450026323">Appeler le 04 50 02 63 23</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="txt">
+    <div>
+      <h1>Louer ou acheter à La&nbsp;Clusaz</h1>
+      <p class="lead">Appartements et chalets en location à la semaine ou en court séjour, et à la vente à La Clusaz, Saint-Jean-de-Sixt et Manigod. Une agence installée au centre du village.</p>
+      <div class="acts">
+        <a class="btn" href="#vente">Voir les biens à vendre</a>
+        <a class="btn ghost" href="https://la-clusaz-immobilier.locvacances.com/" target="_blank" rel="noopener">Réserver un séjour</a>
+      </div>
+    </div>
+    <p class="meta">124 route des Grandes Alpes, La Clusaz. <a href="tel:+33450026323">04 50 02 63 23</a></p>
+  </div>
+  <div class="season" id="season">
+    <img class="winter" id="hw" alt="Le clocher de La Clusaz et le village sous la neige">
+    <img class="summer" id="hs" alt="Le clocher de La Clusaz en été, devant la chaîne des Aravis">
+    <div class="switch" role="group" aria-label="Saison">
+      <button type="button" aria-pressed="true" data-s="winter">Hiver</button>
+      <button type="button" aria-pressed="false" data-s="summer">Été</button>
+    </div>
+    <p class="cap" id="cap">De 1 100 à 2 600 m, 125 km de pistes de ski alpin.</p>
+  </div>
+</section>
+
+<section class="ways" aria-label="Louer ou acheter">
+  <div class="wrap ways-g">
+    <a class="way" href="#louer"><img id="w1" alt="Un chalet traditionnel en bois sous la neige à La Clusaz" loading="lazy"><div class="in"><h2>Louer</h2><p>Votre séjour à la semaine, ou en court séjour de deux nuits minimum, réservé en ligne.</p><span class="go">Les locations</span></div></a>
+    <a class="way" href="#vente"><img id="w2" alt="Une salle à manger de chalet avec poêle à bois et baie vitrée" loading="lazy"><div class="in"><h2>Acheter</h2><p>Appartements, chalets, programmes neufs et terrains dans les Aravis.</p><span class="go">Les biens à vendre</span></div></a>
+  </div>
+</section>
+
+<section class="sales" id="vente" aria-labelledby="vente-t">
+  <div class="wrap">
+    <div class="sales-h">
+      <div>
+        <h2 class="h2 reveal" id="vente-t">Les biens à vendre</h2>
+        <p class="reveal">Du studio au T4, au centre du village, dans les vallées des Confins et des Aravis, et à Saint-Jean-de-Sixt.</p>
+      </div>
+      <a class="btn reveal" href="mailto:contact@la-clusaz-immobilier.com?subject=Alerte%20biens%20%C3%A0%20vendre">Recevoir les nouveaux biens</a>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Secteur" id="tabs"></div>
+    <div class="list" id="list" role="tabpanel"></div>
+    <p class="sold"><strong>Déjà sous compromis :</strong> T2 rénové au Bossonnet, duplex vallée des Aravis, T2 vallée des Confins, appartement 3 chambres à Saint-Jean-de-Sixt, appartement skis aux pieds avec piscine, 2 pièces à 200 m des pistes, T2 quartier de la Perrière, T4 neuf à Saint-Jean-de-Sixt. Vous vendez ? Parlons-en.</p>
+  </div>
+</section>
+
+<section class="rent" id="louer" aria-labelledby="louer-t">
+  <div class="wrap rent-g">
+    <div class="ph"><img id="r1" alt="Une salle à manger de chalet dressée, boiseries claires" loading="lazy"></div>
+    <div>
+      <h2 class="h2 reveal" id="louer-t">Vos vacances à La&nbsp;Clusaz</h2>
+      <p class="big reveal">Appartements et chalets à la semaine ou à la saison, et des courts séjours de deux nuits minimum. Disponibilités en direct, réservation et paiement en ligne.</p>
+      <p class="facts reveal">L'hiver, 84 pistes et 125 km de ski alpin entre 1 100 et 2 600 m, et 86 km de ski de fond.</p>
+      <div class="acts reveal">
+        <a class="btn light" href="https://la-clusaz-immobilier.locvacances.com/" target="_blank" rel="noopener">Voir les disponibilités</a>
+        <a class="txt" href="tel:+33450026323">Ou appelez-nous</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="agence" id="agence" aria-labelledby="ag-t">
+  <div class="wrap ag-g">
+    <div>
+      <h2 class="h2 reveal" id="ag-t">Une agence du village</h2>
+      <p class="lead reveal">Spécialiste de la location saisonnière depuis 1981, l'agence vend aussi appartements neufs, chalets traditionnels, chalets de prestige et terrains à La Clusaz, Saint-Jean-de-Sixt et Manigod.</p>
+      <p class="people reveal"><span>Benjamin Moine</span><span>Pierre Billard</span><span>Samantha Parker</span></p>
+      <p class="people-n">Vos interlocuteurs, en français, en anglais et en italien.</p>
+    </div>
+    <div>
+      <div class="ph"><img id="a1" alt="Sapins enneigés au coucher du soleil" loading="lazy"></div>
+      <p class="rating">Noté 4,4 sur 5 par 65 clients sur Google.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-t">
+  <div class="wrap ct-g">
+    <div>
+      <h2 class="h2 reveal" id="ct-t">Passer à l'agence</h2>
+      <p class="addr">124 route des Grandes Alpes<br>74220 La Clusaz</p>
+      <p class="lines"><a href="tel:+33450026323">04 50 02 63 23</a><br><a href="mailto:contact@la-clusaz-immobilier.com">contact@la-clusaz-immobilier.com</a></p>
+    </div>
+    <div class="map"><iframe title="Plan d'accès à l'agence, 124 route des Grandes Alpes à La Clusaz" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.4230%2C45.9040%2C6.4350%2C45.9095&amp;layer=mapnik&amp;marker=45.9067078%2C6.429093"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p class="name">La Clusaz Immobilier</p>
+    <p>124 route des Grandes Alpes, 74220 La Clusaz. <a href="tel:+33450026323">04 50 02 63 23</a></p>
+    <p><a href="https://www.instagram.com/laclusazimmobilier/" target="_blank" rel="noopener">Instagram</a>&nbsp;&nbsp; <a href="https://www.facebook.com/LaClusazImmobilier" target="_blank" rel="noopener">Facebook</a></p>
+    <p>Maquette réalisée par Matt Gonnet Barjon. Photos : La Clusaz Immobilier.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const U = 'https://www.la-clusaz-immobilier.com/wp-content/uploads/';
+  const V = 'https://www.la-clusaz-immobilier.com/images/site/vente//';
+  const set = (id, src) => { const el = document.getElementById(id); if (el) { el.referrerPolicy = 'no-referrer'; el.decoding = 'async'; el.src = src; } };
+  set('hw', U + 'agency-winter.jpg');
+  set('hs', U + 'agency-summer.jpg');
+  set('w1', U + 'home-panel-1B.jpg');
+  set('w2', U + 'agency-panel-2.jpg');
+  set('r1', V + '385_2.jpg');
+  set('a1', U + 'agency-main-2.jpg');
+
+  const season = document.getElementById('season'), cap = document.getElementById('cap');
+  const caps = { winter: 'De 1 100 à 2 600 m, 125 km de pistes de ski alpin.', summer: 'Le village au pied de la chaîne des Aravis.' };
+  season.querySelectorAll('.switch button').forEach((b) => b.addEventListener('click', () => {
+    const s = b.dataset.s;
+    season.classList.toggle('is-summer', s === 'summer');
+    season.querySelectorAll('.switch button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    cap.textContent = caps[s];
+  }));
+  requestAnimationFrame(() => season.classList.add('ready'));
+
+  const L = [
+    { ref: 'CENTRE3139', s: 'centre', where: 'La Clusaz, centre, quartier de la Perrière', t: 'Appartement 3 chambres, 81 m²', d: 'Rez-de-chaussée, 2 salles de bains, grand séjour. Rénové en 2014, vendu meublé. Exposé sud, vue sur les pistes du Crêt du Merle. Exclusivité.', p: '595 000 €', img: '385_2' },
+    { ref: 'LCZ3113', s: 'confins', where: 'La Clusaz, vallée des Confins', t: 'T4 de 66 m² en rez-de-jardin', d: 'Très bon ensoleillement et belle vue.', p: '690 000 €', img: '740_2' },
+    { ref: 'ARA3102', s: 'aravis', where: 'La Clusaz, vallée des Aravis', t: 'Duplex T3 et mezzanine, 94 m²', d: '54 m² loi Carrez. Proche des pistes, terrasse abritée plein sud de 21 m² sur espaces verts.', p: '657 200 €', img: '715_2' },
+    { ref: 'LCZ3010', s: 'confins', where: 'La Clusaz, vallée des Confins', t: 'T4 de 76 m², pistes à pied', d: 'Très bon ensoleillement, vue panoramique de la chaîne des Aravis à Beauregard.', p: '520 000 €', img: '614_2' },
+    { ref: 'CENTRE24', s: 'centre', where: 'La Clusaz, centre', t: 'Appartement 6 couchages, 54 m²', d: 'Rénové en 2018, centre et remontées à pied. Parking privé, cave et casier à skis.', p: '450 000 €', img: '514_2' },
+    { ref: 'CENTRE3138', s: 'centre', where: 'La Clusaz, centre village', t: 'Duplex T3 rénové', d: 'À 500 m des pistes du Crêt du Merle, 250 m de la rue commerçante, navette à 100 m.', p: '353 000 €', img: '753_2' },
+    { ref: 'LCZ2812', s: 'centre', where: 'La Clusaz, centre', t: 'T2 au dernier étage', d: 'Séjour mansardé, balcon. Place de stationnement, cave et casier à skis.', p: '325 000 €', img: '616_2' },
+    { ref: 'LCZ3112', s: 'confins', where: 'La Clusaz, vallée des Confins', t: 'T2 de 30 m² en rez-de-jardin', d: 'Exposé sud, belle vue et très bon ensoleillement.', p: '320 000 €', img: '739_2' },
+    { ref: 'KOS3120', s: 'stjean', where: 'Saint-Jean-de-Sixt, centre', t: 'T2 neuf de 43 m², programme Le Kos', d: 'Balcon de 12,8 m² exposé sud. Livraison début 2027, prestations au choix.', p: '315 000 €', img: '737_2' },
+    { ref: 'LCZ3125', s: 'centre', where: 'La Clusaz, secteur Espace aquatique', t: 'Studio de 27 m²', d: 'Deuxième étage, belle vue montagne et village. Commerces à 10 minutes à pied.', p: '232 000 €', img: '743_2' },
+  ];
+  const S = [['all', 'Tous'], ['centre', 'Centre village'], ['confins', 'Vallée des Confins'], ['aravis', 'Vallée des Aravis'], ['stjean', 'Saint-Jean-de-Sixt']];
+  const tabs = document.getElementById('tabs'), list = document.getElementById('list');
+  list.innerHTML = L.map((x) => `<article class="item" data-s="${x.s}"><div class="ph"><img src="${V + x.img}.jpg" alt="${x.t}, ${x.where}" loading="lazy" referrerpolicy="no-referrer"></div><div><p class="where">${x.where}</p><h3>${x.t}</h3><p class="d">${x.d}</p></div><p class="price">${x.p}<small>Réf. ${x.ref}</small></p></article>`).join('');
+  tabs.innerHTML = S.map(([k, n], i) => `<button type="button" role="tab" aria-selected="${i === 0}" data-k="${k}">${n}<span class="n">${k === 'all' ? L.length : L.filter((x) => x.s === k).length}</span></button>`).join('');
+  tabs.addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    tabs.querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    list.querySelectorAll('.item').forEach((it) => { it.hidden = !(b.dataset.k === 'all' || it.dataset.s === b.dataset.k); });
+  });
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const r1 = document.getElementById('r1');
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    if (reduce) return;
+    const r = r1.parentElement.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) { const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; r1.style.transform = `translate3d(0,${(k * -50).toFixed(1)}px,0)`; }
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = document.querySelector('.burger'), mnav = document.getElementById('mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+})();
+</script>
+</body>
+</html>
