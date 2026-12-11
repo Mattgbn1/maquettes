@@ -7,164 +7,170 @@
 <meta name="referrer" content="no-referrer">
 <title>AAllard, tailleur à Megève depuis 1926 (deuxième proposition de site)</title>
 <meta name="description" content="Maison AAllard, 148 place de l'Église à Megève : tailleur depuis 1926, inventeur du fuseau avec Émile Allais en 1930. Prêt-à-porter homme et femme, atelier de retouche, boutique d'accessoires quai du Prieuré.">
-<meta name="theme-color" content="#23342C">
+<meta name="theme-color" content="#18241F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2323342C'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='18' fill='%23C9A45C' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2318241F'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='18' fill='%23C2A15F' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <style>
 :root{
-  --loden:#23342C; --loden2:#2E4439; --or:#C9A45C; --blanc:#fff; --pierre:#ECEEEA; --encre:#1B1D1A; --gris:#5E645F;
-  --d:'Old Standard TT', Georgia, serif; --t:'Work Sans', system-ui, sans-serif;
-  --g:clamp(22px,5vw,80px); --wrap:1380px;
+  --nuit:#18241F; --loden:#22332B; --or:#C2A15F; --or2:#D8BD82; --blanc:#fff; --neige:#F4F5F3; --encre:#171A18; --gris:#646B66;
+  --d:'Cormorant Garamond', Garamond, Georgia, serif; --t:'Work Sans', system-ui, sans-serif;
+  --g:clamp(24px,5.5vw,96px); --wrap:1440px;
+  --ease:cubic-bezier(.22,.61,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
-body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.65 var(--t);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 16px/1.75 var(--t);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{display:block;max-width:100%}
 figure{margin:0}
-a{color:inherit;text-underline-offset:5px}
+a{color:inherit;text-underline-offset:6px;text-decoration-thickness:1px}
 a[href^="tel"]{white-space:nowrap}
 h1,h2,h3,p{margin:0}
-h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.04;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--d);font-weight:300;line-height:1;letter-spacing:-.01em}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
 .skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
 .skip:focus{left:8px}
-:focus-visible{outline:2px solid var(--or);outline-offset:3px}
-.demo{background:#000;color:#B9BDB8;font-size:13px;text-align:center;padding:8px var(--g)}
+:focus-visible{outline:1px solid var(--or);outline-offset:4px}
+.demo{position:relative;z-index:60;background:#000;color:#A9AFAB;font-size:12.5px;text-align:center;padding:8px var(--g)}
 
-.hdr{background:var(--loden);color:#fff}
-.hdr .wrap{display:flex;align-items:center;gap:34px;height:82px}
-.brand{font-family:var(--d);font-size:30px;letter-spacing:.14em;text-decoration:none;color:var(--or)}
-.nav{display:flex;gap:30px;margin-left:auto;font-size:15px}
-.nav a{text-decoration:none;color:#E4E8E4}
-.nav a:hover{color:#fff;text-decoration:underline}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--or);color:var(--loden);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .25s}
-.btn:hover{background:#D9B873}
-.btn.dark{background:var(--loden);color:#fff}
-.btn.dark:hover{background:var(--loden2)}
-.burger{display:none;margin-left:auto;background:none;border:0;width:44px;height:44px;cursor:pointer;color:#fff}
-.burger span{display:block;width:26px;height:2px;background:currentColor;margin:7px auto;transition:transform .3s}
-.menu-open .burger span:first-child{transform:translateY(4.5px) rotate(45deg)}
-.menu-open .burger span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
-.mnav{position:fixed;inset:0;z-index:45;background:var(--loden);color:#fff;padding:140px var(--g) 40px;display:flex;flex-direction:column}
+.hdr{position:fixed;left:0;right:0;top:var(--top,35px);z-index:50;color:#fff;transition:background .6s var(--ease)}
+.hdr.solid{background:rgba(24,36,31,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hdr .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:92px}
+.hdr nav{display:flex;gap:34px;font-size:14px;letter-spacing:.02em}
+.hdr nav a{text-decoration:none;opacity:.88;transition:opacity .3s}
+.hdr nav a:hover{opacity:1;text-decoration:underline}
+.hdr nav.r{justify-self:end}
+.brand{font-family:var(--d);font-weight:400;font-size:31px;letter-spacing:.32em;margin-right:-.32em;text-decoration:none;color:var(--or2)}
+.burger{display:none;justify-self:end;background:none;border:0;width:44px;height:44px;cursor:pointer;color:inherit}
+.burger span{display:block;width:26px;height:1.5px;background:currentColor;margin:7px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4.25px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4.25px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--nuit);color:#fff;padding:150px var(--g) 40px;display:flex;flex-direction:column}
 .mnav[hidden]{display:none}
-.mnav a{font-family:var(--d);font-size:44px;line-height:1.25;text-decoration:none}
-.mnav .small{margin-top:auto;font-family:var(--t);font-size:18px;font-weight:600;color:var(--or)}
-.menu-open .hdr{position:relative;z-index:50}
+.mnav a{font-family:var(--d);font-weight:300;font-size:46px;line-height:1.3;text-decoration:none}
+.mnav .small{margin-top:auto;font-family:var(--t);font-size:16px;color:var(--or2)}
 
-/* Then / now */
-.tn{background:var(--loden);color:#fff;padding:clamp(40px,5vw,70px) 0 clamp(70px,8vw,120px)}
-.tn h1{font-size:clamp(50px,min(7.4vw,12vh),124px);max-width:11em}
-.tn .sub{font-size:clamp(18px,1.5vw,21px);color:#CBD3CE;max-width:34em;margin-top:24px}
-.cmp{position:relative;margin-top:clamp(40px,5vw,64px);aspect-ratio:16/9;max-height:78vh;width:100%;overflow:hidden;background:#111;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize}
-.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.cmp .now img{object-position:50% 30%}
-.cmp .then{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
-.cmp .then img{object-position:50% 78%;filter:contrast(1.04)}
-.cmp .line{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
-.cmp .knob{position:absolute;top:50%;left:var(--x,50%);transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:#fff;color:var(--loden);border:0;display:grid;place-items:center;cursor:ew-resize;box-shadow:0 8px 30px rgba(0,0,0,.35)}
-.cmp .knob svg{width:28px;height:28px}
-.cmp .lab{position:absolute;bottom:22px;font-family:var(--d);font-size:clamp(20px,2vw,28px);color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.6);pointer-events:none;transition:opacity .3s}
-.cmp .lab.l{left:26px}
-.cmp .lab.r{right:26px;text-align:right}
-.cmp .lab small{display:block;font-family:var(--t);font-size:14px;opacity:.9}
-.tn .hint{margin-top:18px;font-size:15px;color:#A9B4AE}
+.hero{position:relative;height:calc(100svh - var(--demo,35px));min-height:620px;background:#0c100e;color:#fff;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize}
+.hero .layer{position:absolute;inset:0}
+.hero .layer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;transform:scale(1.06);transition:transform 6s var(--ease)}
+.hero.ready .layer img{transform:scale(1)}
+.hero .now img{object-position:50% 34%}
+.hero .then{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.hero .then img{object-position:50% 80%;filter:grayscale(1) contrast(1.06) brightness(.98)}
+.hero .veil{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(10,14,12,.55) 0%,rgba(10,14,12,0) 26%,rgba(10,14,12,0) 50%,rgba(10,14,12,.75) 100%)}
+.hero .line{position:absolute;top:0;bottom:0;left:var(--x,50%);width:1px;background:rgba(255,255,255,.85);pointer-events:none}
+.hero .knob{position:absolute;top:50%;left:var(--x,50%);transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:1px solid rgba(255,255,255,.9);background:rgba(16,22,19,.25);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;display:grid;place-items:center;cursor:ew-resize;transition:width .3s var(--ease),height .3s var(--ease),background .3s}
+.hero .knob:hover,.hero.drag .knob{width:86px;height:86px;background:rgba(16,22,19,.4)}
+.hero .knob svg{width:30px;height:30px}
+.hero .cap{position:absolute;left:0;right:0;bottom:clamp(34px,5vh,60px);z-index:3;pointer-events:none}
+.hero .cap .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px}
+.hero h1{font-size:clamp(40px,min(5.2vw,8vh),84px);text-align:center;line-height:1.02;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero h1 em{display:block;font-style:italic;font-size:.52em;color:var(--or2);margin-top:14px;letter-spacing:.01em}
+.hero .era{font-family:var(--d);font-style:italic;font-size:clamp(20px,1.7vw,27px);line-height:1.2;transition:opacity .4s}
+.hero .era small{display:block;font-family:var(--t);font-style:normal;font-size:13px;opacity:.82;margin-top:4px;letter-spacing:.02em}
+.hero .era.r{text-align:right}
 
-/* Statement */
-.st{padding:clamp(110px,13vw,190px) 0}
-.st p{font-family:var(--d);font-size:clamp(32px,3.5vw,56px);line-height:1.22;max-width:21em}
-.st p em{font-style:italic;color:var(--loden2)}
+.st{padding:clamp(130px,15vw,230px) 0 clamp(110px,13vw,190px);text-align:center}
+.st p{font-family:var(--d);font-weight:300;font-size:clamp(34px,3.7vw,62px);line-height:1.2;max-width:19em;margin:0 auto}
+.st p em{color:#7F6A3E}
+.sig{display:block;margin:46px auto 0;width:min(260px,50vw);height:auto;color:var(--or)}
+.sig path{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round}
 
-/* Generations */
-.gens{padding:0 0 clamp(110px,13vw,190px)}
-.gens-g{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,110px);align-items:start}
-.gens .ph{position:sticky;top:30px;aspect-ratio:3/4;overflow:hidden;background:var(--pierre)}
-.gens .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.gens .cap{font-size:14px;color:var(--gris);margin-top:12px}
-.gen{padding:34px 0}
-.gen + .gen{box-shadow:inset 0 1px 0 #DDE1DC}
-.gen .when{font-size:15px;color:var(--gris)}
-.gen h3{font-size:clamp(40px,4vw,64px);margin-top:6px}
-.gen p{font-size:18px;margin-top:16px;max-width:32em}
+.gens{padding:0 0 clamp(120px,14vw,210px)}
+.gens-g{display:grid;grid-template-columns:5fr 6fr;gap:clamp(50px,7vw,130px);align-items:start}
+.gens .ph{position:sticky;top:120px;aspect-ratio:4/5;overflow:hidden;background:var(--neige)}
+.gens .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1)}
+.cap2{font-family:var(--d);font-style:italic;font-size:19px;color:var(--gris);margin-top:14px}
+.h2{font-size:clamp(52px,6.4vw,108px)}
+.gen{padding:44px 0 0}
+.gen .when{font-family:var(--d);font-style:italic;font-size:21px;color:#8B7646}
+.gen h3{font-size:clamp(40px,3.8vw,62px);margin-top:4px}
+.gen p{font-size:17px;margin-top:16px;max-width:31em;color:#2B302D}
 
-/* Fuseau */
-.fus{background:var(--pierre);padding:clamp(100px,12vw,170px) 0;overflow:hidden}
-.fus-g{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,6vw,100px);align-items:center}
-.fus .year{font-family:var(--d);font-size:clamp(120px,16vw,260px);line-height:.8;color:var(--loden)}
-.fus h2{font-size:clamp(36px,3.6vw,58px);margin-top:26px;max-width:13em}
-.fus p{font-size:18px;margin-top:22px;max-width:32em}
-.fus .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.fus .pair .ph{aspect-ratio:3/4;overflow:hidden;background:#dfe2dd}
-.fus .pair .ph:nth-child(2){margin-top:22%}
-.fus .pair img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
-.fus .pair figcaption{font-size:13px;color:var(--gris);margin-top:8px}
+.inter{position:relative;height:min(92vh,980px);min-height:520px;overflow:hidden;background:#0c100e}
+.inter img{position:absolute;left:0;right:0;top:-12%;width:100%;height:124%;object-fit:cover;will-change:transform}
+.inter::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,12,.1),rgba(10,14,12,.55))}
+.inter p{position:absolute;left:0;right:0;bottom:clamp(40px,7vh,80px);z-index:2;text-align:center;color:#fff;font-family:var(--d);font-style:italic;font-weight:300;font-size:clamp(28px,3vw,48px);padding:0 var(--g)}
 
-/* Collections */
-.col{padding:clamp(110px,13vw,190px) 0}
-.col-h{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
-.h2{font-size:clamp(48px,6vw,96px)}
-.col-h p{font-size:18px;color:var(--gris);max-width:30em}
-.looks{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,22px);margin-top:clamp(50px,6vw,80px);align-items:start}
-.looks .ph{overflow:hidden;background:var(--pierre)}
-.looks .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-.looks .ph:hover img{transform:scale(1.03)}
-.looks .a{grid-column:1/6;aspect-ratio:4/5}
-.looks .b{grid-column:6/10;aspect-ratio:3/4;margin-top:16%}
-.looks .c{grid-column:10/13;aspect-ratio:2/3;margin-top:4%}
-.mills{margin-top:clamp(60px,7vw,100px);font-family:var(--d);font-size:clamp(26px,2.6vw,40px);line-height:1.35;max-width:26em}
-.mills span{color:#8D948F;font-style:italic}
+.fus{background:var(--nuit);color:#fff;padding:clamp(120px,14vw,210px) 0;overflow:hidden}
+.fus-g{display:grid;grid-template-columns:6fr 5fr;gap:clamp(50px,7vw,120px);align-items:center}
+.fus .year{font-family:var(--d);font-weight:300;font-style:italic;font-size:clamp(150px,19vw,320px);line-height:.78;color:var(--or)}
+.fus h2{font-size:clamp(40px,4vw,66px);margin-top:34px}
+.fus p{font-size:17px;margin-top:22px;max-width:31em;color:#CDD5D0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pair .ph{aspect-ratio:3/4;overflow:hidden;background:#222}
+.pair figure:nth-child(2){margin-top:30%}
+.pair img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.pair figcaption{font-family:var(--d);font-style:italic;font-size:17px;color:#A6B1AB;margin-top:10px}
 
-/* Visit */
-.vis{background:var(--loden);color:#fff;padding:clamp(100px,12vw,170px) 0}
-.vis-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px)}
-.shop h3{font-size:clamp(34px,3.2vw,50px)}
-.shop .a{color:#C7D0CB;margin-top:8px}
-.shop .d{margin-top:16px;color:#DCE3DF;max-width:30em}
-.shop + .shop{margin-top:56px}
-.state{margin-top:44px;font-size:17px;color:#fff}
-.state .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#7F8A84;margin-right:10px;vertical-align:1px}
-.state.open .dot{background:#7CCB95}
-.hours{list-style:none;margin:18px 0 0;padding:0;max-width:420px;font-size:16px;color:#C7D0CB}
-.hours li{display:flex;justify-content:space-between;padding:7px 0}
-.hours li + li{box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
-.hours li.now{color:#fff;font-weight:500}
-.vis .acts{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:38px}
-.vis .acts .btn{min-height:56px;padding:0 28px}
-.vis .acts a.t{color:#fff;font-weight:500}
-.map{position:relative;min-height:560px;background:var(--loden2)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.9) contrast(1.05)}
+.col{padding:clamp(130px,15vw,220px) 0}
+.col-h{text-align:center}
+.col-h p{font-size:17px;color:var(--gris);max-width:36em;margin:28px auto 0}
+.looks{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,1.8vw,28px);margin-top:clamp(70px,8vw,120px);align-items:start}
+.looks .ph{overflow:hidden;background:var(--neige)}
+.looks .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.2s var(--ease)}
+.looks .ph.in img{transform:scale(1)}
+.looks .a{grid-column:1/7;aspect-ratio:4/5}
+.looks .b{grid-column:8/13;aspect-ratio:3/4;margin-top:24%}
+.looks .c{grid-column:4/9;aspect-ratio:4/5;margin-top:-6%}
+.mills{margin:clamp(80px,9vw,130px) auto 0;max-width:24em;text-align:center;font-family:var(--d);font-weight:300;font-size:clamp(28px,2.8vw,44px);line-height:1.35}
+.mills span{font-style:italic;color:#9A8556}
 
-footer{background:#121A16;color:#9AA49E;padding:60px 0 44px;font-size:14px}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
-.foot .b{font-family:var(--d);font-size:34px;letter-spacing:.14em;color:var(--or)}
-.foot a{color:#fff}
+.vis{background:var(--loden);color:#fff;padding:clamp(110px,13vw,190px) 0}
+.vis-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(50px,7vw,120px)}
+.shops{margin-top:56px;display:grid;gap:44px}
+.shop h3{font-size:clamp(34px,3vw,48px)}
+.shop .a{font-family:var(--d);font-style:italic;font-size:21px;color:var(--or2);margin-top:6px}
+.shop .d{margin-top:12px;color:#D3DBD6;max-width:30em}
+.state{margin-top:56px;font-size:15px;color:#fff}
+.state .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#7F8A84;margin-right:12px;vertical-align:2px}
+.state.open .dot{background:var(--or2)}
+.hours{list-style:none;margin:16px 0 0;padding:0;max-width:430px;font-size:15px;color:#B8C3BD}
+.hours li{display:flex;justify-content:space-between;padding:6px 0}
+.hours li.now{color:#fff}
+.vis .acts{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;margin-top:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;background:var(--or);color:var(--nuit);font-weight:500;font-size:15px;letter-spacing:.02em;text-decoration:none;white-space:nowrap;transition:background .4s var(--ease)}
+.btn:hover{background:var(--or2)}
+.vis .acts a.t{color:#fff}
+.map{position:relative;min-height:600px;background:#1B2923}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(.95) brightness(.96)}
 
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+footer{background:#0F1613;color:#8E9993;padding:80px 0 46px;font-size:13.5px;text-align:center}
+footer .b{font-family:var(--d);font-size:46px;letter-spacing:.32em;margin-right:-.32em;color:var(--or)}
+footer .tag{font-family:var(--d);font-style:italic;font-size:21px;color:#C9D1CC;margin-top:8px}
+footer .l{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 30px;margin-top:40px}
+footer a{color:#E6ECE8}
+footer .m{margin-top:30px;color:#6E7973}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 1.3s var(--ease),transform 1.3s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 
 @media (max-width:1000px){
-  .nav,.hdr .btn{display:none}
+  .hdr .wrap{grid-template-columns:auto 1fr;height:76px}
+  .hdr nav{display:none}
+  .brand{justify-self:start;font-size:26px}
   .burger{display:block}
-  .gens-g,.fus-g,.col-h,.vis-g{grid-template-columns:1fr}
-  .gens .ph{position:relative;top:0;aspect-ratio:4/3}
-  .cmp{aspect-ratio:4/3}
+  .gens-g,.fus-g,.vis-g{grid-template-columns:1fr}
+  .gens .ph{position:relative;top:0;max-width:560px}
   .map{min-height:380px}
 }
 @media (max-width:640px){
-  body{font-size:16px}
-  .cmp{aspect-ratio:4/5;max-height:none}
-  .cmp .then img{object-position:30% 80%}
-  .cmp .now img{object-position:42% 30%}
-  .cmp .knob{width:54px;height:54px}
-  .looks .a,.looks .b,.looks .c{grid-column:1/13;margin-top:0;aspect-ratio:4/5}
-  .fus .pair .ph:nth-child(2){margin-top:14%}
-  .demo{font-size:12px}
+  .hero .cap .wrap{grid-template-columns:1fr 1fr}
+  .hero h1{grid-column:1/3;grid-row:1;margin-bottom:22px}
+  .hero .era{grid-row:2}
+  .hero .then img{object-position:32% 80%}
+  .hero .now img{object-position:40% 34%}
+  .hero .knob{width:62px;height:62px}
+  .looks .a,.looks .b,.looks .c{grid-column:1/13;margin-top:0}
+  .pair figure:nth-child(2){margin-top:20%}
+  .demo{font-size:11.5px}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
+  .hero .layer img,.looks .ph img{transform:none}
 }
 </style>
 </head>
@@ -172,16 +178,18 @@ footer{background:#121A16;color:#9AA49E;padding:60px 0 44px;font-size:14px}
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="demo" role="note">Deuxième proposition de site, non officielle, réalisée par Matt Gonnet Barjon pour la Maison AAllard.</div>
 
-<header class="hdr">
+<header class="hdr" id="hdr">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Maison AAllard, accueil">AALLARD</a>
-    <nav class="nav" aria-label="Navigation principale">
+    <nav aria-label="Navigation principale">
       <a href="#famille">La famille</a>
       <a href="#fuseau">Le fuseau</a>
       <a href="#collections">Les collections</a>
-      <a href="#boutiques">Les boutiques</a>
     </nav>
-    <a class="btn" href="https://www.boutiqueaallard.com/" target="_blank" rel="noopener">Boutique en ligne</a>
+    <a class="brand" href="#top" aria-label="Maison AAllard, accueil">AALLARD</a>
+    <nav class="r" aria-label="Boutiques">
+      <a href="#boutiques">Les boutiques</a>
+      <a href="https://www.boutiqueaallard.com/" target="_blank" rel="noopener">Boutique en ligne</a>
+    </nav>
     <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
   </div>
 </header>
@@ -194,41 +202,46 @@ footer{background:#121A16;color:#9AA49E;padding:60px 0 44px;font-size:14px}
 </div>
 
 <main id="main">
-<section class="tn" id="top" aria-labelledby="tn-t">
-  <div class="wrap">
-    <h1 id="tn-t">Cent ans sur la place de l'Église</h1>
-    <p class="sub">Armand Allard y a ouvert son atelier de tailleur en 1926. Ses petits-enfants y habillent toujours Megève.</p>
-    <div class="cmp" id="cmp">
-      <div class="now"><img id="i-now" alt="La vitrine de la Maison AAllard aujourd'hui, sous les géraniums" fetchpriority="high"></div>
-      <div class="then"><img id="i-then" alt="La boutique autrefois, avec l'enseigne A. Allard Tailleur"></div>
-      <div class="line" aria-hidden="true"></div>
-      <span class="lab l" id="lab-l">Autrefois<small>A. Allard, tailleur</small></span>
-      <span class="lab r" id="lab-r">Aujourd'hui<small>La Maison AAllard</small></span>
-      <button class="knob" id="knob" role="slider" aria-label="Comparer la boutique d'autrefois et celle d'aujourd'hui" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10 8 4 14l6 6M18 8l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+<section class="hero" id="top" aria-labelledby="h-t">
+  <div class="layer now"><img id="i-now" alt="La vitrine de la Maison AAllard aujourd'hui, sous les géraniums" fetchpriority="high"></div>
+  <div class="layer then"><img id="i-then" alt="La boutique autrefois, avec l'enseigne A. Allard Tailleur"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="line" aria-hidden="true"></div>
+  <button class="knob" id="knob" role="slider" aria-label="Comparer la boutique d'autrefois et celle d'aujourd'hui" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M11 9 5 15l6 6M19 9l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+  <div class="cap">
+    <div class="wrap">
+      <p class="era l" id="era-l">Autrefois<small>A. Allard, tailleur</small></p>
+      <h1 id="h-t">La même maison<em>Megève, depuis 1926</em></h1>
+      <p class="era r" id="era-r">Aujourd'hui<small>La Maison AAllard</small></p>
     </div>
-    <p class="hint">Faites glisser pour passer d'une époque à l'autre.</p>
   </div>
 </section>
 
 <section class="st" aria-label="La maison">
   <div class="wrap">
-    <p class="reveal">Une seule adresse en cent ans. Les Allard ont choisi de rester à Megève, <em>au plus près de leurs clients</em>, et de faire ajuster chaque pièce dans leur atelier.</p>
+    <p class="reveal">En 1926, Armand Allard ouvre son atelier de tailleur place de l'Église. Cent ans plus tard, <em>ses petits-enfants y habillent toujours Megève.</em></p>
+    <svg class="sig" viewBox="0 0 260 20" aria-hidden="true"><path id="sig" d="M2 10 C40 2 70 18 110 10 S170 2 200 10 S240 16 258 8"/></svg>
   </div>
 </section>
 
 <section class="gens" id="famille" aria-labelledby="gens-t">
   <div class="wrap gens-g">
-    <div>
+    <figure>
       <div class="ph"><img id="i-portrait" alt="Portrait de Julia Allard" loading="lazy"></div>
-      <p class="cap">Julia Allard.</p>
-    </div>
+      <figcaption class="cap2">Julia Allard</figcaption>
+    </figure>
     <div>
-      <h2 class="h2 reveal" id="gens-t">Trois générations</h2>
-      <article class="gen reveal"><p class="when">De 1926 à 1962</p><h3>Armand et Julia</h3><p>Formé par son oncle Antoine, maître tailleur du village, Armand installe son atelier au deuxième étage de la maison en 1926, à 22 ans. Julia l'accompagne dans toutes les décisions et accueille les clients.</p></article>
-      <article class="gen reveal"><p class="when">À partir de 1964</p><h3>Jean-Paul et Sylvie</h3><p>Jean-Paul rejoint la Maison à 21 ans et la fait connaître bien au-delà de Megève. Avec Sylvie, il crée les collections femme, puis la boutique d'accessoires en 1990.</p></article>
-      <article class="gen reveal"><p class="when">Aujourd'hui</p><h3>Antoine et Anne</h3><p>Antoine rénove la boutique de la place de l'Église en 2012 et tient les collections, entre style italien et élégance à la française. Anne l'accompagne chez les fournisseurs.</p></article>
+      <h2 class="h2 reveal" id="gens-t">Trois générations, une seule adresse</h2>
+      <article class="gen reveal"><p class="when">de 1926 à 1962</p><h3>Armand et Julia</h3><p>Formé par son oncle Antoine, maître tailleur du village, Armand installe son atelier au deuxième étage de la maison à 22 ans. Julia l'accompagne dans toutes les décisions et accueille les clients.</p></article>
+      <article class="gen reveal"><p class="when">à partir de 1964</p><h3>Jean-Paul et Sylvie</h3><p>Jean-Paul rejoint la Maison à 21 ans et la fait connaître bien au-delà de Megève. Avec Sylvie, il crée les collections femme, puis la boutique d'accessoires en 1990.</p></article>
+      <article class="gen reveal"><p class="when">aujourd'hui</p><h3>Antoine et Anne</h3><p>Antoine rénove la boutique de la place de l'Église en 2012 et tient les collections, entre style italien et élégance à la française. Anne l'accompagne chez les fournisseurs.</p></article>
     </div>
   </div>
+</section>
+
+<section class="inter" aria-label="La Maison AAllard sous la neige">
+  <img id="i-snow" alt="La façade de la Maison AAllard sous la neige, de nuit, enseigne illuminée" loading="lazy">
+  <p>Place de l'Église, un soir d'hiver</p>
 </section>
 
 <section class="fus" id="fuseau" aria-labelledby="fus-t">
@@ -237,11 +250,11 @@ footer{background:#121A16;color:#9AA49E;padding:60px 0 44px;font-size:14px}
       <p class="year reveal" aria-hidden="true">1930</p>
       <h2 class="reveal" id="fus-t">Le fuseau est né ici</h2>
       <p class="reveal">On skiait alors en pantalons bouffants. Armand imagine avec Émile Allais un pantalon ajusté, tenu par un élastique sous le pied, coupé dans le drap de laine de Bonneval. Le fuseau part de Megève et fait le tour du monde.</p>
-      <p class="reveal">La banque d'accueil de la boutique reproduit la table de coupe d'Armand, dessinée par Henry Jacques Le Même en 1962.</p>
+      <p class="reveal">La banque d'accueil de la boutique reproduit sa table de coupe, dessinée par Henry Jacques Le Même en 1962.</p>
     </div>
     <div class="pair">
-      <figure class="m0"><div class="ph"><img id="i-stand" alt="Un stand AAllard présentant le fuseau, photographie ancienne" loading="lazy"></div><figcaption>Le fuseau présenté sur un stand.</figcaption></figure>
-      <figure class="m0"><div class="ph"><img id="i-table" alt="Armand Allard à sa table de coupe" loading="lazy"></div><figcaption>Armand à la table de coupe.</figcaption></figure>
+      <figure><div class="ph"><img id="i-stand" alt="Un stand AAllard présentant le fuseau, photographie ancienne" loading="lazy"></div><figcaption>Le fuseau, sur un stand de la Maison</figcaption></figure>
+      <figure><div class="ph"><img id="i-table" alt="Armand Allard à sa table de coupe" loading="lazy"></div><figcaption>Armand, à la table de coupe</figcaption></figure>
     </div>
   </div>
 </section>
@@ -265,7 +278,7 @@ footer{background:#121A16;color:#9AA49E;padding:60px 0 44px;font-size:14px}
   <div class="wrap vis-g">
     <div>
       <h2 class="h2 reveal" id="vis-t">Deux adresses à Megève</h2>
-      <div style="margin-top:44px">
+      <div class="shops">
         <article class="shop"><h3>La Maison</h3><p class="a">148 place de l'Église</p><p class="d">Les collections homme et femme, du manteau au cachemire, et l'atelier de retouche.</p></article>
         <article class="shop"><h3>Les accessoires</h3><p class="a">37 quai du Prieuré</p><p class="d">Chaussures, maroquinerie, carrés de soie, bonnets et gants en cachemire.</p></article>
       </div>
@@ -282,11 +295,11 @@ footer{background:#121A16;color:#9AA49E;padding:60px 0 44px;font-size:14px}
 </main>
 
 <footer>
-  <div class="wrap foot">
+  <div class="wrap">
     <p class="b">AALLARD</p>
-    <p>148 place de l'Église, 74120 Megève. <a href="tel:+33450210385">04 50 21 03 85</a></p>
-    <p><a href="https://www.boutiqueaallard.com/" target="_blank" rel="noopener">boutiqueaallard.com</a></p>
-    <p>Maquette réalisée par Matt Gonnet Barjon. Textes et photos : aallard.com.</p>
+    <p class="tag">Megève, depuis 1926</p>
+    <p class="l"><span>148 place de l'Église, 74120 Megève</span><a href="tel:+33450210385">04 50 21 03 85</a><a href="https://www.boutiqueaallard.com/" target="_blank" rel="noopener">boutiqueaallard.com</a></p>
+    <p class="m">Maquette réalisée par Matt Gonnet Barjon. Textes et photos : aallard.com.</p>
   </div>
 </footer>
 
@@ -297,64 +310,82 @@ footer{background:#121A16;color:#9AA49E;padding:60px 0 44px;font-size:14px}
   set('i-now', '2026/09/photo-facade-vitrines-1400-v2.jpg');
   set('i-then', '2020/11/PHOTO-ANCIENNE-750-X-465.jpg');
   set('i-portrait', '2021/05/Julia-Armand-Allard-portait-Maison-AAllard-Megeve-scaled.jpeg');
+  set('i-snow', '2023/11/190201-181316-Boutiques-AA-eneigees-HD-L1010237_rvb-scaled.jpg');
   set('i-stand', '2020/11/STAND-FUSEAU-1950_750X465.jpg');
   set('i-table', '2020/11/Armand-Allard-table-de-coupe-750X465.jpg');
   set('i-l1', '2023/11/rezise-1200-221006-09-49-56-shooting-A23-MUSTANG-4500-300dpi_DSF1378.jpg');
   set('i-l2', '2023/11/rezise-1200-221006-09-33-56-shooting-A23-MUSTANG-4500-300dpi_DSF1304-2.jpg');
   set('i-l3', '2023/11/001-221006-12-59-23-shooting-A23-CHALET-4500-300dpi_DSF1755-3.jpg');
 
-  // Then / now
-  const cmp = document.getElementById('cmp'), knob = document.getElementById('knob');
-  const ll = document.getElementById('lab-l'), lr = document.getElementById('lab-r');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hero = document.getElementById('top'), knob = document.getElementById('knob');
+  const el = document.getElementById('era-l'), er = document.getElementById('era-r');
+  requestAnimationFrame(() => hero.classList.add('ready'));
+
   let x = 50, dragging = false, touched = false;
   const setX = (v) => {
     x = Math.max(0, Math.min(100, v));
-    cmp.style.setProperty('--x', x + '%');
+    hero.style.setProperty('--x', x + '%');
     knob.setAttribute('aria-valuenow', Math.round(x));
-    ll.style.opacity = x < 22 ? 0 : 1; lr.style.opacity = x > 78 ? 0 : 1;
+    el.style.opacity = x < 18 ? 0 : 1; er.style.opacity = x > 82 ? 0 : 1;
   };
-  const fromEvent = (e) => { const r = cmp.getBoundingClientRect(); return ((e.clientX - r.left) / r.width) * 100; };
-  cmp.addEventListener('pointerdown', (e) => { dragging = true; touched = true; cmp.setPointerCapture(e.pointerId); setX(fromEvent(e)); });
-  cmp.addEventListener('pointermove', (e) => { if (dragging) setX(fromEvent(e)); });
-  const stop = () => { dragging = false; };
-  cmp.addEventListener('pointerup', stop); cmp.addEventListener('pointercancel', stop);
+  const fromEvent = (e) => { const r = hero.getBoundingClientRect(); return ((e.clientX - r.left) / r.width) * 100; };
+  hero.addEventListener('pointerdown', (e) => { dragging = true; touched = true; hero.classList.add('drag'); hero.setPointerCapture(e.pointerId); setX(fromEvent(e)); });
+  hero.addEventListener('pointermove', (e) => { if (dragging) setX(fromEvent(e)); });
+  const stop = () => { dragging = false; hero.classList.remove('drag'); };
+  hero.addEventListener('pointerup', stop); hero.addEventListener('pointercancel', stop);
   knob.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft') { touched = true; setX(x - 5); e.preventDefault(); }
-    if (e.key === 'ArrowRight') { touched = true; setX(x + 5); e.preventDefault(); }
+    const k = { ArrowLeft: -5, ArrowRight: 5 }[e.key];
+    if (k) { touched = true; setX(x + k); e.preventDefault(); }
     if (e.key === 'Home') { touched = true; setX(0); e.preventDefault(); }
     if (e.key === 'End') { touched = true; setX(100); e.preventDefault(); }
   });
   setX(50);
-  // One gentle hint when the slider first comes into view
   if (!reduce) {
-    const hint = new IntersectionObserver((es) => {
-      if (!es[0].isIntersecting) return; hint.disconnect();
-      const t0 = performance.now(), dur = 2200;
-      const step = (now) => {
-        if (touched) return;
-        const p = Math.min(1, (now - t0) / dur);
-        setX(50 + Math.sin(p * Math.PI * 2) * 18 * (1 - p));
-        if (p < 1) requestAnimationFrame(step);
-      };
-      setTimeout(() => requestAnimationFrame(step), 700);
-    }, { threshold: .5 });
-    hint.observe(cmp);
+    const t0 = performance.now() + 1400, dur = 2600;
+    const step = (now) => {
+      if (touched) return;
+      if (now < t0) return requestAnimationFrame(step);
+      const p = Math.min(1, (now - t0) / dur);
+      setX(50 + Math.sin(p * Math.PI * 2) * 20 * (1 - p * .9));
+      if (p < 1) requestAnimationFrame(step); else setX(50);
+    };
+    requestAnimationFrame(step);
   }
 
-  // Hours (Google, December)
-  const H = [['Lundi', '10 h – 13 h, 14 h 30 – 19 h', 19 * 60], ['Mardi', '10 h – 13 h, 14 h 30 – 19 h', 19 * 60], ['Mercredi', '10 h – 13 h, 14 h 30 – 19 h 30', 19.5 * 60], ['Jeudi', '10 h – 13 h, 14 h 30 – 19 h 30', 19.5 * 60], ['Vendredi', '10 h – 13 h, 14 h 30 – 20 h', 20 * 60], ['Samedi', '10 h – 13 h, 14 h 30 – 20 h', 20 * 60], ['Dimanche', '10 h – 13 h, 14 h 30 – 19 h 30', 19.5 * 60]];
+  const hdr = document.getElementById('hdr'), demo = document.querySelector('.demo');
+  const snow = document.getElementById('i-snow'), sig = document.getElementById('sig');
+  const SL = sig.getTotalLength();
+  if (!reduce) { sig.style.strokeDasharray = SL; sig.style.strokeDashoffset = SL; }
+  let raf = 0;
+  const onScroll = () => {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > hero.offsetHeight - 120);
+    if (reduce) return;
+    const r = snow.parentElement.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) { const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; snow.style.transform = `translate3d(0,${(k * -9).toFixed(2)}%,0)`; }
+    const s = sig.ownerSVGElement.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (innerHeight * .9 - s.top) / (innerHeight * .35)));
+    sig.style.strokeDashoffset = (SL * (1 - p)).toFixed(1);
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+
+  const H = [['Lundi', '10 h – 13 h, 14 h 30 – 19 h', 1140], ['Mardi', '10 h – 13 h, 14 h 30 – 19 h', 1140], ['Mercredi', '10 h – 13 h, 14 h 30 – 19 h 30', 1170], ['Jeudi', '10 h – 13 h, 14 h 30 – 19 h 30', 1170], ['Vendredi', '10 h – 13 h, 14 h 30 – 20 h', 1200], ['Samedi', '10 h – 13 h, 14 h 30 – 20 h', 1200], ['Dimanche', '10 h – 13 h, 14 h 30 – 19 h 30', 1170]];
   const now = new Date(), di = (now.getDay() + 6) % 7, m = now.getHours() * 60 + now.getMinutes();
   document.getElementById('hours').innerHTML = H.map((h, i) => `<li${i === di ? ' class="now"' : ''}><span>${h[0]}</span><span>${h[1]}</span></li>`).join('');
-  const close = H[di][2];
+  const close = H[di][2], fmt = (v) => { const h = Math.floor(v / 60), mm = v % 60; return mm ? `${h} h ${mm}` : `${h} h`; };
   const open = (m >= 600 && m < 780) || (m >= 870 && m < close);
   const st = document.getElementById('state');
-  const fmt = (v) => { const h = Math.floor(v / 60), mm = v % 60; return mm ? `${h} h ${mm}` : `${h} h`; };
   st.innerHTML = '<span class="dot"></span>' + (open ? `Ouvert en ce moment, jusqu'à ${m < 780 ? '13 h' : fmt(close)}` : m < 600 ? 'Fermé, ouvre à 10 h' : m < 870 && m >= 780 ? 'Pause de midi, rouvre à 14 h 30' : 'Fermé, ouvre demain à 10 h');
   st.classList.toggle('open', open);
 
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.reveal, .looks .ph').forEach((n) => io.observe(n));
 
   const burger = document.querySelector('.burger'), mnav = document.getElementById('mnav');
   const shut = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
