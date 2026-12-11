@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Duvillard Lafforgue, Megève (proposition de refonte)</title>
+<meta name="description" content="Proposition de nouveau site pour Duvillard Lafforgue, boutique de vêtements de ski, de montagne et de plage à Megève depuis 1979.">
+<meta property="og:title" content="Duvillard Lafforgue, Megève depuis 1979">
+<meta property="og:description" content="Proposition de nouveau site pour la boutique Duvillard Lafforgue, rue Charles Feige à Megève.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TIkvV5voik7lEPt9R9sos9mv72q9WlfipEqVEv6KUY7CKZAQAL4tl1L6NJhr-OBsb0R9OZlr3JMvr35cDZI8SztDE84nO0L0dAPj4g1e0gRQXaNyT5T9yihgMxDfKyR_I6qbJnfQ=w1200-h630-k-no">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1B2A4A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238F918D'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --acc:#1B2A4A; --acc-soft:#2A3B60; --acc-ink:#fff;
+  --blanc:#fff; --encre:#141A24; --gris:#5D6470; --pale:#EEF1F5;
+  --disp:'Gloock', Georgia, serif; --text:'Instrument Sans', system-ui, sans-serif;
+  --g:clamp(20px,4.5vw,64px); --wrap:1320px;
+}
+body.ete{--acc:#B8392A; --acc-soft:#CB5241; --pale:#F6EEEC}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--blanc);color:var(--encre);font:400 17px/1.6 var(--text);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1;letter-spacing:-.01em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.tint{transition:background-color .9s ease,color .9s ease}
+
+.demo{background:#000;color:#C2C6CC;font-size:13px;text-align:center;padding:8px var(--g);position:relative;z-index:60}
+
+/* Header */
+.hdr{position:fixed;left:0;right:0;top:var(--top,36px);z-index:50;color:#fff;transition:background .4s,color .4s}
+.hdr.solid{background:#fff;color:var(--encre)}
+.hdr .wrap{display:flex;align-items:center;gap:30px;height:78px}
+.mark{font-family:var(--disp);font-size:24px;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{text-decoration:none;font-size:15px;font-weight:500}
+.nav a:hover{text-decoration:underline}
+.tel{font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:6px auto;transition:transform .3s}
+.menu-open .burger span:first-child{transform:translateY(4px) rotate(45deg)}
+.menu-open .burger span:last-child{transform:translateY(-4px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--acc);color:#fff;padding:140px var(--g) 40px;display:flex;flex-direction:column}
+.mnav[hidden]{display:none}
+.mnav a{font-family:var(--disp);font-size:40px;line-height:1.25;text-decoration:none}
+.mnav .tel{margin-top:auto;font-family:var(--text);font-size:18px}
+.menu-open .hdr{background:transparent;color:#fff}
+
+/* Hero */
+.hero{position:relative;height:calc(100svh - var(--demo,36px));min-height:620px;max-height:1150px;overflow:hidden;background:#0D1220;color:#fff}
+.hero-media{position:absolute;inset:0}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.2s ease,transform 9s cubic-bezier(.2,.6,.2,1)}
+.hero-media img.on{opacity:1;transform:scale(1)}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,24,.5) 0%,rgba(10,14,24,0) 26%,rgba(10,14,24,0) 48%,rgba(10,14,24,.75) 100%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:clamp(36px,6vw,80px);display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.hero h1{font-size:clamp(58px,9.6vw,150px);line-height:.9}
+.hero h1 span{display:block}
+.hero .sub{margin-top:24px;font-size:18px;max-width:440px}
+.season{display:flex;gap:28px;align-items:baseline}
+.season button{font:400 clamp(34px,3.6vw,52px)/1 var(--disp);color:#fff;background:none;border:0;padding:0;cursor:pointer;opacity:.45;transition:opacity .4s}
+.season button:hover{opacity:.8}
+.season button[aria-pressed="true"]{opacity:1}
+
+/* Intro */
+.intro{padding:clamp(100px,12vw,180px) 0}
+.intro p{font-family:var(--disp);font-size:clamp(30px,3.7vw,54px);line-height:1.14;max-width:21em}
+
+/* Saison */
+.saison{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,7vw,120px);align-items:start}
+.photo{position:relative;overflow:hidden;background:var(--pale);aspect-ratio:4/5}
+.photo img{position:absolute;left:0;top:-7%;width:100%;height:114%;object-fit:cover;opacity:0;transition:opacity .9s}
+.photo img.on{opacity:1}
+.saison-txt{padding-top:clamp(0px,4vw,60px)}
+.h2{font-size:clamp(48px,6.4vw,96px)}
+.saison .lede{font-size:19px;color:var(--gris);margin:26px 0 56px;max-width:30em}
+.rayon+.rayon{margin-top:44px}
+.rayon h3{font-size:clamp(28px,2.5vw,36px);margin-bottom:10px}
+.rayon p{color:var(--gris);max-width:30em}
+.rayon .br{color:var(--encre);margin-top:6px;font-weight:500}
+.swapin{animation:sw .7s ease both}
+@keyframes sw{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* Marques */
+.marques{background:var(--acc);color:#fff;margin-top:clamp(100px,12vw,180px);padding:clamp(100px,12vw,170px) 0}
+.marques-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.marques-head p{color:rgba(255,255,255,.8);max-width:28em;font-size:18px}
+.wall{list-style:none;margin:clamp(56px,7vw,100px) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.1em .55em;font-family:var(--disp);font-size:clamp(34px,4.6vw,70px);line-height:1.1}
+.wall li{transition:opacity .7s}
+.wall li.off{opacity:.25}
+
+/* Galerie */
+.gal{padding:clamp(100px,12vw,180px) 0}
+.gal-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(50px,6vw,90px)}
+.gal-head p{color:var(--gris);font-size:18px;max-width:30em}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,24px);align-items:start}
+.grid .ph{position:relative;overflow:hidden;background:var(--pale)}
+.grid .ph img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
+.grid .a{grid-column:1/8;aspect-ratio:4/3}
+.grid .b{grid-column:8/13;aspect-ratio:4/5;margin-top:18%}
+.grid .c{grid-column:2/6;aspect-ratio:3/4;margin-top:-12%}
+.grid .d{grid-column:6/13;aspect-ratio:16/10;margin-top:6%}
+
+/* Venir */
+.venir{background:var(--pale);padding:clamp(100px,12vw,170px) 0}
+.v-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,100px)}
+.addr{font-family:var(--disp);font-size:clamp(32px,3.2vw,46px);line-height:1.08;margin:34px 0 24px}
+.venir p{max-width:30em}
+.now{font-weight:600;margin-top:16px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;margin-top:40px}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600}
+.go:hover{background:var(--acc-soft)}
+.acts a:not(.go){font-weight:600}
+.map{position:relative;min-height:500px;background:#DDE2E8}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85) contrast(.95)}
+
+footer{background:var(--encre);color:#A8AEB8;padding:48px 0;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
+.foot .mark{color:#fff;font-size:24px}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav,.hdr .tel{display:none}
+  .burger{display:block}
+  .saison,.marques-head,.gal-head,.v-grid{grid-template-columns:1fr}
+  .photo{aspect-ratio:4/3}
+  .map{min-height:360px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .hero{min-height:580px}
+  .hero .sub{font-size:16px}
+  .grid .a,.grid .b,.grid .c,.grid .d{grid-column:1/13;margin-top:0}
+  .grid .b,.grid .c{grid-column:span 6;aspect-ratio:3/4}
+  .demo{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .grid .ph img{transform:none!important}
+}
+</style>
+</head>
+<body class="tint">
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="demo" role="note">Proposition de refonte non officielle, réalisée par Matt Gonnet Barjon pour Duvillard Lafforgue.</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Duvillard Lafforgue, retour en haut">Duvillard Lafforgue</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#saison">La saison</a>
+      <a href="#marques">Les marques</a>
+      <a href="#boutique">La boutique</a>
+      <a href="#venir">Nous trouver</a>
+    </nav>
+    <a class="tel" href="tel:+33450212032">04 50 21 20 32</a>
+    <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <a href="#saison">La saison</a>
+  <a href="#marques">Les marques</a>
+  <a href="#boutique">La boutique</a>
+  <a href="#venir">Nous trouver</a>
+  <a class="tel" href="tel:+33450212032">Appeler la boutique, 04 50 21 20 32</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Duvillard Lafforgue à Megève">
+  <div class="hero-media" id="heroMedia"></div>
+  <div class="wrap">
+    <div>
+      <h1><span>Duvillard</span><span>Lafforgue</span></h1>
+      <p class="sub">Vêtements de ski, de montagne et de plage, rue Charles Feige à Megève.</p>
+    </div>
+    <div class="season" role="group" aria-label="Voir la boutique en hiver ou en été">
+      <button type="button" data-s="hiver">Hiver</button>
+      <button type="button" data-s="ete">Été</button>
+    </div>
+  </div>
+</section>
+
+<section class="intro" aria-label="La boutique">
+  <div class="wrap">
+    <p class="reveal">Une boutique de famille depuis 1979, ouverte tous les jours, été comme hiver. On y habille femmes, hommes et enfants, du bonnet au maillot de bain, et on vous conseille en français, en anglais ou en espagnol.</p>
+  </div>
+</section>
+
+<section id="saison" aria-labelledby="saison-title">
+  <div class="wrap saison">
+    <div class="photo" id="saisonPhoto"></div>
+    <div class="saison-txt">
+      <h2 class="h2" id="saison-title">Cet hiver</h2>
+      <p class="lede" id="saisonLede"></p>
+      <div id="rayons"></div>
+    </div>
+  </div>
+</section>
+
+<section class="marques tint" id="marques" aria-labelledby="marques-title">
+  <div class="wrap">
+    <div class="marques-head">
+      <h2 class="h2 reveal" id="marques-title">Les marques</h2>
+      <p class="reveal" id="wallNote"></p>
+    </div>
+    <ul class="wall" id="wall"></ul>
+  </div>
+</section>
+
+<section class="gal" id="boutique" aria-labelledby="gal-title">
+  <div class="wrap">
+    <div class="gal-head">
+      <h2 class="h2 reveal" id="gal-title">Rue Charles Feige</h2>
+      <p class="reveal">Une vitrine éclairée au cœur du village, à quelques pas de l'église. Entrez, on prend le temps de trouver la bonne veste et la bonne taille.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="venir tint" id="venir" aria-labelledby="venir-title">
+  <div class="wrap v-grid">
+    <div>
+      <h2 class="h2 reveal" id="venir-title">Venir à la boutique</h2>
+      <p class="addr">147 rue Charles Feige<br>74120 Megève</p>
+      <p>Tous les jours, de 9 h 30 à 12 h 30 et de 14 h 30 à 19 h 30.</p>
+      <p class="now" id="status" hidden></p>
+      <div class="acts">
+        <a class="go tint" href="https://www.google.com/maps/search/?api=1&query=Duvillard+Lafforgue+147+rue+Charles+Feige+Megeve" target="_blank" rel="noopener">Ouvrir l'itinéraire</a>
+        <a href="tel:+33450212032">04 50 21 20 32</a>
+        <a href="https://www.facebook.com/Duvillardlafforguemegeve" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="map"><iframe title="Plan d'accès, 147 rue Charles Feige à Megève" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=6.6150%2C45.8560%2C6.6240%2C45.8598&amp;layer=mapnik&amp;marker=45.8579%2C6.6195"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="mark" href="#top">Duvillard Lafforgue</a>
+    <p>147 rue Charles Feige, 74120 Megève. <a href="tel:+33450212032">04 50 21 20 32</a></p>
+    <p>Maquette réalisée par Matt Gonnet Barjon. Photos : Google Maps.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const G = 'https://lh3.googleusercontent.com/gps-cs-s/';
+  const P = {
+    nuit: 'ANWiy9TIkvV5voik7lEPt9R9sos9mv72q9WlfipEqVEv6KUY7CKZAQAL4tl1L6NJhr-OBsb0R9OZlr3JMvr35cDZI8SztDE84nO0L0dAPj4g1e0gRQXaNyT5T9yihgMxDfKyR_I6qbJnfQ',
+    eteNuit: 'ANWiy9QG3mkgqxroodG7hI0tdRzEROTzrZ5kEXWyYZtYo-Wzt4i5RCA8VdX4kAfxb12j8flqteARUihSffNfH3OII_bhF8LJ-wVxou7xy5wt3ZECldcg6fMS9EhlMiBU9Nqe0O8FXF1E',
+    interieur: 'ANWiy9QgDxLTIAjbKUGZWKyrL6ZATw3inppjjen3sAENqUU1j6ZJYOAH7pFKSvLQ3jknJE5Skz36NkLXaR2YHrHmnl1q0H6qMayC5-lPef3Ihl0tNaAHiyzWk5t_zLG1lmLK4Gy8vONVJA',
+    vitrineHiver: 'ANWiy9SLwc9IAnPguuYWWaaU-MVnABJKLR5jLiRTFext6pHz7pItR29PgsPNkmx52Ja1UDafQmK0fIvMJNlLvvX4aiXSu9_81FLst7fPfEwJoMStysWPAk0PiAYNVsp21HEJPpLF-ePWeQ',
+    vitrineEte: 'ANWiy9TSoiIaOEafvah6R4x0rqcQ5ZjhtJZeQ8aB51OdPzg1i030MgpbN1IMeWWWVP03OjgzEet1i-lXRkkACXxuE85jvTmoGtshixxIdz-nHxTOyZ2vQIoVm6WyDlHVdzCSngLrQo-0bw',
+    vitrineBarts: 'ANWiy9TpFhOxPdh2IOloupGnQdlN5GBbl1kV7W_DJdDmcBjDaxrvIl6c9bJ4sQgGt22FQpA0-G7OISoqM4I1D6LWOt5KsOUAQ0W9DVpEjhC2LeDgzxv862wZJwJ-Fzb4PZTjiLJPz6xJnd1jsbI0',
+    facadeHiver: 'ANWiy9Rt4RKSQ4uT4xYIpeAQAurUXWEdXU6q2hMR5ej8yXJFry4WjHM2NgetEB9tnXHok31MsY9XVSF166vjPTJnYRuQMFxPImP43nsADj-KBoja_wnzKdjq88i8riqIHeaqu2PnP0q4',
+  };
+  const src = (k, w = 1600, h = 1200) => `${G}${P[k]}=w${w}-h${h}-k-no`;
+  const SEASONS = {
+    hiver: {
+      title: 'Cet hiver',
+      hero: ['nuit', 'La boutique Duvillard Lafforgue un soir de neige, rue Charles Feige'],
+      photo: ['vitrineHiver', 'Les vitrines d\'hiver, tenues de ski sur les mannequins'],
+      lede: 'Tout pour skier et profiter du village : tenues de ski, doudounes, bottes, bonnets, gants et masques, pour toute la famille.',
+      note: 'En clair, ce que vous trouverez cet hiver. Une sélection renouvelée à chaque saison.',
+      rayons: [
+        ['Sur les pistes', 'Vestes, pantalons et combinaisons de ski, sous-couches et polaires.', ['Fire+Ice', 'Henri Duvillard', 'Sun Valley', 'Luhta']],
+        ['Au village', 'Doudounes, pulls, sweats et bottes pour l\'après-ski et les promenades dans la neige.', ['Pyrenex', 'French Disorder', 'Sorel', 'Skechers']],
+        ['Accessoires', 'Bonnets, gants, chaussettes chaudes, masques et lunettes de soleil.', ['Barts', 'Falke', 'Julbo', 'Bollé', 'Oakley']],
+      ],
+    },
+    ete: {
+      title: 'Cet été',
+      hero: ['eteNuit', 'Les vitrines d\'été de la boutique, chapeaux et tenues colorées'],
+      photo: ['vitrineEte', 'Les vitrines d\'été, tenues de plage et de randonnée'],
+      lede: 'Pour marcher, se baigner au lac et flâner dans le village : vêtements légers, chaussures, maillots de bain, sacs et chapeaux.',
+      note: 'En clair, ce que vous trouverez cet été. Une sélection renouvelée à chaque saison.',
+      rayons: [
+        ['Randonnée', 'Vêtements techniques et légers, chaussures confortables pour les sentiers autour de Megève.', ['Sun Valley', 'Luhta', 'Skechers']],
+        ['Bain et plage', 'Maillots de bain, shorts de bain et tenues pour le lac ou la mer.', ['Banana Moon', 'Pullin']],
+        ['Sacs et accessoires', 'Sacs à dos, pochettes, chapeaux, chaussettes et lunettes de soleil.', ['Eastpak', 'Cabaïa', 'Barts', 'Falke', 'Julbo', 'Oakley']],
+      ],
+    },
+  };
+  const BRANDS = ['Fire+Ice', 'Henri Duvillard', 'Sun Valley', 'Pyrenex', 'French Disorder', 'Luhta', 'Barts', 'Sorel', 'Skechers', 'HBT', 'Banana Moon', 'Eastpak', 'Cabaïa', 'Pullin', 'Falke', 'Bollé', 'Julbo', 'Oakley'];
+  const $ = (s) => document.querySelector(s);
+  const heroMedia = $('#heroMedia'), saisonPhoto = $('#saisonPhoto');
+  heroMedia.innerHTML = Object.entries(SEASONS).map(([k, s]) => `<img data-k="${k}" src="${src(s.hero[0], 2400, 1600)}" alt="${s.hero[1]}" referrerpolicy="no-referrer" ${k === 'hiver' ? 'fetchpriority="high"' : 'loading="lazy"'}>`).join('');
+  saisonPhoto.innerHTML = Object.entries(SEASONS).map(([k, s]) => `<img data-k="${k}" src="${src(s.photo[0], 1200, 1500)}" alt="${s.photo[1]}" referrerpolicy="no-referrer" loading="lazy">`).join('');
+  $('#wall').innerHTML = BRANDS.map((b) => `<li data-b="${b}">${b}</li>`).join('');
+  $('#grid').innerHTML = [
+    ['a', 'facadeHiver', 'La façade de la boutique sous la neige, en journée'],
+    ['b', 'interieur', 'À l\'intérieur de la boutique, casquettes, maillots et lunettes'],
+    ['c', 'vitrineBarts', 'Une vitrine d\'été avec chapeaux et tenues'],
+    ['d', 'eteNuit', 'Les vitrines d\'été éclairées le soir'],
+  ].map(([c, k, a]) => `<div class="ph ${c}"><img src="${src(k, 1600, 1200)}" alt="${a}" referrerpolicy="no-referrer" loading="lazy" decoding="async"></div>`).join('');
+
+  let first = true;
+  function setSeason(k) {
+    const s = SEASONS[k];
+    document.body.classList.toggle('ete', k === 'ete');
+    document.querySelectorAll('[data-s]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.s === k)));
+    heroMedia.querySelectorAll('img').forEach((i) => i.classList.toggle('on', i.dataset.k === k));
+    saisonPhoto.querySelectorAll('img').forEach((i) => i.classList.toggle('on', i.dataset.k === k));
+    $('#saison-title').textContent = s.title;
+    $('#saisonLede').textContent = s.lede;
+    $('#wallNote').textContent = s.note;
+    $('#rayons').innerHTML = s.rayons.map(([t, d, b]) => `<div class="rayon${first ? '' : ' swapin'}"><h3>${t}</h3><p>${d}</p><p class="br">${b.join(', ')}</p></div>`).join('');
+    const inSeason = new Set(s.rayons.flatMap((x) => x[2]));
+    document.querySelectorAll('#wall li').forEach((li) => li.classList.toggle('off', !inSeason.has(li.dataset.b) && li.dataset.b !== 'HBT'));
+    first = false;
+  }
+  document.querySelectorAll('[data-s]').forEach((b) => b.addEventListener('click', () => setSeason(b.dataset.s)));
+  const mo = Number(new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', month: 'numeric' }).format(new Date()));
+  setSeason(mo >= 5 && mo <= 10 ? 'ete' : 'hiver');
+
+  const hdr = $('#hdr'), demo = document.querySelector('.demo');
+  const imgs = [...document.querySelectorAll('.grid .ph img, .photo img')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let raf = 0;
+  function onScroll() {
+    raf = 0;
+    const y = scrollY;
+    document.documentElement.style.setProperty('--top', Math.max(0, demo.offsetHeight - y) + 'px');
+    document.documentElement.style.setProperty('--demo', demo.offsetHeight + 'px');
+    hdr.classList.toggle('solid', y > innerHeight * 0.8);
+    if (reduce) return;
+    for (const im of imgs) {
+      const r = im.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) continue;
+      im.style.transform = `translate3d(0,${(((r.top + r.height / 2) / innerHeight - .5) * -8).toFixed(2)}%,0)`;
+    }
+  }
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const burger = $('.burger'), mnav = $('#mnav');
+  const close = () => { mnav.hidden = true; document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); document.body.style.overflow = ''; };
+  burger.addEventListener('click', () => {
+    if (!mnav.hidden) return close();
+    mnav.hidden = false; document.body.classList.add('menu-open'); burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Fermer le menu'); document.body.style.overflow = 'hidden';
+  });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+
+  const parts = Object.fromEntries(new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+  const t = Number(parts.hour) * 60 + Number(parts.minute);
+  let txt;
+  if (t >= 570 && t < 750) txt = 'En ce moment, la boutique est ouverte jusqu\'à 12 h 30.';
+  else if (t >= 870 && t < 1170) txt = 'En ce moment, la boutique est ouverte jusqu\'à 19 h 30.';
+  else if (t < 570) txt = 'La boutique ouvre ce matin à 9 h 30.';
+  else if (t < 870) txt = 'Pause de midi, la boutique rouvre à 14 h 30.';
+  else txt = 'La boutique est fermée, elle rouvre demain à 9 h 30.';
+  const st = $('#status'); st.textContent = txt; st.hidden = false;
+})();
+</script>
+</body>
+</html>
